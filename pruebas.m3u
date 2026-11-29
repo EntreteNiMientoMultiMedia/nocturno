@@ -996,6 +996,8 @@ http://181.78.82.130:8000/play/a0rv/index.m3u8
 #EXTINF:    Iskhodnyy="✔️Агро✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_ki_TQfFg17uhk_cwaP9noSTtT-QBmXkvZLgJM-VPgHYUY=s72-c-k-c0x00ffffff-no-rj" group-title="📈 Negocios y Emprendimiento 🚀",Agro 🇨🇴 ()
 http://181.78.211.244:8005/play/a06z/index.m3u8
 
+#EXTINF:    Iskhodnyy="✔️Торговля✅"                  tvg-logo="https://www.redtvshop.com/wp-content/uploads/2021/11/logo-2.png" group-title="📈 Negocios y Emprendimiento 🚀",Comercio 🇧🇴 ()
+https://master.tucableip.com/redtvshop/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️АСКП✅"                  tvg-logo="https://unamiradaalcampo.com/wp-content/uploads/2021/10/cropped-LOGO-CANAL-UMC-BLANCO-6-226x122.png" group-title="📈 Negocios y Emprendimiento 🚀",Una Mirada al Campo 🇨🇴 ()
 https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
@@ -3179,6 +3181,84 @@ https://master.tucableip.com/eldebertv/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/tMlXSRAVbRsA0u-hjbrk-LGJCoKFygaNxYkYepwTScSa0m2uVsmODlkgJTp5ctEJzGwzcX98Fg=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",En Vivo ()
 http://190.181.61.93:8000/play/1520/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/8svc-1P9nons3M3ND0ktLdjxcEQZlF6Wg8V5gqKGiTo2SDmX4mnatHzf6v4SW9vG9sC6JqceWQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Freddy 10 ()
+https://tv2.bitstreaming.net:3235/multi_live/play.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/8svc-1P9nons3M3ND0ktLdjxcEQZlF6Wg8V5gqKGiTo2SDmX4mnatHzf6v4SW9vG9sC6JqceWQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Freddy 10 ()
+https://tv2.bitstreaming.net:3235/live/f10tvbolive.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://faptelevision.tv.bo/wp-content/uploads/2026/11/logo_faphd-removebg-preview-e1795310553316.png" group-title="🇧🇴 Bolivia 🇧🇴",FAP ()
+https://edge.enhdtv.com/faptv/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/zpf3RsYDpYNo3GKPnlIYZZqQkvEpEOUK-KVFMKeeqjlHw5x5CXopCpGcWOjI3w_h8NxOm0yt1A=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Gigavision ()
+https://tv.bitstreaming.net:3348/live/gigavisionlive_720p.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/pFQ-HLTfj6kXWsk70hecNjTJ-pX268sFdlT53qjoshb7nHepgjWFZ_wgzrTD8STNAvpta2Kf=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Gigavision ()
+https://tv.bitstreaming.net:3348/live/gigavisionlive.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/pFQ-HLTfj6kXWsk70hecNjTJ-pX268sFdlT53qjoshb7nHepgjWFZ_wgzrTD8STNAvpta2Kf=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Gigavision ()
+https://tv2.bitstreaming.net:3576/multi_live/play.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/zpf3RsYDpYNo3GKPnlIYZZqQkvEpEOUK-KVFMKeeqjlHw5x5CXopCpGcWOjI3w_h8NxOm0yt1A=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Gigavision ()
+http://190.181.61.93:8000/play/a00i/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/YO6TUcBc7HjdgBzHDylIp7gf9JaanphDRBJkMJICN05q6alMnuYC9K4YYvTRS9dRYu8IXBvR4E4=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Imperial ()
+https://tv.centaurychile.com/imperial/streams/EnCyCiwNLsqEQ2kv2852222720686498.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/L-vEB1aLyAoqkIrf2ZGgrT6jVmLSxaReAsPmU0Da_hyOnlUcftWhuWGhB_yzYUkwRjPG694-PCzHGT83s9BT=w240-h480-rw" group-title="🇧🇴 Bolivia 🇧🇴",La Exitosa Riberalta ()
+https://ares.disfrutaenlared.com:1936/exitosa/exitosa/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://plustlt.tv/wp-content/uploads/2026/07/cropped-PLUSTLT_LOGO-2.png" group-title="🇧🇴 Bolivia 🇧🇴",Plus Tiempo Tarija ()
+http://190.181.61.93:8000/play/a007/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/FLoEtFZ1JXXkqui8xzwn_DO-Qfh4mF7Ep5nhoqIiPdycsnIiAVuaWFlqsubKjg2qfE5lMKJ71jo=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Radio Centro ()
+https://streamlov.alsolnet.com/grupocentrobo/live/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.classicafm.com/assets/images/logo.png" group-title="🇧🇴 Bolivia 🇧🇴",Radio Clásica ()
+https://ares.disfrutaenlared.com:1936/clasica/clasica/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://radiomegatv.com/wp-content/uploads/2021/11/casma-blanco1.png" group-title="🇧🇴 Bolivia 🇧🇴",Radio Mega Amazonia ()
+https://ares.disfrutaenlared.com:1936/megatv/megatv/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/0egQ4MP5fKdxUji_2e0LFeS1yZnVA9EwjO1Jt_GfmvVDMQs8I3DxJFVElsuSTJceGS_CBuoW=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Radio Universitaria San Andres ()
+https://edge.enhdtv.com/8054/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://redcctvbolivia.com/wp-content/uploads/2024/02/Recurso-4.png" group-title="🇧🇴 Bolivia 🇧🇴",Castellón Comunicaciones ()
+https://solo.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/0N4BhiMhbuGSQXrSO8hh2AhoxgsgHW5e6Or32o-SSNVkPTVWvCc-vHRNSlpmCpw1dLxd_iSWK6MGqdz3Kd5H9g=w240-h480-rw" group-title="🇧🇴 Bolivia 🇧🇴",Castellón Comunicaciones ()
+https://ares.disfrutaenlared.com:1936/redcctv/redcctv/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://static.reduno.com.bo/img/estructura/logo_red_uno_2023.png" group-title="🇧🇴 Bolivia 🇧🇴",Red Uno ()
+http://190.181.61.93:8000/play/a002/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/Z9-5VuT1xqHWp_QJ3JvLD-PZlYQt_subNOfi-Lz-qYN75iaFP2r0oK7qclcnP4o9biLIo6qQROA=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Red Uno ()
+https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://static.reduno.com.bo/img/estructura/logo_red_uno_2023.png" group-title="🇧🇴 Bolivia 🇧🇴",Red Uno ()
+http://190.181.61.93:8000/play/a003/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/wOVshLUTNfgHLJa5rgekUrydXx3TLOrU1N__f0ZPgP0FrIIDCFXgDhc00DRlfgSxogNUvbInhA=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Radio Televisión Popular ()
+http://190.181.61.93:8000/play/a00n/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://rtpbolivia.com.bo/wp-content/uploads/elementor/thumbs/Logo800-rpf3ygy9465kj8bdo7lu0n9h17ymy5x4rvricgh552.png" group-title="🇧🇴 Bolivia 🇧🇴",Radio Televisión Popular ()
+https://rtp.noxun.net/hls720/stream3.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://rtpbolivia.com.bo/wp-content/uploads/elementor/thumbs/Logo800-rpf3ygy9465kj8bdo7lu0n9h17ymy5x4rvricgh552.png" group-title="🇧🇴 Bolivia 🇧🇴",Radio Televisión Popular ()
+https://rtp.noxun.net/hls480/stream2.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://rtpbolivia.com.bo/wp-content/uploads/elementor/thumbs/Logo800-rpf3ygy9465kj8bdo7lu0n9h17ymy5x4rvricgh552.png" group-title="🇧🇴 Bolivia 🇧🇴",Radio Televisión Popular ()
+https://rtp.noxun.net/hls/stream.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/A0Md0hcfNrNdJr3BZND82lszJBdvageasPsVU4waXWdhSwQtrpqMbSUNi6vQtJS7zG-XWnLKtg=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",San Bartolomé Comunicaciones ()
+https://59d39900ebfb8.streamlock.net/rytqrolive/rytqrolive/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/cbeeDgi00f5nazlMVAE9XKlhTVcUseJ_QKLigiV4aUAqMVzdPHPXvjKNoU8fHskEtkmsETIsyRFNgEGOxx_Rji8=w240-h480-rw" group-title="🇧🇴 Bolivia 🇧🇴",Siglo XXI ()
+https://edge.enhdtv.com/sigloxxi/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ZOLbXyhc0kW7cSdL5hIXRBeqWcTbDNcgmRc6qltMM44kkGgfs3GO9hfy7UcQX1CWwESE9p3bMA=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Siglo XXI ()
+http://190.181.61.93:8000/play/a00b/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/BnMDHkPZD6AO0Y12EsCeqe5z98vCk7KJReKkcScX0zzquseK8dz3a5be8EbLsuFYhIs6uDSO=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Sol ()
+https://edge.enhdtv.com/soltv/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://sucremantatv.com/images/262/26244446/Sucremantatv2026-2-apGl9NFQVXjoaUQ76Ecbpw.png" group-title="🇧🇴 Bolivia 🇧🇴",SucreManta()
+https://183.giatvcdn.com/ssh101/ssh101/ok2026/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/4hOCyHJqdeUrISEpsWDaRFxbE-mupCNE_D3gq8FlhontuK0fbIYvlz1bJSy91sg_xvWRy2Be=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Tele 6 ()
+https://183.giatvcdn.com/ssh101/ssh101/tele6/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="" group-title="🇧🇴 Bolivia 🇧🇴", ()
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
