@@ -3302,6 +3302,40 @@ https://live.enhdtv.com:8081/8192/index.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/n-lhwyVJ_n8LG3E4CdFCCIYXcHxEhDZX-y2mPp2wV8AH_LQM2BaFtvJTPRgc34SpbM2PPGloOw=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Universidad Privada Franz Tamayo ()
 https://edge.enhdtv.com/8192/index.m3u8
 
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png" group-title="🇧🇴 Bolivia 🇧🇴",Universal ()
+https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png" group-title="🇧🇴 Bolivia 🇧🇴",Universal ()
+http://190.181.61.93:8000/play/1909/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png" group-title="🇧🇴 Bolivia 🇧🇴",Universal ()
+http://190.181.61.93:8000/play/a00r/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png" group-title="🇧🇴 Bolivia 🇧🇴",Universal ()
+http://190.181.61.93:8000/play/1913/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png" group-title="🇧🇴 Bolivia 🇧🇴",Universal ()
+http://190.181.61.93:8000/play/1910/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://integraciones.unitel.bo/v25/resources/unitel/images/png/logo-unitel-2026.png" group-title="🇧🇴 Bolivia 🇧🇴",Universal ()
+http://190.181.61.93:8000/play/a00t/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/1r8Is2jQVljTM4jgd0JvVlJjwB1jFtFfkV7UA_RaXiSbeN1rkHvFU5yqSNtOEL6jPOD5CJ4Q70o=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Universidad Privada del Valle ()
+https://master.tucableip.com/univalletv/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://tvadmin.upea.bo/storage/imagenes_institucion/imagen_institucion_66cd025754fcb.png" group-title="🇧🇴 Bolivia 🇧🇴",Universidad Pública de El Alto ()
+https://tvstream.upea.bo/hls/oSs0jSWumTFIIVY97559.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/wMluAkKkJq4EzulBe9VWb8H6Fu6jKFqpAxbi6jGqW10X9JE56HtmhdVW1kWVk-FYgirYc2S938jdJFp6w791BG0=w240-h480-rw" group-title="🇧🇴 Bolivia 🇧🇴",Universidad Pública de El Alto ()
+http://190.181.61.93:8000/play/a00h/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kK2oJPv6ru1szl7m-TCUyaa5Lh11unK7xNVEqN6x70hck=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Vos ()
+https://edge.enhdtv.com/vostv/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kK2oJPv6ru1szl7m-TCUyaa5Lh11unK7xNVEqN6x70hck=s72-c-k-c0x00ffffff-no-rj" group-title="🇧🇴 Bolivia 🇧🇴",Vos ()
+http://190.181.61.93:8000/play/a00a/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://vtvcanal17.com/file/2023/12/logo-vtv.png" group-title="🇧🇴 Bolivia 🇧🇴",Vida 17 ()
+https://solo.disfrutaenlared.com:1936/vtvcanal/vtvcanal/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/D5ZeGpwzSXmN0NofdrY6vm8HNvzkb15Kpv1Zzb1d2yxuUZSD7ZpNCoXS0XEBeOQJQNYKwIyu4SHAjyEflRtQpg=w240-h480-rw" group-title="🇧🇴 Bolivia 🇧🇴",Vida 17 ()
+http://190.181.61.93:8000/play/a00f/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/jLu43GbScLjwS1-eCuDK6yv7viXd3A1NxjsUf2Lm5dyL_4XoForeaSgW0nwEj2O8067toP47ivexrS51nJyV=w240-h480-rw" group-title="🇧🇴 Bolivia 🇧🇴",Zuraca ()
+https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8
+
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="" group-title="🇧🇴 Bolivia 🇧🇴", ()
