@@ -1913,9 +1913,6 @@ https://player.videohost.click/senillosatv/senillosatv/playlist.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://sicarditv.com.ar/static/_3/custom/logo.png?t=2026-08-21+03%3A00%3A49.580918" group-title="🇦🇷 Argentina 🇦🇷",Sicardi (1280x720)
 https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://solivetv.net/wp-content/uploads/2020/09/cropped-logo2.png" group-title="🇦🇷 Argentina 🇦🇷",SO En Vivo (1280x720)
-https://stmv6.voxtvhd.com.br/solivetv/solivetv/playlist.m3u8
-
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://t5satelital.com/wp-content/uploads/2023/09/T5-Satelital-en-vivo-Online.png" group-title="🇦🇷 Argentina 🇦🇷",T5 Satelital (1920x1080)
 https://stream.t5satelital.blog/hls/t5satelitalweb.m3u8
 
@@ -1936,7 +1933,7 @@ https://nd106.republicaservers.com/hls/c8094/index.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://tv.unlp.edu.ar/wp-content/uploads/2026/02/cropped-Marca-UNLP-TV-sin-fondo.png" group-title="🇦🇷 Argentina 🇦🇷",Universidad Nacional de La Plata (1280x720)
 https://stratus.stream.cespi.unlp.edu.ar/hls/tvunlp.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="http://uniteve.com.ar/wp-content/themes/uniteve-2017/img/header-logo.png" group-title="🇦🇷 Argentina 🇦🇷",Universidad Nacional de Villa Maria (1280x720) Uniteve
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_n1fbX7TLjTbh-nPgXMaKf3oNIhFVInZBLXvH9Ff4bPBHM=s160-c-k-c0x00ffffff-no-rj" group-title="🇦🇷 Argentina 🇦🇷",Universidad Nacional de Villa Maria (1280x720) Uniteve
 https://vivo.solumedia.com:19360/uniteve/uniteve.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://villamantero.ar/img/logo.png" group-title="🇦🇷 Argentina 🇦🇷",Villa Mantero (960x540)
@@ -2603,7 +2600,7 @@ http://181.78.82.130:8000/play/a0o1/index.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kmRujFR3yk0tpTnvbX6ozKfEvyOWxcuRhsRyLsnpVq7Ps=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Regional del Oriente (720x480)
 http://181.78.211.244:8005/play/a08c/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canaltv3.com/wp-content/uploads/2025/03/cropped-logo1.jpeg" group-title="🇨🇴 Colombia 🇨🇴",Canal 3 (1280x720)
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/RW81rVn9HyFVlSVuTI_qI7-LQRXyMIpY8S98VwH328OM2nlLTYES17ikfGIr4CJMtl_A6wUQwA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canal 3 (1280x720)
 https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/5S-lZxuY8jTqzLXHKAzzVvVDpqRdMxMng7Zwqk5Mz4mEZjnM45F6jivNR8XVemQy25G3LvK0fQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canica (640x360)
@@ -2878,7 +2875,7 @@ http://205.235.6.29:8000/play/a0wp/index.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/IGv0OBoIPd9VbS3nWMqW9ReTSjsmHm8t0E5tmrv2XJ_a2DXLvPIdBP1ODRLsUe7XfdJ7vdMQyPy_Kc2ysVnOzQI=w240-h480-rw" group-title="🇪🇨 Ecuador 🇪🇨",Metropoli Medios (1280x720)
 https://eu1.servers10.com:8081/8214/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://oromartv.com/_next/image?url=%2Fimages%2FOTV400.png" group-title="🇪🇨 Ecuador 🇪🇨",OroMar (1920x1080)
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/DtJLmPZtXzI6y_YyWek7x5-YOCrPempWwzKeS3xHCbmwOjJ5flOIycX1mql41GCWv0Iimg-pLLg=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇨 Ecuador 🇪🇨",OroMar (1920x1080)
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/DtJLmPZtXzI6y_YyWek7x5-YOCrPempWwzKeS3xHCbmwOjJ5flOIycX1mql41GCWv0Iimg-pLLg=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇨 Ecuador 🇪🇨",OroMar+ (1920x1080)
@@ -3020,7 +3017,7 @@ https://video.hostingcaaguazu.com:19360/rbtv/rbtv.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://reddigitalsanpedro.com.py/wp-content/uploads/2024/05/LOGO-RED-DIGITAL-Mario-Luis-Ledezma-Acosta-e1766162089696.png" group-title="🇵🇾 Paraguay 🇵🇾",Red Digital (1920x1080) San Pedro
 https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://ss-static-01.esmsv.com/id/115480/galeriaimagenes/obtenerimagen/?width=115&height=64&id=sitio_logo&ultimaModificacion=2026-08-21+23%3A36%3A22" group-title="🇵🇾 Paraguay 🇵🇾",Red Interior (1280x720)
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://ss-cnt-001c.esmsv.com/r/content/host2/500dd74b9363b12c37d38aad1bd5e0c3/img/logo.png" group-title="🇵🇾 Paraguay 🇵🇾",Red Interior (1280x720)
 https://video.wilohosting.com:19360/redinteriortv/redinteriortv.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/46YfvP8lSxLQVDdDR5DNJAQA3I2CIhcoB-ySOr3i4tI8vf0BHz_dOGRjaUh3zld8vXlujs_2oQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇵🇾 Paraguay 🇵🇾",Regional Yaguaron (1280x720) Canal 12
@@ -3174,7 +3171,7 @@ https://www.streaming507.net:19360/videofabulosa/videofabulosa.m3u8
 #EXTINF:    Iskhodnyy="✔️ПС✅"                  tvg-logo="https://platform-upload.cdn-brlogic.com/252023/logo-horizontal/eb50c137398563b8ba50e40cd5c72ddf.png" group-title="🇵🇦 Panama 🇵🇦",Fabulosa Estereo 100.5 FM (1920x1080)
 https://www.streaming507.net:19360/videofabulosa/Source.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Планета✅"                  tvg-logo="https://planet1009.net/wp-content/uploads/2025/09/cropped-planet_logo_400-e1757994553399.png" group-title="🇵🇦 Panama 🇵🇦",Planet 100.9 FM (1920x1080)
+#EXTINF:    Iskhodnyy="✔️Планета✅"                  tvg-logo="https://panel.planet1009.net/uploads/images/2026/11/d35a7bf5bfe4000cb33a15a7.png" group-title="🇵🇦 Panama 🇵🇦",Planet 100.9 FM (1920x1080)
 https://streamlov.alsolnet.com/planet1009fm/live/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️РА✅"                  tvg-logo="https://platform-upload.cdn-brlogic.com/253166/logo-horizontal/c58e9bf5473040817b5c350cd0f8561d.png" group-title="🇵🇦 Panama 🇵🇦",Radio Ancon (1920x1080)
