@@ -2532,305 +2532,282 @@ https://stream.wapptv.cl/video/index.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/jDekj8t7y-OsSsHjOJElLWQFk71Iqna-Ac1Tg3TTpQG_KNkoFbr5vR7kMfCM0Fku0q1aCpL3hI4=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",ANC ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/jDekj8t7y-OsSsHjOJElLWQFk71Iqna-Ac1Tg3TTpQG_KNkoFbr5vR7kMfCM0Fku0q1aCpL3hI4=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",ANC (1280x720)
 https://live.amelbatv.co:81/anctvlive/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://aupurtv.co/assets/aupur-BRVNU_Xs.png" group-title="🇨🇴 Colombia 🇨🇴",Aupur ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://aupurtv.co/assets/aupur-BRVNU_Xs.png" group-title="🇨🇴 Colombia 🇨🇴",Aupur (1920x1080)
 https://canal.aupurtv.co/live/stream/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/Z72i4gv9aWFiCAE1w6v8ND_oKplJPURNxcdoM2K8dTe0ezSqwx8YHHY2DU0Xur6Ke6ym-0viVQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Blu ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/Z72i4gv9aWFiCAE1w6v8ND_oKplJPURNxcdoM2K8dTe0ezSqwx8YHHY2DU0Xur6Ke6ym-0viVQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Blu (1280x720)
 https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/UGRXoNwtYYWUHvRjU7LoITCQ-Ass3RbOfI2lD6lPQyDtGI568arc4TKTWGio0ndy_gM2hH9NWw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Buenisima Radio ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/UGRXoNwtYYWUHvRjU7LoITCQ-Ass3RbOfI2lD6lPQyDtGI568arc4TKTWGio0ndy_gM2hH9NWw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Buenisima Radio (1280x720)
 https://canal.mediaserver.com.co/live/buenisimatv.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.bumtelevision.com.co/wp-content/uploads/2024/05/cropped-Logo-BUM_TV-Alta-institucional-scaled-1-164x64.png" group-title="🇨🇴 Colombia 🇨🇴",BUM Televisión ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.bumtelevision.com.co/wp-content/uploads/2024/05/cropped-Logo-BUM_TV-Alta-institucional-scaled-1-164x64.png" group-title="🇨🇴 Colombia 🇨🇴",BUM Televisión (1280x720)
 https://video.ejeserver.com/live/visiondorada.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/PlfbdktqV639rSRKXaAA6UHKrte8JnRn1plNniS4tJbVKOc6fbDsUq6E4qQ-NJQq8VhVQlqw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",BUM Televisión ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/PlfbdktqV639rSRKXaAA6UHKrte8JnRn1plNniS4tJbVKOc6fbDsUq6E4qQ-NJQq8VhVQlqw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",BUM Televisión (1280x720)
 https://movil.ejeserver.com/live/visiondorada.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/loVGJnaqYvNUqWS8kMZZGXabRHHuZi8lKB_rrjmVbEDvJI1hda7kTZAHi2C_SjRF4m0Jpq-daPY=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",CableNoticias ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/loVGJnaqYvNUqWS8kMZZGXabRHHuZi8lKB_rrjmVbEDvJI1hda7kTZAHi2C_SjRF4m0Jpq-daPY=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",CableNoticias (1920x1080)
 http://181.78.211.244:8005/play/a09u/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/loVGJnaqYvNUqWS8kMZZGXabRHHuZi8lKB_rrjmVbEDvJI1hda7kTZAHi2C_SjRF4m0Jpq-daPY=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",CableNoticias ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/loVGJnaqYvNUqWS8kMZZGXabRHHuZi8lKB_rrjmVbEDvJI1hda7kTZAHi2C_SjRF4m0Jpq-daPY=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",CableNoticias (1920x1080)
 https://app-videoplayer-proxy-prod-eu-001.azurewebsites.net/proxy/live/ngrp:cable09061970_all/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mpEoYlpoKuqbNBH-dAVrDKwrl7ENbBBW120uwj8kMxtA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Sincelejo () Canal 8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mpEoYlpoKuqbNBH-dAVrDKwrl7ENbBBW120uwj8kMxtA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Sincelejo (852x480) Canal 8
 http://181.78.21.38:8000/play/a0df/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canal12valledupar.com/assets/logoc.png" group-title="🇨🇴 Colombia 🇨🇴",Valledupar () Canal 12
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canal12valledupar.com/assets/logoc.png" group-title="🇨🇴 Colombia 🇨🇴",Valledupar (1920x1080) Canal 12
 http://181.78.8.199:8000/play/a0e4/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://fileswp.canalcapital.gov.co/wp-content/uploads/2025/11/14095544/capital_logo_menu.png" group-title="🇨🇴 Colombia 🇨🇴",Capital ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://fileswp.canalcapital.gov.co/wp-content/uploads/2025/11/14095544/capital_logo_menu.png" group-title="🇨🇴 Colombia 🇨🇴",Capital (720x480)
 http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://new.opencaster.com/uploads/logos/logo_142_1754063328.png" group-title="🇨🇴 Colombia 🇨🇴",CableTelco Córdoba ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://new.opencaster.com/uploads/logos/logo_142_1754063328.png" group-title="🇨🇴 Colombia 🇨🇴",CableTelco Córdoba (1280x720)
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/j5c-biD-Oj1DkH79NEPRUD_ByQTCPk2-eQuNLNd4ALgLWCYY8JjG0Izn8xmctxpMc8nUVzRl6qA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Congreso ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/j5c-biD-Oj1DkH79NEPRUD_ByQTCPk2-eQuNLNd4ALgLWCYY8JjG0Izn8xmctxpMc8nUVzRl6qA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Congreso (1280x720)
 http://181.78.82.130:8000/play/a0s1/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/j5c-biD-Oj1DkH79NEPRUD_ByQTCPk2-eQuNLNd4ALgLWCYY8JjG0Izn8xmctxpMc8nUVzRl6qA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Congreso ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/j5c-biD-Oj1DkH79NEPRUD_ByQTCPk2-eQuNLNd4ALgLWCYY8JjG0Izn8xmctxpMc8nUVzRl6qA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Congreso (720x480)
 http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.micanal2.tv/wp-content/uploads/2020/06/Logos.jpg" group-title="🇨🇴 Colombia 🇨🇴",Canal 2 ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.micanal2.tv/wp-content/uploads/2020/06/Logos.jpg" group-title="🇨🇴 Colombia 🇨🇴",Canal 2 (1280x720)
 https://stream2.micanal2.tv/hls/canal2.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m0YT8fOe6wDIYFbBjJ2ybnTOe5xQBdrUDxYuTSH4vE1UY=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Yopal () Canal Dos
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m0YT8fOe6wDIYFbBjJ2ybnTOe5xQBdrUDxYuTSH4vE1UY=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Yopal (1280x720) Canal Dos
 http://131.221.41.94/hls/canal2.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canalinstitucional.tv/themes/custom/ci_redesign/images/logo-ci.png" group-title="🇨🇴 Colombia 🇨🇴",Institucional ()
-http://190.109.2.92:8000/play/a00z/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/KPWZpJUCiqo28r44en69wZ9D0dH8MHpB84k2HiqIXCY983phmV0myaQlz3zswSHRRAmWHe9N=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Institucional ()
-http://138.121.15.230:9002/CANAL-INSTITUCIONAL/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canalinstitucional.tv/themes/custom/ci_redesign/images/logo-ci.png" group-title="🇨🇴 Colombia 🇨🇴",Institucional ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canalinstitucional.tv/themes/custom/ci_redesign/images/logo-ci.png" group-title="🇨🇴 Colombia 🇨🇴",Institucional (1280x720)
 https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canalinstitucional.tv/themes/custom/ci_redesign/images/logo-ci.png" group-title="🇨🇴 Colombia 🇨🇴",Institucional (720x480)
+http://190.109.2.92:8000/play/a00z/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/KPWZpJUCiqo28r44en69wZ9D0dH8MHpB84k2HiqIXCY983phmV0myaQlz3zswSHRRAmWHe9N=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Institucional (720x480)
+http://138.121.15.230:9002/CANAL-INSTITUCIONAL/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canalnets.com/wp-content/uploads/2022/05/netslogo.png" group-title="🇨🇴 Colombia 🇨🇴",Redes ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canalnets.com/wp-content/uploads/2022/05/netslogo.png" group-title="🇨🇴 Colombia 🇨🇴",Redes (1280x720)
 https://movil.ejeserver.com/live/nets.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/9Y4M1CRevnnlCOo-mBq7fXcNx2G6x5F7VTXgA8o6TwN1SlNSTgPLbMkbU-QEISo0Lo2XD8AQJbFMCac_8dN-9Q=w240-h480-rw" group-title="🇨🇴 Colombia 🇨🇴",Redes ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/9Y4M1CRevnnlCOo-mBq7fXcNx2G6x5F7VTXgA8o6TwN1SlNSTgPLbMkbU-QEISo0Lo2XD8AQJbFMCac_8dN-9Q=w240-h480-rw" group-title="🇨🇴 Colombia 🇨🇴",Redes (1280x720)
 https://video.ejeserver.com/live/nets.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/iok1u_sMLVh1vKOTp3uvqYTJEytl7qxBn2mWvg50ktioJnSyouM9dUM43cxMI_6YEm63LFEx-W_iCim1rtvKWw=s48-rw" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional ()
-http://190.121.140.222:8081/CARACOL/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/iok1u_sMLVh1vKOTp3uvqYTJEytl7qxBn2mWvg50ktioJnSyouM9dUM43cxMI_6YEm63LFEx-W_iCim1rtvKWw=s48-rw" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/iok1u_sMLVh1vKOTp3uvqYTJEytl7qxBn2mWvg50ktioJnSyouM9dUM43cxMI_6YEm63LFEx-W_iCim1rtvKWw=s48-rw" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional (1920x1080)
 http://181.205.130.194:4000/play/a0dl
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/T8ZARdsnMhuH8TIljdOXbE17hxA1N1Hb2c5fWQSX7h8cfOpIdvBJgvrdkU4VZJNC5lBWqkD12I0=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/T8ZARdsnMhuH8TIljdOXbE17hxA1N1Hb2c5fWQSX7h8cfOpIdvBJgvrdkU4VZJNC5lBWqkD12I0=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional (1920x1080)
 http://38.134.250.110:8000/play/a00i/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/T8ZARdsnMhuH8TIljdOXbE17hxA1N1Hb2c5fWQSX7h8cfOpIdvBJgvrdkU4VZJNC5lBWqkD12I0=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/iok1u_sMLVh1vKOTp3uvqYTJEytl7qxBn2mWvg50ktioJnSyouM9dUM43cxMI_6YEm63LFEx-W_iCim1rtvKWw=s48-rw" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional (1280x720)
+http://190.121.140.222:8081/CARACOL/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/T8ZARdsnMhuH8TIljdOXbE17hxA1N1Hb2c5fWQSX7h8cfOpIdvBJgvrdkU4VZJNC5lBWqkD12I0=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional (720x480)
 http://200.59.191.177:8000/play/a004/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canaltro.com/wp-content/uploads/2024/06/logo-TRO.png" group-title="🇨🇴 Colombia 🇨🇴",Regional del Oriente ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canaltro.com/wp-content/uploads/2024/06/logo-TRO.png" group-title="🇨🇴 Colombia 🇨🇴",Regional del Oriente (720x480)
 http://181.78.82.130:8000/play/a0o1/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kmRujFR3yk0tpTnvbX6ozKfEvyOWxcuRhsRyLsnpVq7Ps=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Regional del Oriente ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kmRujFR3yk0tpTnvbX6ozKfEvyOWxcuRhsRyLsnpVq7Ps=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Regional del Oriente (720x480)
 http://181.78.211.244:8005/play/a08c/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canaltv3.com/wp-content/uploads/2025/03/cropped-logo1.jpeg" group-title="🇨🇴 Colombia 🇨🇴",Canal 3 ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canaltv3.com/wp-content/uploads/2025/03/cropped-logo1.jpeg" group-title="🇨🇴 Colombia 🇨🇴",Canal 3 (1280x720)
 https://streaming.telenetdigital.net.co:8086/canal3tv/stream.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/5S-lZxuY8jTqzLXHKAzzVvVDpqRdMxMng7Zwqk5Mz4mEZjnM45F6jivNR8XVemQy25G3LvK0fQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canica ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/5S-lZxuY8jTqzLXHKAzzVvVDpqRdMxMng7Zwqk5Mz4mEZjnM45F6jivNR8XVemQy25G3LvK0fQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canica (640x360)
 https://stmv4.voxtvhd.com.br/canicatv/canicatv/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol HD2 ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol HD2 (1920x1080)
 http://181.78.14.26:4000/play/a00d/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol HD2 ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol HD2 (1920x1080)
 http://181.78.79.131:8000/play/a0uo
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol HD2 ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol HD2 (1280x720)
 http://190.109.2.92:8000/play/a05u/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LsSWGuj-sxW8ungK3NS_2pUnrx2xclr_fQxEwY-zPdQbBNKH8HBDikmz6vjnT41zr4UF1EG3=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol InterNacional ()
-http://201.216.147.90:8729/play/a01v
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LsSWGuj-sxW8ungK3NS_2pUnrx2xclr_fQxEwY-zPdQbBNKH8HBDikmz6vjnT41zr4UF1EG3=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol InterNacional ()
-http://45.5.117.57:8200/play/a0e9/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LsSWGuj-sxW8ungK3NS_2pUnrx2xclr_fQxEwY-zPdQbBNKH8HBDikmz6vjnT41zr4UF1EG3=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol InterNacional ()
-http://45.238.141.222:8000/play/a0oo/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LsSWGuj-sxW8ungK3NS_2pUnrx2xclr_fQxEwY-zPdQbBNKH8HBDikmz6vjnT41zr4UF1EG3=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol InterNacional ()
-http://168.196.127.137:6001/play/a09m/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LsSWGuj-sxW8ungK3NS_2pUnrx2xclr_fQxEwY-zPdQbBNKH8HBDikmz6vjnT41zr4UF1EG3=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol InterNacional ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LsSWGuj-sxW8ungK3NS_2pUnrx2xclr_fQxEwY-zPdQbBNKH8HBDikmz6vjnT41zr4UF1EG3=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol InterNacional (720x540)
 https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LsSWGuj-sxW8ungK3NS_2pUnrx2xclr_fQxEwY-zPdQbBNKH8HBDikmz6vjnT41zr4UF1EG3=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol InterNacional (720x480)
+http://201.216.147.90:8729/play/a01v
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LsSWGuj-sxW8ungK3NS_2pUnrx2xclr_fQxEwY-zPdQbBNKH8HBDikmz6vjnT41zr4UF1EG3=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol InterNacional (720x480)
+http://45.5.117.57:8200/play/a0e9/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LsSWGuj-sxW8ungK3NS_2pUnrx2xclr_fQxEwY-zPdQbBNKH8HBDikmz6vjnT41zr4UF1EG3=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol InterNacional (720x480)
+http://45.238.141.222:8000/play/a0oo/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LsSWGuj-sxW8ungK3NS_2pUnrx2xclr_fQxEwY-zPdQbBNKH8HBDikmz6vjnT41zr4UF1EG3=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caracol InterNacional (720x480)
+http://168.196.127.137:6001/play/a09m/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",CaraCol ()
+#EXTINF:    Iskhodnyy="✔️✅"          
+tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",CaraCol (720x480)
 http://181.205.130.194:4000/play/a0ck
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",CaraCol ()
-http://181.205.130.194:4000/play/a0dz
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",CaraCol ()
-http://181.225.190.242:8000/play/a00q
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",CaraCol ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",CaraCol (720x480)
 http://200.59.191.177:8000/play/a001/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nN1qZ5K9W6rr-Oz3JDC-zscRUfR3w4EmbgiPa6f10CJW493aO5FfVYqa-HQrMXlMNHKMZHFzvw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",CaraCol ()
-http://200.122.232.149:8000/play/a020/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nOLmFQO7Qz1uU7qqBN6FVFqXwJPvIUR3E_GjhmZuAr4wR8iKqXdigO5q5PJoIXpkPEwUSdxzRg=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Ciudad ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/nOLmFQO7Qz1uU7qqBN6FVFqXwJPvIUR3E_GjhmZuAr4wR8iKqXdigO5q5PJoIXpkPEwUSdxzRg=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Ciudad (720x480)
 http://138.121.15.230:9002/CITY-TV/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ygpJ1oBwjKUc65JsFNHuYWgujLd31aazrTBSJmBaRHJ31AUIm4ZA8q9LW7Gf-xfXYFyGe8xqUQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Claro Musica ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ygpJ1oBwjKUc65JsFNHuYWgujLd31aazrTBSJmBaRHJ31AUIm4ZA8q9LW7Gf-xfXYFyGe8xqUQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Claro Musica (720x480)
 http://45.171.64.30:6060/play/a010
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ygpJ1oBwjKUc65JsFNHuYWgujLd31aazrTBSJmBaRHJ31AUIm4ZA8q9LW7Gf-xfXYFyGe8xqUQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Claro Musica ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ygpJ1oBwjKUc65JsFNHuYWgujLd31aazrTBSJmBaRHJ31AUIm4ZA8q9LW7Gf-xfXYFyGe8xqUQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Claro Musica (720x480)
 http://45.171.64.30:6060/play/a010/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/BSQKHQXPNBHRBKaWiAuM8NwI4FowgMM78N2iZgfXPGq53ZgKA0WdWQJjDWhF11uyZOjXWBE-wJw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canal Nacional de Cable Bugavisión ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/BSQKHQXPNBHRBKaWiAuM8NwI4FowgMM78N2iZgfXPGq53ZgKA0WdWQJjDWhF11uyZOjXWBE-wJw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canal Nacional de Cable Bugavisión (1280x720)
 https://movil.ejeserver.com/live/cncbuga.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/BSQKHQXPNBHRBKaWiAuM8NwI4FowgMM78N2iZgfXPGq53ZgKA0WdWQJjDWhF11uyZOjXWBE-wJw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canal Nacional de Cable Bugavisión ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/BSQKHQXPNBHRBKaWiAuM8NwI4FowgMM78N2iZgfXPGq53ZgKA0WdWQJjDWhF11uyZOjXWBE-wJw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canal Nacional de Cable Bugavisión (1280x720)
 https://video.ejeserver.com/live/cncbuga.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/oN2htwrRndEd7zEao4lzr7xrJUBXWUhakA__toNXmKrgtTlu-JR7mWpd58eMjWKyKxuiQRVP=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canal Nacional de Cable Pereira ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/oN2htwrRndEd7zEao4lzr7xrJUBXWUhakA__toNXmKrgtTlu-JR7mWpd58eMjWKyKxuiQRVP=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canal Nacional de Cable Pereira (1280x720)
 https://cloudvideo.servers10.com:8081/latinchaneltv/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lA91ZILh8zm-2ocGoSYFrBBASjAeBFHu4gty7YmJTYX0Y=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canal Nacional de Cable Santander de Quilichao ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lA91ZILh8zm-2ocGoSYFrBBASjAeBFHu4gty7YmJTYX0Y=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canal Nacional de Cable Santander de Quilichao (854x480)
 https://movil.ejeserver.com/live/cncsantander.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lA91ZILh8zm-2ocGoSYFrBBASjAeBFHu4gty7YmJTYX0Y=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canal Nacional de Cable Santander de Quilichao ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lA91ZILh8zm-2ocGoSYFrBBASjAeBFHu4gty7YmJTYX0Y=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Canal Nacional de Cable Santander de Quilichao (854x480)
 https://video.ejeserver.com/live/cncsantander.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://eduvision.com.co/wp-content/uploads/2021/07/cropped-logo_etdearadio-copia-2.png" group-title="🇨🇴 Colombia 🇨🇴",EduVision ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://eduvision.com.co/wp-content/uploads/2021/07/cropped-logo_etdearadio-copia-2.png" group-title="🇨🇴 Colombia 🇨🇴",EduVision (1920x1080)
 https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mWLsllzA61pju1PBQxrdxcoCRymD4_N-n7YuYDU8-q5w=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Hogar ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mWLsllzA61pju1PBQxrdxcoCRymD4_N-n7YuYDU8-q5w=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Hogar (1920x1080)
 http://181.78.211.244:8005/play/a06w/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://huilatv.com/wp-content/uploads/2025/03/LOGO-HUILA-TV-EDITABLE-OCLORES-768x429.png" group-title="🇨🇴 Colombia 🇨🇴",Huila ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://huilatv.com/wp-content/uploads/2025/03/LOGO-HUILA-TV-EDITABLE-OCLORES-768x429.png" group-title="🇨🇴 Colombia 🇨🇴",Huila (1280x720)
 https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/8EsgZDSfAHcBcqmrlhvMIWJYFMrLz0mbWphpOUH0CDffdcMvTIrCwm3oe6DApgwAcieCbdoLe8-3c1jlsk9i5OI=w240-h480-rw" group-title="🇨🇴 Colombia 🇨🇴",La Kalle ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/8EsgZDSfAHcBcqmrlhvMIWJYFMrLz0mbWphpOUH0CDffdcMvTIrCwm3oe6DApgwAcieCbdoLe8-3c1jlsk9i5OI=w240-h480-rw" group-title="🇨🇴 Colombia 🇨🇴",La Kalle (1280x720)
 https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://masmusica.fm/wp-content/uploads/2021/06/logommusica.png" group-title="🇨🇴 Colombia 🇨🇴",+ Música Frecuencia Modulada ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://masmusica.fm/wp-content/uploads/2021/06/logommusica.png" group-title="🇨🇴 Colombia 🇨🇴",+ Música Frecuencia Modulada (1280x720)
 https://movil.ejeserver.com/live/masmusica.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/gW3R4Yz02yenpjxwvH2Lll11hLlOVoMsKrhiYvZreG2G9R-9t3U5dHpILVMil_3ZGC-UHW_x7Y1Op2SpqvxOSMc=w240-h480-rw" group-title="🇨🇴 Colombia 🇨🇴",+ Música Frecuencia Modulada ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/gW3R4Yz02yenpjxwvH2Lll11hLlOVoMsKrhiYvZreG2G9R-9t3U5dHpILVMil_3ZGC-UHW_x7Y1Op2SpqvxOSMc=w240-h480-rw" group-title="🇨🇴 Colombia 🇨🇴",+ Música Frecuencia Modulada (1280x720)
 https://video.ejeserver.com/live/masmusica.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canalmci.com.co/wp-content/uploads/2026/11/MMMM1.png" group-title="🇨🇴 Colombia 🇨🇴",MCI ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canalmci.com.co/wp-content/uploads/2026/11/MMMM1.png" group-title="🇨🇴 Colombia 🇨🇴",MCI (1280x720)
 https://video.ejeserver.com/live/mcitelevision.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/AtEHThvo3pDwM5lm8dSkFpQybLt9VKn2CpHS8wQQiWd4gdS6LxhciFjunPv2aruCerlUOD5mK2s=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Momento 24 ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/AtEHThvo3pDwM5lm8dSkFpQybLt9VKn2CpHS8wQQiWd4gdS6LxhciFjunPv2aruCerlUOD5mK2s=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Momento 24 (1920x1080)
 https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://90minutos.co/wp-content/themes/90min-theme/img/logo-90minutos.png" group-title="🇨🇴 Colombia 🇨🇴",Noticiero 90 Minutos ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://90minutos.co/wp-content/themes/90min-theme/img/logo-90minutos.png" group-title="🇨🇴 Colombia 🇨🇴",Noticiero 90 Minutos (1920x1080)
 https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/7rNWCdgymGkXX6K6D7UIotKOV2hQqQDh9-bP4W3SXL5TxchoAACL9WlMxoN3K6th1RhcURDihA4=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Noticiero 90 Minutos ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/7rNWCdgymGkXX6K6D7UIotKOV2hQqQDh9-bP4W3SXL5TxchoAACL9WlMxoN3K6th1RhcURDihA4=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Noticiero 90 Minutos (1920x1080)
 https://live-edge-par-1.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/live-5000/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://nstvcolombia.com/wp-content/uploads/2026/10/cropped-cropped-LOGO-HORIZONTAL.png" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Señal ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://nstvcolombia.com/wp-content/uploads/2026/10/cropped-cropped-LOGO-HORIZONTAL.png" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Señal (1920x1080)
 https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/_y0EzI9AjR_uBF3BHwF7U5clS4sxz_BiZDcZSN228ywmRQmHZ9JWpUPVs-nmvzjftSyxMEYFUw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Señal ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/_y0EzI9AjR_uBF3BHwF7U5clS4sxz_BiZDcZSN228ywmRQmHZ9JWpUPVs-nmvzjftSyxMEYFUw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Señal (1920x1080)
 http://138.186.23.7:22281/nstv/nstv/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/_y0EzI9AjR_uBF3BHwF7U5clS4sxz_BiZDcZSN228ywmRQmHZ9JWpUPVs-nmvzjftSyxMEYFUw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Señal ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/_y0EzI9AjR_uBF3BHwF7U5clS4sxz_BiZDcZSN228ywmRQmHZ9JWpUPVs-nmvzjftSyxMEYFUw=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Señal (1920x1080)
 https://vcp3.myplaytv.com/nstv/nstv/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.ntn24.com/__assets/images/logo.png" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Tele Noticias 24 Horas ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.ntn24.com/__assets/images/logo.png" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Tele Noticias 24 Horas (1920x1080)
 https://stream1.bitred.cl/ntn24/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/gL9W31c7XyR520N88pnXfQxk94Ug4RLuPrR2n9lqvEbAIm9edvJ7OflcvwXchUry7ocnG6KO=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Tele Noticias 24 Horas ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/gL9W31c7XyR520N88pnXfQxk94Ug4RLuPrR2n9lqvEbAIm9edvJ7OflcvwXchUry7ocnG6KO=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Tele Noticias 24 Horas (1920x1080)
 http://181.78.12.119:16123/play/ch80/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/gL9W31c7XyR520N88pnXfQxk94Ug4RLuPrR2n9lqvEbAIm9edvJ7OflcvwXchUry7ocnG6KO=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Tele Noticias 24 Horas ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/gL9W31c7XyR520N88pnXfQxk94Ug4RLuPrR2n9lqvEbAIm9edvJ7OflcvwXchUry7ocnG6KO=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Tele Noticias 24 Horas (720x480)
 http://181.224.200.5:2277/play/a026/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/koHSzbXtkyksiIS5DJKqTXZZFLNUppVO019MzecizdEWZXhigM7rAVWQnAjsQCkXTa-Fn1VrtA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Tele Internacional ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/koHSzbXtkyksiIS5DJKqTXZZFLNUppVO019MzecizdEWZXhigM7rAVWQnAjsQCkXTa-Fn1VrtA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Tele Internacional (1920x1080)
 https://stream1.bitred.cl/nuestra-tele/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/koHSzbXtkyksiIS5DJKqTXZZFLNUppVO019MzecizdEWZXhigM7rAVWQnAjsQCkXTa-Fn1VrtA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Tele Internacional ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/koHSzbXtkyksiIS5DJKqTXZZFLNUppVO019MzecizdEWZXhigM7rAVWQnAjsQCkXTa-Fn1VrtA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Tele Internacional (1920x1080)
 http://170.238.200.199/nuestra-tele/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/koHSzbXtkyksiIS5DJKqTXZZFLNUppVO019MzecizdEWZXhigM7rAVWQnAjsQCkXTa-Fn1VrtA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Tele Internacional ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/koHSzbXtkyksiIS5DJKqTXZZFLNUppVO019MzecizdEWZXhigM7rAVWQnAjsQCkXTa-Fn1VrtA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nuestra Tele Internacional (1920x1080)
 http://181.78.8.199:8000/play/a0a8/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://telepacifico.com/images/telepacifico/LOGOS/Mesa_de_trabajo_1LOGO_ORIGEN_BLANCO.png" group-title="🇨🇴 Colombia 🇨🇴",Origen ()
-https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC022/022/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=768,fit=crop,q=95/AE072Rb0M7SPvkWr/logo-AGBzMwVW8xFxW3Lm.png" group-title="🇨🇴 Colombia 🇨🇴",Panche ()
-https://vs20.live.opencaster.com/panche_3c70d368/index.m3u8
-
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/7PyAg-CIJTjs29VYj7FXIabBnO8k3mups32PZhCS8D4h1jprrvl79AmxBIwDhUicRWwoyR77=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radiola ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/7PyAg-CIJTjs29VYj7FXIabBnO8k3mups32PZhCS8D4h1jprrvl79AmxBIwDhUicRWwoyR77=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radiola (720x480)
 http://158.172.217.18:8000/play/a01k/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/T8ZARdsnMhuH8TIljdOXbE17hxA1N1Hb2c5fWQSX7h8cfOpIdvBJgvrdkU4VZJNC5lBWqkD12I0=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional hd2 ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/T8ZARdsnMhuH8TIljdOXbE17hxA1N1Hb2c5fWQSX7h8cfOpIdvBJgvrdkU4VZJNC5lBWqkD12I0=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional HD2 (1920x1080)
 http://181.78.14.26:4000/play/a07m/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/XYHQ_UbaNkjSbi-v9spMGhJu4FotnjZOUWkriSrUD-_VMpnTiE26BpX-uGAhX8zEsoNqtDxElQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional + ()
-http://45.224.96.220:18000/play/a098/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/XYHQ_UbaNkjSbi-v9spMGhJu4FotnjZOUWkriSrUD-_VMpnTiE26BpX-uGAhX8zEsoNqtDxElQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional + ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/XYHQ_UbaNkjSbi-v9spMGhJu4FotnjZOUWkriSrUD-_VMpnTiE26BpX-uGAhX8zEsoNqtDxElQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional + (1920x1080)
 http://45.226.205.96:48000/play/a0af/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/XYHQ_UbaNkjSbi-v9spMGhJu4FotnjZOUWkriSrUD-_VMpnTiE26BpX-uGAhX8zEsoNqtDxElQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional + ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/XYHQ_UbaNkjSbi-v9spMGhJu4FotnjZOUWkriSrUD-_VMpnTiE26BpX-uGAhX8zEsoNqtDxElQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional + (1280x720)
 https://rcntv-rcnmas-1-us.roku.wurl.tv/3000.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/XYHQ_UbaNkjSbi-v9spMGhJu4FotnjZOUWkriSrUD-_VMpnTiE26BpX-uGAhX8zEsoNqtDxElQ=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional + (960x540)
+http://45.224.96.220:18000/play/a098/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FNOVELAS.png&auto=format&auto=compress&fit=max" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional Novelas ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FNOVELAS.png&auto=format&auto=compress&fit=max" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional Novelas (1920x1080)
 https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FNOVELAS.png&auto=format&auto=compress&fit=max" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional Novelas ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FNOVELAS.png&auto=format&auto=compress&fit=max" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional Novelas (1920x1080)
 https://stream1.bitred.cl/rcn-novelas/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FNOVELAS.png&auto=format&auto=compress&fit=max" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional Novelas ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FNOVELAS.png&auto=format&auto=compress&fit=max" group-title="🇨🇴 Colombia 🇨🇴",Radio Cadena Nacional Novelas (1280x720)
 https://streaming.onnethn.com/RCN_NOVELAS/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LeXtT44vir5RWlg8od4Vo4Shw4U8Jx4RK2SLoyPrVVLyfv7MjGKBd3es8-m-NKsKXQIakT4niA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Red+ ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LeXtT44vir5RWlg8od4Vo4Shw4U8Jx4RK2SLoyPrVVLyfv7MjGKBd3es8-m-NKsKXQIakT4niA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Red+ (1920x1080)
 https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/06.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LeXtT44vir5RWlg8od4Vo4Shw4U8Jx4RK2SLoyPrVVLyfv7MjGKBd3es8-m-NKsKXQIakT4niA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Red+ ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/LeXtT44vir5RWlg8od4Vo4Shw4U8Jx4RK2SLoyPrVVLyfv7MjGKBd3es8-m-NKsKXQIakT4niA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Red+ (1920x1080)
 https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.santel.info/wp-content/uploads/2023/05/cropped-santel-logo-radio-y-tv-2019-100x58.png" group-title="🇨🇴 Colombia 🇨🇴",SanTel ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.santel.info/wp-content/uploads/2023/05/cropped-santel-logo-radio-y-tv-2019-100x58.png" group-title="🇨🇴 Colombia 🇨🇴",SanTel (1280x720)
 https://tv3.bitstreaming.net:3540/live/santeltvlive.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kvyM87muj0HzlIif8xdBKNK4Z2Q4TNSSAw3kkdad96I0o=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",SanTel ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kvyM87muj0HzlIif8xdBKNK4Z2Q4TNSSAw3kkdad96I0o=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",SanTel (1280x720)
 https://tv3.bitstreaming.net:3540/santeltvlive/santeltvlive.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/y0AY4F7obOt3mjYeAQbgYNVVQ1bsKPFQaa3TY255hsgwDIFJQL_HDr6KDyBQQ_waHAobS4qrm38=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Señal Colombia ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/y0AY4F7obOt3mjYeAQbgYNVVQ1bsKPFQaa3TY255hsgwDIFJQL_HDr6KDyBQQ_waHAobS4qrm38=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Señal Colombia (720x480)
 http://138.121.15.230:9002/SENAL-COLOMBIA/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/y0AY4F7obOt3mjYeAQbgYNVVQ1bsKPFQaa3TY255hsgwDIFJQL_HDr6KDyBQQ_waHAobS4qrm38=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Señal Colombia ()
-https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/N5Ph_brjFJgtZdsN9KVcNrMqsZSmFLH7mfUOL4hUPTjbYtbwppxVF2sfOlJrZ0BJTUMgioim=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Soona ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/N5Ph_brjFJgtZdsN9KVcNrMqsZSmFLH7mfUOL4hUPTjbYtbwppxVF2sfOlJrZ0BJTUMgioim=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Soona (1280x720)
 https://vs20.live.opencaster.com/soonatv_a1a564a9/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://streamforce360.com/wp-content/uploads/2026/11/streamforce360.png" group-title="🇨🇴 Colombia 🇨🇴",StreamForce 360 ()
-https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/uz8I3zQhOALYccNrIoqD6sskvVOv7EEs6prmtT8UTgE7Nn7-mjFZXkXwRrQ8gyrJkrXC0DA43w=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",StreamForce 360 ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/uz8I3zQhOALYccNrIoqD6sskvVOv7EEs6prmtT8UTgE7Nn7-mjFZXkXwRrQ8gyrJkrXC0DA43w=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",StreamForce 360 (1920x1080)
 https://stmv3.tropicalmoonmedia.com/dreamediatv/dreamediatv/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://streamforce360.com/wp-content/uploads/2026/11/streamforce360.png" group-title="🇨🇴 Colombia 🇨🇴",StreamForce 360 (1280x720)
+https://sistemastr.tropicalmoonmedia.com/live/9E495C5FDA503D7F71037F2D2C5D3FA3/16.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.suram.com.co/assets/logo-suram.png" group-title="🇨🇴 Colombia 🇨🇴",Suram ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.suram.com.co/assets/logo-suram.png" group-title="🇨🇴 Colombia 🇨🇴",Suram (1280x720)
 https://us.streaminghd.cl/suramtv/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://telemocoa10.com/wp-content/uploads/2026/06/cropped-Logo_Canal_10-removebg-preview.png" group-title="🇨🇴 Colombia 🇨🇴",Tele Mocoa () Canal 10
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://telemocoa10.com/wp-content/uploads/2026/06/cropped-Logo_Canal_10-removebg-preview.png" group-title="🇨🇴 Colombia 🇨🇴",Tele Mocoa (1280x720) Canal 10
 https://live.amelbatv.co:81/telemocoalive/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/s3FzywQaj-cMrh4ZKx5WYveoVZ11WUL0rUSUucKaLhUoGaX4m1Q75YBP8VczHAmH67yybLUxXA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Antioquia ()
-https://liveingesta118.cdnmedia.tv/teleantioquialive/dvrlive-1500/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/s3FzywQaj-cMrh4ZKx5WYveoVZ11WUL0rUSUucKaLhUoGaX4m1Q75YBP8VczHAmH67yybLUxXA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Antioquia ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/s3FzywQaj-cMrh4ZKx5WYveoVZ11WUL0rUSUucKaLhUoGaX4m1Q75YBP8VczHAmH67yybLUxXA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Antioquia (720x480)
 http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/s3FzywQaj-cMrh4ZKx5WYveoVZ11WUL0rUSUucKaLhUoGaX4m1Q75YBP8VczHAmH67yybLUxXA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Antioquia ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/s3FzywQaj-cMrh4ZKx5WYveoVZ11WUL0rUSUucKaLhUoGaX4m1Q75YBP8VczHAmH67yybLUxXA=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Antioquia (720x480)
 http://38.134.250.110:8000/play/a012/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://telecaribe.co/wp-content/uploads/2024/04/Logo-2026.png" group-title="🇨🇴 Colombia 🇨🇴",Caribe ()
-https://liveingesta118.cdnmedia.tv/telecaribetvlive/rtmp01-1500/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/7hKW6gfRBJqrbBUE0x80NvVrER5TLffoBbuX8Q4FPcWfFdF8mab2WSk642-EPr8e-fjvFAYaKQA=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caribe ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://telecaribe.co/wp-content/uploads/2024/04/Logo-2026.png" group-title="🇨🇴 Colombia 🇨🇴",Caribe (720x480)
 http://138.121.15.230:9002/TELECARIBE/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/7hKW6gfRBJqrbBUE0x80NvVrER5TLffoBbuX8Q4FPcWfFdF8mab2WSk642-EPr8e-fjvFAYaKQA=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caribe ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/7hKW6gfRBJqrbBUE0x80NvVrER5TLffoBbuX8Q4FPcWfFdF8mab2WSk642-EPr8e-fjvFAYaKQA=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Caribe (720x480)
 http://38.134.250.110:8000/play/a013/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://telecaribe.co/wp-content/uploads/2024/04/Logo-2026.png" group-title="🇨🇴 Colombia 🇨🇴",Caribe ()
-https://liveingesta118.cdnmedia.tv/telecaribetvlive/rtmp02-1500/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://teleislas.gov.co/wp-content/uploads/2019/07/cropped-Teleislas_Logo.png" group-title="🇨🇴 Colombia 🇨🇴",Islas ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://teleislas.gov.co/wp-content/uploads/2019/07/cropped-Teleislas_Logo.png" group-title="🇨🇴 Colombia 🇨🇴",Islas (720x480)
 http://181.78.211.244:8005/play/a08d/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/98Zcj9GAZvfGIRlcRTx2EwC9XwXZuBuMfE2GApsd8315iysTKOL4JBl1XnE8VL8-j7vKaJRX=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Islas ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/98Zcj9GAZvfGIRlcRTx2EwC9XwXZuBuMfE2GApsd8315iysTKOL4JBl1XnE8VL8-j7vKaJRX=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Islas (718x404)
 https://5ab772334c39c.streamlock.net/live-teleislas/teleislas/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ZnTbwnEMAewxxEeEaABlGJ4WeqeM2yA2PWpUO6nbWxKssaeVJxoctUFrjUeskGNXgh-C4iEprQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",MedeLlin ()
 https://liveingesta118.cdnmedia.tv/tvtelemedellinlive/rtmp01-1500//playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/RRJBhulmJzQAhZwSzTfKrGgtpq-SWVl1fDd2EBvrL7fyGirgT9nlFSvptPw9QSd8eWkRvRbILQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",MedeLlin ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/RRJBhulmJzQAhZwSzTfKrGgtpq-SWVl1fDd2EBvrL7fyGirgT9nlFSvptPw9QSd8eWkRvRbILQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",MedeLlin (1920x1080)
 http://181.78.82.130:8000/play/a0ru/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nostalgia ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nostalgia (1920x1080)
 http://38.134.250.110:8000/play/a01q/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nostalgia ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nostalgia (1920x1080)
 http://181.78.211.244:8005/play/a06y/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nostalgia ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Nostalgia (1920x1080)
 http://190.124.20.69/TeleNostalgia/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://telepacifico.com/images/telepacifico/LOGOS/Mesa_de_trabajo_1LOGO_TELEPACIFICO_FULL_COLOR.png" group-title="🇨🇴 Colombia 🇨🇴",Pacífico ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://telepacifico.com/images/telepacifico/LOGOS/Mesa_de_trabajo_1LOGO_TELEPACIFICO_FULL_COLOR.png" group-title="🇨🇴 Colombia 🇨🇴",Pacífico (1920x1080)
 https://live-edge-par-1.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/live-telepacifico/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/N9Luszxv33nCLB7tDrXiqhoDmhGbMb1D4s1H4hoHGnjttvlsI0zC811QT0cZazwCCfEOJET7yw=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Pacífico ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/N9Luszxv33nCLB7tDrXiqhoDmhGbMb1D4s1H4hoHGnjttvlsI0zC811QT0cZazwCCfEOJET7yw=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Pacífico (1920x1080)
 https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/040/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/N9Luszxv33nCLB7tDrXiqhoDmhGbMb1D4s1H4hoHGnjttvlsI0zC811QT0cZazwCCfEOJET7yw=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Pacífico ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/N9Luszxv33nCLB7tDrXiqhoDmhGbMb1D4s1H4hoHGnjttvlsI0zC811QT0cZazwCCfEOJET7yw=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Pacífico (1920x1080)
 https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/022/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/1ohz08FwW-CNReBuDzxgqhwW3F-4_9z3B7FXvQ0U3XNtWhM5WIIPRNZHvBWbfYtTQ-w0JT7o4g=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Pacífico ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/1ohz08FwW-CNReBuDzxgqhwW3F-4_9z3B7FXvQ0U3XNtWhM5WIIPRNZHvBWbfYtTQ-w0JT7o4g=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Pacífico (720x480)
 http://138.121.15.230:9002/TELEPACIFICO/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://tevecolombia.com/wp-content/uploads/2025/10/LOGO-TEVECOLOMBIA-150x150.png" group-title="🇨🇴 Colombia 🇨🇴",Colombia ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://tevecolombia.com/wp-content/uploads/2025/10/LOGO-TEVECOLOMBIA-150x150.png" group-title="🇨🇴 Colombia 🇨🇴",Colombia (1920x1080)
 https://cloud6.livescast.com:3900/live/tevecolombialive.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/asQu8uvSnK2NQv2d514YPvtVMh2milp_MYtV7Tw-S6Aw4QhgNM_gL0QUvrUJPi11o5ia4onHGw=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Colombia ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/asQu8uvSnK2NQv2d514YPvtVMh2milp_MYtV7Tw-S6Aw4QhgNM_gL0QUvrUJPi11o5ia4onHGw=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Colombia (1920x1080)
 https://cloud6.livescast.com:3900/hybrid/play.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canaltrece.com.co/wp-content/uploads/2024/03/logo-trece-blanco.png" group-title="🇨🇴 Colombia 🇨🇴",Trece ()
-https://liveingesta118.cdnmedia.tv/trecetvlive/rtmp01-1500/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/C31Pw1CGSS_Ghl4eo-dg9JcqOgUm2uL9JmQ_oK93ifrh0kPbbLcMdWs6wjw6KPo9IN6WdtEhMA=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Trece ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canaltrece.com.co/wp-content/uploads/2024/03/logo-trece-blanco.png" group-title="🇨🇴 Colombia 🇨🇴",Trece (720x480)
 http://190.60.46.228:8888/play/a030/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mkJsgRKLQaR0cOyr_HLv4IBHDP8JiilBnxIcVcA7rC=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",La Plata () Huila
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mkJsgRKLQaR0cOyr_HLv4IBHDP8JiilBnxIcVcA7rC=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",La Plata (852x480) Huila
 https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/GcibBKuIwgQE0Vy1LU7-cnuZn9S_h122qRmYdUsIyoZYsU67yh6aKNBrPCn0680HsVXXMdTnYj5K6vPpiXbZLA=w240-h480-rw" group-title="🇨🇴 Colombia 🇨🇴",Golfo Uraba ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/GcibBKuIwgQE0Vy1LU7-cnuZn9S_h122qRmYdUsIyoZYsU67yh6aKNBrPCn0680HsVXXMdTnYj5K6vPpiXbZLA=w240-h480-rw" group-title="🇨🇴 Colombia 🇨🇴",Golfo Uraba (1920x1080)
 https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/74v3sDKiXB-uC-zDRcDoMzf97PfTKlXj_K8UzpuaqilFtiLJw3Ij_eKzP4dnIM3ilLjOmjaB=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Win Deportes ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/74v3sDKiXB-uC-zDRcDoMzf97PfTKlXj_K8UzpuaqilFtiLJw3Ij_eKzP4dnIM3ilLjOmjaB=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Win Deportes (1920x1080)
 http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/q0a6eSca_SlMV1E3QXWdBUi8bzJW0ccsJh4RtbVVmCn3IpeAj9M1vHeSZ7Z_zpXH_H9aG4dQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Win+ FutBol ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/q0a6eSca_SlMV1E3QXWdBUi8bzJW0ccsJh4RtbVVmCn3IpeAj9M1vHeSZ7Z_zpXH_H9aG4dQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Win+ FutBol (1920x1080)
 http://190.61.42.218:9000/play/a01s/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/4M3DWBlAqiBfNaW_sB2VDacmK6Qhm4nS0b63Y2_Yjg6cWySJNv9hb415trH3r5EywB-DbKZFsg=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Zoom ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/4M3DWBlAqiBfNaW_sB2VDacmK6Qhm4nS0b63Y2_Yjg6cWySJNv9hb415trH3r5EywB-DbKZFsg=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Zoom (720x480)
 http://138.121.15.230:9002/ZOOM/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/4M3DWBlAqiBfNaW_sB2VDacmK6Qhm4nS0b63Y2_Yjg6cWySJNv9hb415trH3r5EywB-DbKZFsg=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Zoom ()
-http://181.78.79.131:8000/play/a0sg
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
