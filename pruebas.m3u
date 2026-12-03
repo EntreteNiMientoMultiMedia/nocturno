@@ -3295,6 +3295,38 @@ https://cloudvideo.servers10.com:8081/8004/index.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canaldonana.com/wp-content/uploads/2025/06/Logo-Fino-300x224.png" group-title="🇪🇸 España 🇪🇸",Doñana ()
 https://secure5.todostreaming.es/live/division-alm.m3u8
 
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/zxXknIfnD95M2Yz3Vn2lk15zxyTE7CQZRKm7k5tj69DjessS7v9kdIDmdn498qMEuPnY1MX0QA=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Málaga ()
+https://canalmalaga-tv-live.flumotion.com/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.congreso.es/webpublica/ficherosportal/logo_actual.png" group-title="🇪🇸 España 🇪🇸",Parlamento ()
+https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://multimediasanroque.com/wp-content/uploads/2019/11/Multimedia-LOGO-2020-transparente.png" group-title="🇪🇸 España 🇪🇸",San Roque ()
+https://cdnlivevlc.codev8.net/aytosanroquelive/smil:channel1.smil/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canalsierradecadiz.com/wp-content/uploads/2026/01/cropped-LOGO-Canal-Sierra-de-Cadiz-NARANJA-LETRAS-BLANCAS-scaled-1.png" group-title="🇪🇸 España 🇪🇸",Sierra de Cádiz ()
+https://s.emisoras.tv:8081/sierradecadiz/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mhU2bI-iGWToJUbUJqWiP9r0z6EIEcH38m-O8UguYMVg=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Sur ()
+https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/Mh9o9CkLoohya14pZe70YT1UM7KPlikhE41h59w6nzwMLq7ghJmtyetGEvofNWHteRbqJECgYgbyg6MJFoQkCjw=w240-h480-rw" group-title="🇪🇸 España 🇪🇸",Sur ()
+https://cdnlive.codev8.net/rtvalive/smil:channel22.smil/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mhU2bI-iGWToJUbUJqWiP9r0z6EIEcH38m-O8UguYMVg=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Sur Noticias ()
+https://cdnlive.codev8.net/rtvalive/smil:channel42.smil/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.central.canaltaronja.cat/wp-content/uploads/2024/10/LogoTaronja_taronja.png" group-title="🇪🇸 España 🇪🇸",Taronja Comarques Centrals ()
+https://ingest1-video.streaming-pro.com/canaltaronja/central/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.osona.canaltaronja.cat/wp-content/uploads/2024/10/LogoTaronja_taronja-300x63.png" group-title="🇪🇸 España 🇪🇸",Taronja Osona i Moianés ()
+https://ingest1-video.streaming-pro.com/canaltaronja/osona/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canalterrassa.cat/wp-content/uploads/2026/10/canal_terrassa_logo_w01.png" group-title="🇪🇸 España 🇪🇸",Terrassa ()
+https://ingest2-video.streaming-pro.com/canalterrassa/stream/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canalcostatv.es/wp-content/uploads/2020/06/logo-cabecera-cc.png" group-title="🇪🇸 España 🇪🇸",Costa ()
+https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
+
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="" group-title="🇪🇸 España 🇪🇸", ()
