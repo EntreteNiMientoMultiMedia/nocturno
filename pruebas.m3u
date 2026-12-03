@@ -3168,6 +3168,56 @@ https://movil.ejeserver.com/live/nextv.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ouOvpDQ6Mq0fCZWSzbJ3Qab-q8ogKXZUbjnoLUq2ZW_TloEvZo_-xsCg8ztaZPq2Eadmjz9usg=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",3Cat Platos Crudos ()
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ouOvpDQ6Mq0fCZWSzbJ3Qab-q8ogKXZUbjnoLUq2ZW_TloEvZo_-xsCg8ztaZPq2Eadmjz9usg=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",3Cat Platos Crudos ()
+https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls/1.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ouOvpDQ6Mq0fCZWSzbJ3Qab-q8ogKXZUbjnoLUq2ZW_TloEvZo_-xsCg8ztaZPq2Eadmjz9usg=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Información de 3Cat ()
+https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
+https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/bitrate_3.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://anove.gal/wp-content/uploads/2022/07/TV-1.png" group-title="🇪🇸 España 🇪🇸",A Nove ()
+https://cloud.streamingconnect.tv/hls/anove/anove.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://burrianateve.com/wp-content/uploads/2026/06/BTV-logo-web-1536x827-1.png" group-title="🇪🇸 España 🇪🇸",Burriana Castellón ()
+https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k_DdR5L6mY1OtNSeoIkgZS9vUXFfg7JYJpPdQrKhaKZGU=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Burriana Castellón ()
+https://stream.burrianateve.com:8443/hls/abr_burrianateve/0_7/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.7tvandalucia.es/media/7tvandalucia/images/2025/07/14/2025071410223319858.png" group-title="🇪🇸 España 🇪🇸",7 Andalucía Regional ()
+https://especial7tv.gestec-video.com/hls/regional.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://7televalencia.com/wp-content/uploads/2025/02/Logo-7-televalencia-Naranja-letras-negras-y-naranja_356x86.png" group-title="🇪🇸 España 🇪🇸",7 Valencia ()
+https://play.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/028/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/AzTG0Bl49YOK2WjDjMpJyaiN5lSgBIyTtLGz59NGW3dykmFHDNfcI8t7CAbkVVLB-cNlezcQ6a4=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",7 Valencia ()
+https://live-edge-par-1.cdn.enetres.net/9E9557EFCEBB43A89CEC8FBD3C500247022/8LP79PD3/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/F8O4ugA7uw2O-t02-2iRUFWCSsZfeaZ5Pyt41wDeQfp02C9e32B2NU7DVmApU7ZamiDJjPsCqwM=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",7 Cordoba ()
+https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.7tvandalucia.es/media/7tvandalucia/images/2025/07/14/2025071410223319858.png" group-title="🇪🇸 España 🇪🇸",7 Jaen ()
+https://especial7tv.gestec-video.com/hls/7TVJAEN.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.7tvandalucia.es/media/7tvandalucia/images/2025/07/14/2025071410223319858.png" group-title="🇪🇸 España 🇪🇸",7 Jaen ()
+https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.7tvandalucia.es/media/7tvandalucia/images/2025/07/14/2025071410223319858.png" group-title="🇪🇸 España 🇪🇸",7 Jerez ()
+https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.7tvandalucia.es/media/7tvandalucia/images/2025/07/14/2025071410223319858.png" group-title="🇪🇸 España 🇪🇸",7 Malaga ()
+https://especial7tv.gestec-video.com/hls/7TVMALAGA.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.7tvandalucia.es/media/7tvandalucia/images/2025/07/14/2025071410223319858.png" group-title="🇪🇸 España 🇪🇸",7 Malaga ()
+https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.7tvandalucia.es/media/7tvandalucia/images/2025/07/14/2025071410223319858.png" group-title="🇪🇸 España 🇪🇸",7 Sevilla ()
+https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8
+
+#EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="" group-title="🇪🇸 España 🇪🇸", ()
+
+#EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
+
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="" group-title="🇧🇴 Bolivia 🇧🇴", ()
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
