@@ -3438,8 +3438,24 @@ https://ztnr.rtve.es/ztnr/3987218.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/B-swn0txIpuwENeCupHWW3F7gIlUX4jmfZL6lDkClqW4nMOIs2xvmwb4UF7MQcuL7w0MW3Z4vV4=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",La 8 Mediterraneo ()
 https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/wDH-SZ31CmWuUazHad3barHNX8Dy3BT9-_0-8_JXOW-NSpzOmBCDwUeDnm2Wj_3Gxky-lQ-9uA=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",La Septima ()
-https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.lancelotdigital.com/images/logos/logo-desktop.png" group-title="🇪🇸 España 🇪🇸",Lancelot ()
+https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_n1jYOx2wI0LrrueQbyZq99d9aonvP9JScGmQ9vATAogQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Lancelot ()
+https://live.lancelot.tv/directo/lancelot.television/1_2/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.m95tvmarbella.es/wp-content/uploads/go-x/u/713425b3-6a3c-4544-8edb-044b9d6e1557/image-160x90.png" group-title="🇪🇸 España 🇪🇸",M95 Marbella ()
+https://limited2.todostreaming.es/live/m95-livestream.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/OKclP3j988kq_cxkspHOpbDbjrOSUYQkTuB22zApwiMklRG2LrJizmmQ_uWxtqhVfLuW_SKpBMQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Mijas 3.40 ()
+https://streaming004.gestec-video.com/hls/MIJAS.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/wyw2pJLwq9f_HZd1Uic8fmJvGkxpvjRKjme9gvQ6HVY2rCFz80frbLIBo1j3vNgzRN3JJ4PXMA=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Granada ()
+https://cloudvideo.servers10.com:8081/8032/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.negocios.com/media/negocios/images/2025/07/17/2025071711115199359.png" group-title="🇪🇸 España 🇪🇸",Negocios ()
+https://streaming013.gestec-video.com/hls/negociostv.m3u8
+
+
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
