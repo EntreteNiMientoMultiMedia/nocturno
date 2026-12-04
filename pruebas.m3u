@@ -3452,8 +3452,57 @@ https://streaming004.gestec-video.com/hls/MIJAS.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/wyw2pJLwq9f_HZd1Uic8fmJvGkxpvjRKjme9gvQ6HVY2rCFz80frbLIBo1j3vNgzRN3JJ4PXMA=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Granada ()
 https://cloudvideo.servers10.com:8081/8032/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.negocios.com/media/negocios/images/2025/07/17/2025071711115199359.png" group-title="🇪🇸 España 🇪🇸",Negocios ()
-https://streaming013.gestec-video.com/hls/negociostv.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ITdfrnRDBesbK7RAXyzsWqXOqHpuFL3N7bHDCzTNQdFKM8KZ_qjWwDvoib3iUvyrw5Pu6PI1=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Nortevision ()
+http://amaru.dyndns.org:8870/0.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ITdfrnRDBesbK7RAXyzsWqXOqHpuFL3N7bHDCzTNQdFKM8KZ_qjWwDvoib3iUvyrw5Pu6PI1=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Nortevision ()
+http://amaru.dyndns.org:8870/1.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lGQuh9of3wFYC9hVTYM1VYN_KxlZLfgPSo0Jge92j-RQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Onda 15 ()
+https://cloudvideo.servers10.com:8081/8034/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://ondaalgecirastv.com/wp-content/uploads/2025/01/LogoOnda.png" group-title="🇪🇸 España 🇪🇸",Onda Algeciras ()
+https://cloudtv.provideo.es/live/algecirastv-livestream.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://ondacadiz.es/sites/default/files/logo_onda_cadiz_web_120_100_1_normal.png" group-title="🇪🇸 España 🇪🇸",Onda Cádiz 24h ()
+https://ondacadiztv.es:30443/octv/24h/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/aAS5uJNDnPz53xkeUbZ_1NaV8TJv35qhoFcmmE9UgIkpquYpNUOP6bRLwcB5WUcznnQdubdO=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Onda Valencia ()
+https://cloudvideo.servers10.com:8081/8116/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://popworld.tv/wp-content/uploads/2024/11/cropped-512x512-transparent.png" group-title="🇪🇸 España 🇪🇸",Mundo POP ()
+https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kaVjGD_ezbPipshxO2DZj9o_1YgABfNeFJOk4899DTZrw=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Punt 3 Vall Uixó ()
+https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://css2.rtve.es/css/rtve.2015.radio/cadenas/radio3/i/logo.png" group-title="🇪🇸 España 🇪🇸",Radio 3 ()
+https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/4VQAQ8KvivBJakwCzRJHRp8V6LisGyt_1m3oO3fATuNx2LH4GcGvYJz5d8zo45wCZ2nxH7HB8A=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Radio Carnaval ()
+https://eu1.servers10.com:8081/8116/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/fNP9_be6o8l0bCNKTw_IQJBxEFs-JD06T8W9khvFQsF5_upOx3AiG9OIBokbtWlrs446QSj-=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Ribera ()
+https://common01.todostreaming.es/live/ribera-livestream.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m7A2qD3EqlwV4t6eGpym-yKuwBIyk68mwKApkL1-UGIMc=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Eivissa y Formentera ()
+https://tef.servertv.online:3268/live/teflive.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/8UWxXVG3aKLfNd3i5iFooQESqm4MbIwP7K4CQS3H3s4tGbmVx8Kp1en4qAM_o5RI15NNj4Do1qA=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Radio Nacional de España Accesible para todos ()
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_todos_main.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ADTmgTPMRz1y7ut5zNCWSp2jJ4YifPtZSTEvKMMD2l04GI50JRn7-wMdDRb2Rnz-6UZqi7tJqjQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Marbella ()
+https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://images.amcselekt.es/EqXj3CWkTa9Ens1sPrzQkKMbBdnc6bYbHKR2qvRE/25927ad293851a6ed899de52bc4badb3_solmusica.png" group-title="🇪🇸 España 🇪🇸",Sol Música ()
+https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.spektratv.com/img/logo_intro.png" group-title="🇪🇸 España 🇪🇸",Spektra ()
+https://cloudvideo.servers10.com:8081/8026/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://spektrafm.es/wp-content/themes/spektra-custom/assets/img/logo-spektra.png" group-title="🇪🇸 España 🇪🇸",Spektra ()
+https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.taroteame.com/wp-content/themes/taroteame/img/taroteame-logo-web.png" group-title="🇪🇸 España 🇪🇸",Tarotéame ()
+https://5d2733224ac48.streamlock.net/taroteame/tarot_web/playlist.m3u8
 
 
 
