@@ -3173,9 +3173,8 @@ https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ouOvpDQ6Mq0fCZWSzbJ3Qab-q8ogKXZUbjnoLUq2ZW_TloEvZo_-xsCg8ztaZPq2Eadmjz9usg=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",3Cat Platos Crudos ()
 https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls/1.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ouOvpDQ6Mq0fCZWSzbJ3Qab-q8ogKXZUbjnoLUq2ZW_TloEvZo_-xsCg8ztaZPq2Eadmjz9usg=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Información de 3Cat ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/PRV3J83xy77tLb7dFAo4lINIouDQmh6Ow-cOmtH7jkvHdp7GgakZz1kWpdQzJSF61TpTwBxj2vcx6ad84jaFbA=w240-h480-rw" group-title="🇪🇸 España 🇪🇸",Información de 3Cat ()
 https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8
-https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/bitrate_3.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canal3biar.es/wp-content/uploads/2024/03/Logo-Canal-3-ROIG_Mesa-de-trabajo-1-2048x1152.png" group-title="🇪🇸 España 🇪🇸",3 Biar ()
 https://avantstreaming.es/hls/canal3.m3u8
@@ -3357,7 +3356,90 @@ http://90.163.85.113:8093/stream/51/index.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://dotb.eus/wp-content/uploads/2021/09/logo-dot-durangaldea-2024-2048x1355.png" group-title="🇪🇸 España 🇪🇸",Durangalda ()
 https://nlb2-live.emitstream.com/hls/5f9asjsehd7gmyxsdpzu/master.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="" group-title="🇪🇸 España 🇪🇸", ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/tuXsnjrA-bltfsZLB4UsyH4o4S370iMzxm8NINYlvxuaXtMpk74BU6PaN_sE8_TQ0q37vfjDBoE7IQ1skruG=w240-h480-rw" group-title="🇪🇸 España 🇪🇸",El 33 Originals ()
+https://directes-tv-int.3catdirectes.cat/live-content/c33-super3-hls/master.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/tuXsnjrA-bltfsZLB4UsyH4o4S370iMzxm8NINYlvxuaXtMpk74BU6PaN_sE8_TQ0q37vfjDBoE7IQ1skruG=w240-h480-rw" group-title="🇪🇸 España 🇪🇸",El 33 Originals ()
+https://directes-tv-int.3catdirectes.cat/live-origin/c33-super3-hls/master.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://eltorotv.com/wp-content/uploads/elementor/thumbs/el-toro-tv-logotipo-qsu80bnr7dtwhlme3qr50zqyebg3cif2w927m9p7qq.png" group-title="🇪🇸 España 🇪🇸",El Toro ()
+https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/qhXO1t8-7eBm9OIPOnejbp_p6-tF81b61NAfX2y6IR1pVwoi2zol7OvplB6pZzrAK5TXOwAtqqs=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",El Toro ()
+https://edge-nodo-001.streaming.hitcloser.net/eltorotv-streaming-web/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://elche7tv.es/wp-content/uploads/2023/08/Web-Retina-Logo-Upload-544-%C3%97-180-px.png" group-title="🇪🇸 España 🇪🇸",Elche 7 ()
+https://elche7tv.gestec-video.com/hls/canal2.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/jk9pfDgAZyK7J1Wftk5OdgBZwb8T4tRC0aSreM0CE_1nT-r-t5RU-NzV4cWLRCeIjzNq9CNU=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Empordà ()
+https://video3.lhdserver.es/empordatv2/live.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://estutele.com/img/logo.png" group-title="🇪🇸 España 🇪🇸",EsTuTele ()
+https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/MluWU445ZXOKY1jqzwSoUAkqCKgvEvSfXWEADGhpHNdYpyssfwHkAsz8RlBnkSO1vT_iPVmaIg=s160-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",EsTuTele ()
+https://cloud.fastchannel.es/normalizator/output/estutele/hls/estutele.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://cdnstorage.primeran.eus/directus/eitb/150d9814-4422-478b-9bf0-687739cb5f3a.png" group-title="🇪🇸 España 🇪🇸",Ver Radio TeleVisión Vasca ()
+https://cdn1.etbon.eus/etb1on/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://cdnstorage.primeran.eus/directus/eitb/2c023027-3ecb-47eb-b43e-e5fbe4390020.png" group-title="🇪🇸 España 🇪🇸",Ver Radio TeleVisión Vasca ()
+https://cdn1.etbon.eus/etb2on/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://cdnstorage.primeran.eus/directus/eitb/92f066a9-ba4b-457d-a5e8-7c4a85fc22c1.png" group-title="🇪🇸 España 🇪🇸",Ver Radio TeleVisión Vasca () Eventos
+https://cdn1.etbon.eus/oc1/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://fuengirolatv.com/newftv/wp-content/uploads/2024/10/logos-ftv.png" group-title="🇪🇸 España 🇪🇸",Fuengirola ()
+https://streaming004.gestec-video.com/hls/FTV.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/qj92f7GsPI7R-YCYzsFj5mDoSCduHSgh8lwCWHFXbHAx6rNmLsB78RZlmfiqbjYzQdNh1Fj9sQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",FuerteVentura ()
+https://5c0956165db0b.streamlock.net/ftv/directo/.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/qj92f7GsPI7R-YCYzsFj5mDoSCduHSgh8lwCWHFXbHAx6rNmLsB78RZlmfiqbjYzQdNh1Fj9sQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",FuerteVentura ()
+https://live.lancelot.tv/directo/fuerteventura.television/2_3/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://crtvg-bucket.flumotion.cloud/clients_logos/57e7882d6db04f1dbe5ef82702891ea6.png" group-title="🇪🇸 España 🇪🇸",Galicia Europa ()
+https://crtvg-europa.flumotion.cloud/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://goiena.eus/static/img/logoa.png" group-title="🇪🇸 España 🇪🇸",Goiena DebaGoiena ()
+https://zuzenean.goienamedia.eus/goiena-telebista.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://imastv.es/wp-content/uploads/2024/05/cropped-mosca-pequena.png" group-title="🇪🇸 España 🇪🇸",Imás ()
+https://secure3.todostreaming.es/live/imastv-livestream.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.interalmeria.tv/wp-content/uploads/2025/08/interalmeria-logo-wsd.png" group-title="🇪🇸 España 🇪🇸",InterAlmeria ()
+https://interalmeria.tv/directo/live.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/KZYEJJ5zpSujUswdV3kqyra8vJtc-pOHHl4E2fW5k4FaULODaBSoqol2TJ38T7J0ZF5rYJUw=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",InterComarcal ()
+https://streamingtvi.gestec-video.com/hls/tvixa.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/8UWxXVG3aKLfNd3i5iFooQESqm4MbIwP7K4CQS3H3s4tGbmVx8Kp1en4qAM_o5RI15NNj4Do1qA=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",La 1 ()
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/8UWxXVG3aKLfNd3i5iFooQESqm4MbIwP7K4CQS3H3s4tGbmVx8Kp1en4qAM_o5RI15NNj4Do1qA=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",La 1 ()
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/8UWxXVG3aKLfNd3i5iFooQESqm4MbIwP7K4CQS3H3s4tGbmVx8Kp1en4qAM_o5RI15NNj4Do1qA=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",La 1 Canarias ()
+https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/8UWxXVG3aKLfNd3i5iFooQESqm4MbIwP7K4CQS3H3s4tGbmVx8Kp1en4qAM_o5RI15NNj4Do1qA=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",La 1 Canarias ()
+https://rtvelivestream.rtve.es/rtvesec/can/la1_can_main_dvr.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://img.rtve.es/css/rtve.commons/rtve.header.footer/i/logoRTVE.png" group-title="🇪🇸 España 🇪🇸",La 1 Catalunya ()
+https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://img.rtve.es/css/rtve.commons/rtve.header.footer/i/logoRTVE.png" group-title="🇪🇸 España 🇪🇸",La 1 Catalunya ()
+https://rtvelivestream.rtve.es/rtvesec/cat/la1_cat_main_dvr.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kqgHWySi5xprs1VFCNCX0IKNT8yXBLZC43JMoB8j0JUto=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",La 2 ()
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kqgHWySi5xprs1VFCNCX0IKNT8yXBLZC43JMoB8j0JUto=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",La 2 ()
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/8UWxXVG3aKLfNd3i5iFooQESqm4MbIwP7K4CQS3H3s4tGbmVx8Kp1en4qAM_o5RI15NNj4Do1qA=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",La 2 Canarias ()
+https://ztnr.rtve.es/ztnr/5468585.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://img.rtve.es/css/rtve.commons/rtve.header.footer/i/logoRTVE.png" group-title="🇪🇸 España 🇪🇸",La 2 Catalunya ()
+https://ztnr.rtve.es/ztnr/3987218.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/B-swn0txIpuwENeCupHWW3F7gIlUX4jmfZL6lDkClqW4nMOIs2xvmwb4UF7MQcuL7w0MW3Z4vV4=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",La 8 Mediterraneo ()
+https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/wDH-SZ31CmWuUazHad3barHNX8Dy3BT9-_0-8_JXOW-NSpzOmBCDwUeDnm2Wj_3Gxky-lQ-9uA=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",La Septima ()
+https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
