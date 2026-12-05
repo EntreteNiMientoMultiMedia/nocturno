@@ -1124,6 +1124,20 @@ https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://online.cootel.com.ni/online/page/images/logo1.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Coo 🇳🇮 ()
 http://138.117.4.70:8075/channel9/playlist.m3u8
 
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/pX0A3-2QqmnBbGqgH8dfcbpvAG4_XIc_14gw6Ttwh1Xz5f5eG5zMGgxNWjCBqqiqqzU7pN-EOA=s72-c-k-c0x00ffffff-no-rj" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Solo por el Once 🇭🇳 () Cable Color Rosenthal
+https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canal11.hn/wp-content/uploads/2026/11/logo_30_anos-300x250.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Solo por el Once 🇭🇳 () Cable Color Rosenthal
+https://jireh-8-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/canal11hn/livestream0/chunks.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canal11.hn/wp-content/uploads/2026/11/logo_30_anos-300x250.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Solo por el Once 🇭🇳 () Cable Color Rosenthal
+https://jireh-8-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/canal11hn/livestream2/chunks.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://streaming.imagenfm105-1.com/img/ltv.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Lenca (La Esperanza) 🇭🇳 ()
+https://lencatelevision.com/hls/0/stream.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://streaming.imagenfm105-1.com/img/ideal.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Radio Ideal 104.7 FM (La Esperanza) 🇭🇳 () Lenca
+https://www.idealfm104-7.com/hls/0/stream.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://imagenfm105-1.com/wp-content/uploads/2022/09/Radio-Imagen-Web.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Radio Imagen 105.1 FM 🇭🇳 () Lenca
+https://streaming.imagenfm105-1.com/hls/stream.m3u8
+
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/04/02/05/1775081979482/ddba258dd964_480_270.png" group-title="🌄🇵🇪 Regional DesCentralizado 📡",Voz Digital (1920x1080) Jr. Tacna 525 - La Perla
@@ -3607,6 +3621,62 @@ https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.atv.hn/wp-content/uploads/2026/02/cropped-logo-512x512-1.png" group-title="🇭🇳 Honduras 🇭🇳",Alsacias ()
 https://s.emisoras.tv:8081/atv/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://aztecahonduras.com/wp-content/uploads/2022/11/tv-azteca-honduras-noticias.png" group-title="🇭🇳 Honduras 🇭🇳",Azteca Honduras ()
+https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/4o3AFP7oWCQ1UQGuY-U0Y5F1OBAmxE2D3BMyGGXtuauItg1JOeJ-wrBUm_XOPyMQbDDitqYq=s72-c-k-c0x00ffffff-no-rj" group-title="🇭🇳 Honduras 🇭🇳",Campus ()
+https://5e85d90130e77.streamlock.net/6052/6052/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/pxOJgJrA5IZ8BfFAm1OcjxPnEF3yt3KturKJYcMwCA-j9DMaoWLhEdjzB-55n9WFGWoUPHU5=s72-c-k-c0x00ffffff-no-rj" group-title="🇭🇳 Honduras 🇭🇳",5 El Líder ()
+https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.talangavision.com/wp-content/uploads/2025/06/cropped-cropped-Diseno-sin-titulo-55.png" group-title="🇭🇳 Honduras 🇭🇳",7 Talanga Visión ()
+https://amixtv.com:8081/talangavision/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/xO8RyWYd5KlcG_7TbSAWt5DCHmK2t-zjppK2XZ4Ja7OStv5tSY7dIzSyzleoBG8zWe0uMl5Cb4p9M1sjXkTRNg=w240-h480-rw" group-title="🇭🇳 Honduras 🇭🇳",7 Talanga Visión ()
+https://cdn.amixtv.com/talangavision/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.chtv.hn/wp-content/themes/barta/assets/img/logo-light.png" group-title="🇭🇳 Honduras 🇭🇳",Hondureño ()
+https://viewhn.com/chtv/live/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://girasolmultimedios.com/portal/wp-content/uploads/Logo-Girasol-TV-1024x500px-768x375.png" group-title="🇭🇳 Honduras 🇭🇳",Girasol ()
+https://s.emisoras.tv:8081/girasoltv/index.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://girasolmultimedios.com/portal/wp-content/uploads/Logo-Girasol-Multimedios-1024x520px.png" group-title="🇭🇳 Honduras 🇭🇳",Girasol ()
+https://viewhn.com/girasoltv/unD8i4ky6MYW9BQd/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.globotvhonduras.com/assets/images/logotipo-globotv-vectores-small.png-741x472.png" group-title="🇭🇳 Honduras 🇭🇳",Globo ()
+https://stream.radiosmundiales.com/hls/globotvhonduras/globotvhonduras.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/gpRLrjlUZbw6QHFijuMJQirQGmhUG59rT2D_nz1bvQEtwRLhCq80ysFnPy3jIp3pF1jwEdqwMQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇭🇳 Honduras 🇭🇳",Globo ()
+https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/main_stream.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://guayapetv.hn/img/logo-web-sm-banner.png" group-title="🇭🇳 Honduras 🇭🇳",Guayape ()
+https://tv.bitstreaming.net:8443/live/guayapetv.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/PWaZy1oiDy_HzmdP-f2_KKvOdQCbpj0EE3A3sk6Mf-n3WIzb4oNP2wWBZUslxURfFwkyLcDsFQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇭🇳 Honduras 🇭🇳",Red de Comunicación Internacional ()
+https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://d32139y4w3ahij.cloudfront.net/wp-content/uploads/2021/02/LA-TOP-102.9.png" group-title="🇭🇳 Honduras 🇭🇳",La Top 102.9 ()
+https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.latop.hn/wp-content/uploads/2021/02/latop-tgu-200x138-1.png" group-title="🇭🇳 Honduras 🇭🇳",La Top 107.7 ()
+https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://litoralatlanticohd.net/wp-content/uploads/2022/01/12.png" group-title="🇭🇳 Honduras 🇭🇳",Litoral Atlántico ()
+https://cdn4.streamgato.us:3595/live/litoralhdlive.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://litoralatlanticohd.net/wp-content/uploads/2022/01/12.png" group-title="🇭🇳 Honduras 🇭🇳",Litoral Atlántico ()
+https://edge.essastream.com/litoralhd/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/jeMLA_Izr283ovzLX4GqKtWKCPaXBvTYuOY0qfto1N12_2jpz4ScOqDcThNw4nROTiQGVWFtbA=s72-c-k-c0x00ffffff-no-rj" group-title="🇭🇳 Honduras 🇭🇳",Más Noticias ()
+https://www.amixtv.com:8081/mntvh/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.metro.hn/wp-content/uploads/2024/10/cropped-logo-blanco.png" group-title="🇭🇳 Honduras 🇭🇳",Metro ()
+https://s.emisoras.tv:8081/metrotv/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/XW8850sPbV34UbMgcG8KMxdY4sYf9ThM4cFS-YaJkh7NZIdQ6wl6tsKsDijNpf94OUhjGvg7rCw=s72-c-k-c0x00ffffff-no-rj" group-title="🇭🇳 Honduras 🇭🇳",Radio Cadena Voces ()
+https://59d39900ebfb8.streamlock.net/rcv/rcv/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.rsvhonduras.com/assets/logo-icon.png" group-title="🇭🇳 Honduras 🇭🇳",Ritmo sabor y vacilón ()
+https://stmv2.srvif.com/rsvhonduras/rsvhonduras/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="" group-title="🇭🇳 Honduras 🇭🇳", ()
 
