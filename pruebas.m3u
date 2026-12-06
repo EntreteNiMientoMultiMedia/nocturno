@@ -44,6 +44,14 @@ https://cdn5.eco.cdn.moderntv.eu/econocable/stream/VIATV/40-hls/live-media.m3u8?
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767643989170/95a31b8cfe7d_480_270.jpg" group-title="🌄🇵🇪 Regional DesCentralizado 📡",Via 🇵🇪 (1920x1080) Jr. Elias Linares 357 - Partido Alto
 https://live-evg11.tv360.bitel.com.pe/bitel/viatvSRT/playlist.m3u8
 
+#EXTINF:    Iskhodnyy="✔️КНК✅"                  tvg-logo="https://www.cnctv.pe/api/default.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Cable Noticias Canal (1280x720) Pevas 1301 - Iquitos 16002
+https://srt.grupolimalive.com:8081/cnc/tracks-v1a1/mono.m3u8
+
+#EXTINF:    Iskhodnyy="✔️Миллениум✅"                  tvg-logo="https://maxradioytv.com/wp-content/uploads/2024/07/Logo-Max_Mesa-de-trabajo-1-copia-91.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Max () Mz. Q Lt. 20A Urbanización Sargento Lores - Maynas
+https://7.innovatestream.pe:19360/maxradiotv/maxradiotv.m3u8
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/03/04/1767387945335/7fe7b0984052_480_270.png" group-title="🌄🇵🇪 Regional DesCentralizado 📡",Max () Mz. Q Lt. 20A Urbanización Sargento Lores - Maynas
+https://live-evg5.tv360.bitel.com.pe/bitel/maxchannel/playlist.m3u8
+
 #EXTINF:    Iskhodnyy="✔️СК✅"                  tvg-logo="https://supercanal.com.pe/wp-content/uploads/2025/09/cropped-cropped-logo-toxica-white.ai_.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Super Canal 🇵🇪 (1280x720) Jr. Julio C. Arana 423 - Yurimaguas
 https://live.obslivestream.com/supercanal/tracks-v1a1/mono.m3u8
 #EXTINF:    Iskhodnyy="✔️СК✅"                  tvg-logo="https://supercanal.com.pe/wp-content/uploads/2025/09/LOGO-SUPER_000003.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Super Canal 🇵🇪 (1280x720) Jr. Julio C. Arana 423 - Yurimaguas
@@ -1166,6 +1174,14 @@ http://181.78.82.130:8000/play/a0rv/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/04/02/05/1775081979482/ddba258dd964_480_270.png" group-title="🌄🇵🇪 Regional DesCentralizado 📡",Voz Digital (1920x1080) Jr. Tacna 525 - La Perla
 https://live-evg8.tv360.bitel.com.pe/bitel/vozdigitalperu/playlist.m3u8
 
+#EXTINF:    Iskhodnyy="✔️голос✅"                  tvg-logo="https://voxfmarequipa.com/wp-content/uploads/2022/12/cropped-LOGO-WHITE-1024x4081-11-e1671551044338.png" group-title="🌊 Para Variar... de la Costa 🏖️",Vox () Calle Jorge Chávez N° 512 - Miraflores 04004
+https://7.innovatestream.pe:19360/voxtv/voxtv.m3u8
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/08/28/22/1787929333679/27112dd8184c_480_270.jpeg" group-title="🌄🇵🇪 Regional DesCentralizado 📡",Vox () Calle Jorge Chávez N° 512 - Miraflores 04004
+https://live-evg8.tv360.bitel.com.pe/bitel/voxtvSRT-TRA/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767648190114/2532f36e1afb_480_270.png" group-title="🌄🇵🇪 Regional DesCentralizado 📡",Francisco de Paula Gonzáles Vigil () Av. Pinto N° 1301 - Tacna
+https://live-evg11.tv360.bitel.com.pe/bitel/vigiltv/playlist.m3u8
+
 #EXTINF:    Iskhodnyy="✔️Один✅"                  tvg-logo="https://tvone.pe/tvone.png" group-title="🌊 Para Variar... de la Costa 🏖️",Uno (576x324) Av. Reducto 1310 - Oficina 202 - Miraflores
 https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8
 #EXTINF:    Iskhodnyy="✔️Один✅"                  tvg-logo="https://tvone.pe/tvone.png" group-title="🌊 Para Variar... de la Costa 🏖️",Uno (576x324) Av. Reducto 1310 - Oficina 202 - Miraflores
@@ -1436,6 +1452,8 @@ https://live-evg8.tv360.bitel.com.pe/bitel/Ayacanal/playlist.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/02/1767641331255/4b71507e26a5_480_270.jpg" group-title="🏔️ Corazon de los Andes 🦊",Compañia de TeleVision Cusqueña (1920X1080) Av. de la Cultura 3035 - Wanchaq
 https://live-evg7.tv360.bitel.com.pe/bitel/ctc/playlist.m3u8
 
+
+
 #EXTINF:    Iskhodnyy="✔️КНК✅"                  tvg-logo="https://www.cnccajamarca.com/wp-content/uploads/2021/06/LOGO-CNC-24-HORAS.png" group-title="🏔️ Corazon de los Andes 🦊",Canal de Noticias de Cajamarca (1920x1080) Jr. Juan Villanueva 324 - 06001
 https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
 
@@ -1602,9 +1620,6 @@ https://live.obslivestream.com/crtvmux/index.m3u8
 
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/02/12/03/1770842577740/0b3323f6ab86_480_270.png" group-title="🌄🇵🇪 Regional DesCentralizado 📡",Charapa (1920x1080) Interseccion del Jr. Libertad y la Calle Prado - Campo Verde
 https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="✔️КНК✅"                  tvg-logo="https://www.cnctv.pe/api/default.png" group-title="🌳 De la Selva su Encanto 🐒",Cable Noticias Canal (1280x720) Pevas 1301 - Iquitos 16002
-https://srt.grupolimalive.com:8081/cnc/tracks-v1a1/mono.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Аутентичный✅"                  tvg-logo="https://autenticatv.pe/wp-content/uploads/2021/01/logo-web.png" group-title="🌳 De la Selva su Encanto 🐒",Autentica (1280x720) Jr. Alonso de Alvarado 1040 - Moyobamba
 https://live.obslivestream.com/autenticatvmux/index.m3u8
