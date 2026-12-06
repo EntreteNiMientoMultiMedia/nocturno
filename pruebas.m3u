@@ -806,7 +806,7 @@ https://cdn5.eco.cdn.moderntv.eu/econocable/stream/TOPLATINO/40-hls/live-media.m
 https://stream.mediacorp.pe/srt/3/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Чалака✅"                  tvg-logo="https://radiochalaca.pe/logo.png" group-title="🎧 Melodiya 🇵🇪 🔊",Radio Chalaca 🇵🇪 (1920x1080)
-https://live.teve.pro/live/vergaratv2/main_stream.m3u8
+https://live.teve.pro/live/vergaratv2/index.m3u8
 
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767644363575/e775e89c1af7_480_270.jpg" group-title="🎧 Melodiya 🇵🇪 🔊",Onda Digital 🇵🇪 (1920x1080)
 https://live-evg5.tv360.bitel.com.pe/bitel/radioodtvSRT/playlist.m3u8
