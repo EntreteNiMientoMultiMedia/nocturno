@@ -3744,22 +3744,22 @@ https://stream.solmediaeg.com/soltv/soltv.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/TMzi1CE7Cg1HUYJbbYfGSgAVKzYrEPztlDflq6x170GGq53c1Yxv_JAs10QjdHeQ6fiW99hSHg=s72-c-k-c0x00ffffff-no-rj" group-title="🇺🇾 Uruguay 🇺🇾",DSports Uruguay ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/TMzi1CE7Cg1HUYJbbYfGSgAVKzYrEPztlDflq6x170GGq53c1Yxv_JAs10QjdHeQ6fiW99hSHg=s72-c-k-c0x00ffffff-no-rj" group-title="🇺🇾 Uruguay 🇺🇾",DSports Uruguay (1280x720)
 http://186.33.57.100:8000/play/a2o3/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canal4.com.uy/css-custom/332/images/header-logo@2x.png" group-title="🇺🇾 Uruguay 🇺🇾",4 ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.canal4.com.uy/css-custom/332/images/header-logo@2x.png" group-title="🇺🇾 Uruguay 🇺🇾",4 (720x576)
 http://186.33.57.100:8000/play/a2s8/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/rtfXXM6G2jpvscNfvueYGS3V9U2r3mMG_EEvXV9xM2KtTLHqz562JsJ1Kp2imhzN0d-CP2wbzUxqeIN-hFtk=w240-h480-rw" group-title="🇺🇾 Uruguay 🇺🇾",La Elegida ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/rtfXXM6G2jpvscNfvueYGS3V9U2r3mMG_EEvXV9xM2KtTLHqz562JsJ1Kp2imhzN0d-CP2wbzUxqeIN-hFtk=w240-h480-rw" group-title="🇺🇾 Uruguay 🇺🇾",La Elegida (1280x720)
 https://stmv.gmpro.top/laelegidatv/laelegidatv/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nKXcJOZkSLq-4YObvDBNCLZnnfhOKwOtYbOwjJWSIP0OQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇺🇾 Uruguay 🇺🇾",Desde El Sur ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nKXcJOZkSLq-4YObvDBNCLZnnfhOKwOtYbOwjJWSIP0OQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇺🇾 Uruguay 🇺🇾",Desde El Sur (1920x1080)
 https://stmv.gmpro.top/surtv/surtv/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/x_C9pFdixMfR4gwfhIpzcOT1L9J1ZzZjmGMNinO07pGJ8KYrG0ESnhNq7oA93oO21FLR6D4RCzs=s72-c-k-c0x00ffffff-no-rj" group-title="🇺🇾 Uruguay 🇺🇾",11+ ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/x_C9pFdixMfR4gwfhIpzcOT1L9J1ZzZjmGMNinO07pGJ8KYrG0ESnhNq7oA93oO21FLR6D4RCzs=s72-c-k-c0x00ffffff-no-rj" group-title="🇺🇾 Uruguay 🇺🇾",11+ (1280x720)
 https://5e50264bd6766.streamlock.net/canal11ury/videocanal11ury/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/ktvFT_zk1AMtqr0aaKrlFk7x5VkBvOx5u7VB6g6XQDiBzTkztSoEoFuGcY9NxQTCXoN-oZmQOS24w_UmEH5kcw=w240-h480-rw" group-title="🇺🇾 Uruguay 🇺🇾",Alma ()
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/ktvFT_zk1AMtqr0aaKrlFk7x5VkBvOx5u7VB6g6XQDiBzTkztSoEoFuGcY9NxQTCXoN-oZmQOS24w_UmEH5kcw=w240-h480-rw" group-title="🇺🇾 Uruguay 🇺🇾",Alma (560x480)
 https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
