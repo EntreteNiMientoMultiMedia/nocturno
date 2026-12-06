@@ -1082,6 +1082,9 @@ https://live-evg8.tv360.bitel.com.pe/bitel/tvempresaSRT/playlist.m3u8
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FTEVEEMPRESA.png&auto=format&auto=compress&fit=max" group-title="📈 Negocios y Emprendimiento 🚀",Empresa 🇵🇪 (1280x720)
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/TVEMPRESA/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DTVEMPRESA_stream_yi&_cdn_session=4153359187&_cdn_token=1a8d0b0ec1f20fa6f2466a3e30f2a24fcb187354
 
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/08/01/07/178554281978/a89673256b9d_480_270.png" group-title="📈 Negocios y Emprendimiento 🚀",Comercio 🇵🇪 ()
+https://live-evg10.tv360.bitel.com.pe/bitel/comerciotv/playlist.m3u8
+
 #EXTINF:    Iskhodnyy="✔️ХЦ✅"                  tvg-logo="https://ondadigitaltv.com/wp-content/uploads/2024/11/cropped-LOGO-ODTV-150x150.png" group-title="📈 Negocios y Emprendimiento 🚀",Onda Digital 🇵🇪 (1920x1080)
 https://live.ondadigitaltv.com/ODTV/tracks-a1v1/index.m3u8
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FODVT.png&auto=format&auto=compress&fit=max" group-title="📈 Negocios y Emprendimiento 🚀",Onda Digital 🇵🇪 (720x576)
@@ -1738,6 +1741,12 @@ http://181.224.255.210:8001/play/a0ls/index.m3u8
 http://186.33.26.18:8000/play/a0l8/index.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
+
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981672636/d7b724f5088f_480_270.jpeg" group-title="🎬🎥 Cine en tus Manos 🎟️📱",+Acción 🇵🇪 ()
+https://live-evg13.tv360.bitel.com.pe/bitel/+movieaccion/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981478762/e86edd653d89_480_270.jpeg" group-title="🎬🎥 Cine en tus Manos 🎟️📱",+Terror 🇵🇪 ()
+https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FEUROPAEUROPA.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Europa Europa 🇪🇸 (1280x720)
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/EUROPAEUROPA/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DEUROPAEUROPA_stream_gf&_cdn_session=4173954331&_cdn_token=85a0b5673f35292096d108d15fcd7b7e87c43f6d
