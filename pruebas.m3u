@@ -261,60 +261,67 @@ http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
-#EXTINF:    Iskhodnyy="✔️Л1Макс✅"              tvg-logo="https://play-lh.googleusercontent.com/c1VBjhbbiVDH25FZqZA1OwPQCTB5C5L5H6oYVysZ_G1Iq_I4WyGsnQyhsKFpzX_0V9dEi9s9BKSNvYBgC6JOO7E=w240-h480-rw" group-title="⚽ Futbol 🏆",L1 Max 🇵🇪 (720x576)
+#EXTINF:    Iskhodnyy="✔️Л1Макс✅"              tvg-logo="https://play-lh.googleusercontent.com/c1VBjhbbiVDH25FZqZA1OwPQCTB5C5L5H6oYVysZ_G1Iq_I4WyGsnQyhsKFpzX_0V9dEi9s9BKSNvYBgC6JOO7E=w240-h480-rw" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪 (720x576)
 https://cdnmain4.win.cdn.moderntv.eu:7909/win/stream/Liga_1_max/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DLiga_1_max_stream_vh&_cdn_session=7254134643&_cdn_token=6e5c1bca5644829c6b6cfeaa03b32a193e752974
-#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FL1_MAX.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbol 🏆",L1 Max 🇵🇪 (1280x720)
+#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FL1_MAX.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪 (1280x720)
 https://cdnback6.win.cdn.moderntv.eu:7909/win/stream/Liga_1_max/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DLiga_1_max_stream_vh&_cdn_session=6997491619&_cdn_token=1d8f9bedcba34899cc2c54c67e74d9cb2714b3a6
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/03/03/176738742342/83d49ffca6d7_480_270.jpg" group-title="⚽ Futbol 🏆",L1 Max 🇵🇪 (640x360)
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/03/03/176738742342/83d49ffca6d7_480_270.jpg" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪 (640x360)
 https://cdnmain7.win.cdn.moderntv.eu:7909/win/stream/Liga_1_max/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DLiga_1_max_stream_vh&_cdn_session=7262786435&_cdn_token=3e004b472be21dc9847868d1d32f3f61c4aa2d69
-#EXTINF:    Iskhodnyy="❓Л1Макс❔"              tvg-logo="https://play-lh.googleusercontent.com/c1VBjhbbiVDH25FZqZA1OwPQCTB5C5L5H6oYVysZ_G1Iq_I4WyGsnQyhsKFpzX_0V9dEi9s9BKSNvYBgC6JOO7E=w240-h480-rw" group-title="⚽ Futbol 🏆",L1 Max 🇵🇪 (1920x1080)
-http://181.224.255.210:8001/play/a0sf/index.m3u8
 
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/05/12/21/1778595077993/fab7d5b9650a_480_270.png" group-title="⚽ Futbol 🏆",BiColor 🇵🇪 (1920x1080)
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/05/12/21/1778595077993/fab7d5b9650a_480_270.png" group-title="⚽ Futbola 🏆",BiColor 🇵🇪 (1920x1080)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/bitel/bicolorfree_source/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790183086681/1dff7002a22a_480_270.png" group-title="⚽ Futbola 🏆",BiColor Premium 🇵🇪 (1920x1080)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorSRT/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FL1.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbol 🏆",L1 🇵🇪 (1280x720)
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_480_270.png" group-title="⚽ Futbola 🏆",BiColor Premium 2 🇵🇪 (1920x1080)
+https://live-evg10.tv360.bitel.com.pe/bitel/bicolorSRT/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FL1.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",L1 🇵🇪 (1280x720)
 https://cdnback5.win.cdn.moderntv.eu:7909/win/stream/liga_1/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dliga_1_stream_wv&_cdn_session=6213614214&_cdn_token=05e098253546477c4665ea2aa03540127263052d
 
-#EXTINF:    Iskhodnyy="💵EC💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FSUPERTV.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbol 🏆",Super 🇵🇪 (1280x720)
+#EXTINF:    Iskhodnyy="❓Л1Макс❔"              tvg-logo="https://play-lh.googleusercontent.com/c1VBjhbbiVDH25FZqZA1OwPQCTB5C5L5H6oYVysZ_G1Iq_I4WyGsnQyhsKFpzX_0V9dEi9s9BKSNvYBgC6JOO7E=w240-h480-rw" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪 (1920x1080)
+http://181.224.255.210:8001/play/a0sf/index.m3u8
+
+#EXTINF:    Iskhodnyy="💵EC💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FSUPERTV.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",Super 🇵🇪 (1280x720)
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/SUPERTV/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DSUPERTV_stream_04&_cdn_session=4065337915&_cdn_token=8d5d0df84d06e57c2436fed33b8692a5d4857438
 
-#EXTINF:    Iskhodnyy="✔️Овация✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m44HDHMq4IKWUbl7K13wFEWMSJQjFscQW-WhqzFFe6x-o=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbol 🏆",Ovacion 🇵🇪 (1920x1080)
+#EXTINF:    Iskhodnyy="✔️Овация✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m44HDHMq4IKWUbl7K13wFEWMSJQjFscQW-WhqzFFe6x-o=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Ovacion 🇵🇪 (1920x1080)
 https://5949aa132c8fb.streamlock.net:1963/iptvovacion2/liveovacion2tv/chunklist_w1871703642.m3u8
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767643343898/664be611a4f0_480_270.png" group-title="⚽ Futbol 🏆",Ovacion 🇵🇪 (1920x1080)
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767643343898/664be611a4f0_480_270.png" group-title="⚽ Futbola 🏆",Ovacion 🇵🇪 (1920x1080)
 https://live-evg7.tv360.bitel.com.pe/bitel/ovaciontv_ori/playlist.m3u8
-#EXTINF:    Iskhodnyy="🔱EC📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FOVACION.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbol 🏆",Ovacion 🇵🇪 (1280x720)
+#EXTINF:    Iskhodnyy="🔱EC📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FOVACION.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",Ovacion 🇵🇪 (1280x720)
 https://cdnback7.win.cdn.moderntv.eu:7909/win/stream/OVACION/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DOVACION_stream_kr&_cdn_session=6210396790&_cdn_token=94f1a38ac37d2dfa9e52faab69de631a1ebc1a63
-#EXTINF:    Iskhodnyy="💵EC💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FOVACION.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbol 🏆",Ovacion 🇵🇪 (1280x720)
+#EXTINF:    Iskhodnyy="💵EC💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FOVACION.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",Ovacion 🇵🇪 (1280x720)
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/OVACION/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DOVACION_stream_zr&_cdn_session=4065377827&_cdn_token=3adc4a03c4c8aa633e8e0f99a97eeae2ff02615c
 
-#EXTINF:    Iskhodnyy="❓РСПСП❔"                  tvg-logo="https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/69d43e41647215b0a66f37c6_espnpremium.jpg" group-title="⚽ Futbol 🏆",ESPN Premium 🇦🇷 (1920x1080)
+#EXTINF:    Iskhodnyy="❓РСПСП❔"                  tvg-logo="https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/69d43e41647215b0a66f37c6_espnpremium.jpg" group-title="⚽ Futbola 🏆",ESPN Premium 🇦🇷 (1920x1080)
 http://181.224.255.210:8001/play/a0pt/index.m3u8
-#EXTINF:    Iskhodnyy="❓РСПСП❔"                  tvg-logo="https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/69d43e41647215b0a66f37c6_espnpremium.jpg" group-title="⚽ Futbol 🏆",ESPN Premium 🇦🇷 (1280x720)
+#EXTINF:    Iskhodnyy="❓РСПСП❔"                  tvg-logo="https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/69d43e41647215b0a66f37c6_espnpremium.jpg" group-title="⚽ Futbola 🏆",ESPN Premium 🇦🇷 (1280x720)
 http://190.217.66.92:8000/play/a0pj/index.m3u8
 
-#EXTINF:    Iskhodnyy="❓ТСТ❔"              tvg-logo="https://yt3.googleusercontent.com/aeyLuevStCjBPQOlnymEaOvzZdywR353xR22S88bG2pWs4sEHctqeLTA6rb4rY8qS05-Itlhfg=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbol 🏆",Turner Deportes 🇦🇷 (1920x1080)
+#EXTINF:    Iskhodnyy="❓ТСТ❔"              tvg-logo="https://yt3.googleusercontent.com/aeyLuevStCjBPQOlnymEaOvzZdywR353xR22S88bG2pWs4sEHctqeLTA6rb4rY8qS05-Itlhfg=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Turner Deportes 🇦🇷 (1920x1080)
 http://205.235.6.29:8000/play/a104/index.m3u8
-#EXTINF:    Iskhodnyy="❓ТСТ❔"              tvg-logo="https://yt3.googleusercontent.com/aeyLuevStCjBPQOlnymEaOvzZdywR353xR22S88bG2pWs4sEHctqeLTA6rb4rY8qS05-Itlhfg=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbol 🏆",Turner Deportes 🇦🇷 (1920x1080)
+#EXTINF:    Iskhodnyy="❓ТСТ❔"              tvg-logo="https://yt3.googleusercontent.com/aeyLuevStCjBPQOlnymEaOvzZdywR353xR22S88bG2pWs4sEHctqeLTA6rb4rY8qS05-Itlhfg=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Turner Deportes 🇦🇷 (1920x1080)
 http://186.148.163.17:8000/play/a0az/index.m3u8
 
-#EXTINF:    Iskhodnyy="❓ОКПФ❔"                  tvg-logo="https://play-lh.googleusercontent.com/u7zkNdjdjnH8EMzD1ajGuzFsEljE80C_jcwZFJ7Dv1-nsf9YttLdaQO7_VK4ns76mQp4KTXHqwL2mq5SSgeIaw=w240-h480-rw" group-title="⚽ Futbol 🏆",El canal del FutBol 🇪🇨 (720x480)
+#EXTINF:    Iskhodnyy="❓ОКПФ❔"                  tvg-logo="https://play-lh.googleusercontent.com/u7zkNdjdjnH8EMzD1ajGuzFsEljE80C_jcwZFJ7Dv1-nsf9YttLdaQO7_VK4ns76mQp4KTXHqwL2mq5SSgeIaw=w240-h480-rw" group-title="⚽ Futbola 🏆",El canal del FutBol 🇪🇨 (720x480)
 http://181.119.185.32:8000/play/a002/index.m3u8
 
-#EXTINF:    Iskhodnyy="❓П+Ф❔"                tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="⚽ Futbol 🏆",Win+ Futbol 🇨🇴 (1280x960)
+#EXTINF:    Iskhodnyy="❓П+Ф❔"                tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="⚽ Futbola 🏆",Win+ Futbol 🇨🇴 (1280x960)
 http://190.217.66.92:8000/play/a0qs/index.m3u8
-#EXTINF:    Iskhodnyy="❓П+Ф❔"                tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="⚽ Futbol 🏆",Win+ Futbol 🇨🇴 (720x576)
+#EXTINF:    Iskhodnyy="❓П+Ф❔"                tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="⚽ Futbola 🏆",Win+ Futbol 🇨🇴 (720x576)
 http://186.148.184.22:8000/play/a0ih/index.m3u8
 
-#EXTINF:    Iskhodnyy="❓Барселона❔"                tvg-logo="https://yt3.googleusercontent.com/Ia0SxyBlKMsA1Ly3YIhkxFJDgmV1H8OagZN99pXplP_srx3Fw-ykVO-WyUp_xGlcSw2ilc0_=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbol 🏆",Barcelona 🇪🇸 (1920x1080)
+#EXTINF:    Iskhodnyy="❓Барселона❔"                tvg-logo="https://yt3.googleusercontent.com/Ia0SxyBlKMsA1Ly3YIhkxFJDgmV1H8OagZN99pXplP_srx3Fw-ykVO-WyUp_xGlcSw2ilc0_=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Barcelona 🇪🇸 (1920x1080)
 https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaspanish-rakutenes/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="❓НМ❔"                tvg-logo="https://play-lh.googleusercontent.com/YHmx_8EDKN2cTA1RHnYCoY5pirfxZ3x8gErczCEuBXqnbYDn9TB0z8wbpXNJrSLhl048yUom5xOHBoSQOhLm=w240-h480-rw" group-title="⚽ Futbol 🏆",Real Madrid 🇪🇸 (1280x720)
+#EXTINF:    Iskhodnyy="❓НМ❔"                tvg-logo="https://play-lh.googleusercontent.com/YHmx_8EDKN2cTA1RHnYCoY5pirfxZ3x8gErczCEuBXqnbYDn9TB0z8wbpXNJrSLhl048yUom5xOHBoSQOhLm=w240-h480-rw" group-title="⚽ Futbola 🏆",Real Madrid 🇪🇸 (1280x720)
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 
-#EXTINF:    Iskhodnyy="❓ФMФA❔"                tvg-logo="https://yt3.googleusercontent.com/9UB1blxIJIz-OQmtHTsGEvYnMSYU3i77CRrYyD4EIA34kxseG0z5BYebP_P7KkWniL1W-7ZN=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbol 🏆",Federación Internacional de Futbol Asociacion 🇨🇭 (1280x720)
+#EXTINF:    Iskhodnyy="❓ФMФA❔"                tvg-logo="https://yt3.googleusercontent.com/9UB1blxIJIz-OQmtHTsGEvYnMSYU3i77CRrYyD4EIA34kxseG0z5BYebP_P7KkWniL1W-7ZN=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Federación Internacional de Futbol Asociacion 🇨🇭 (1280x720)
 https://d63fabad.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0ZJRkFQbHVzU3BhbmlzaF9ITFM/playlist.m3u8
-#EXTINF:    Iskhodnyy="❓ФMФA❔"                tvg-logo="https://yt3.googleusercontent.com/9UB1blxIJIz-OQmtHTsGEvYnMSYU3i77CRrYyD4EIA34kxseG0z5BYebP_P7KkWniL1W-7ZN=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbol 🏆",Federación Internacional de Futbol Asociacion 🇨🇭 (1280x720)
+#EXTINF:    Iskhodnyy="❓ФMФA❔"                tvg-logo="https://yt3.googleusercontent.com/9UB1blxIJIz-OQmtHTsGEvYnMSYU3i77CRrYyD4EIA34kxseG0z5BYebP_P7KkWniL1W-7ZN=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Federación Internacional de Futbol Asociacion 🇨🇭 (1280x720)
 https://87bb29fc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZXNfRklGQVBsdXNTcGFuaXNoX0hMUw/playlist.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
@@ -494,6 +501,9 @@ https://5ca9af4645e15.streamlock.net/canal33tijuana/videocanal33tijuana/chunklis
 https://dai.google.com/linear/hls/pa/event/k-VHR5unRdusBDqoXAuB0Q/stream/2a647c61-2a0a-46b1-9bbd-2e16fd530fdb:TUL/variant/dd0a1227701dfa2d888d4bd736db2793/bandwidth/3000000.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
+
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/13/00/1794502817927/13f6528e791e_480_270.jpeg" group-title="🏕️ Estilo de Vida & Hogar 🛋️",A La Cocina 🇵🇪 ()
+https://live-evg13.tv360.bitel.com.pe/bitel_alacocina/alacocinaSRT-TRA_abr/bitel_alacocina/alacocinaSRT-TRA_720p/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FHOGAR_TV.png&auto=format&auto=compress&fit=max" group-title="🏕️ Estilo de Vida & Hogar 🛋️",Hogar 🇨🇴 (720x576)
 https://cdnmain6.win.cdn.moderntv.eu:7909/win/stream/Hogar_TV_SIGNAL/10-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dhogar_tv_stream_vo&_cdn_session=6806609030&_cdn_token=28f35def94720cc0d5abdfd6d7e908a90c57c530
@@ -747,46 +757,49 @@ https://streams2.sofast.tv/ptnr-yupptv/title-JUST_FOR_LAUGHS_GAGS_YUPPTV/v1/mast
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
-#EXTINF:    Iskhodnyy="💵EC💸"              tvg-logo="https://yt3.googleusercontent.com/oGhBcOj4r0zwibT0YBO70um0bKh5g-DW7cuamIha3zmdJ7wxcinJUMybzVwhXCn6PXnFf8zP=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Anime 👀",Natacion para Adultos 🇺🇸 (1280x720) Adult Swim
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="🎌 Animea 👀",Anime 🇵🇪 ()
+https://live-evg13.tv360.bitel.com.pe/bitel/animetv/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="💵EC💸"              tvg-logo="https://yt3.googleusercontent.com/oGhBcOj4r0zwibT0YBO70um0bKh5g-DW7cuamIha3zmdJ7wxcinJUMybzVwhXCn6PXnFf8zP=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Natacion para Adultos 🇺🇸 (1280x720) Adult Swim
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/ADULTSWIM/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DADULTSWIM_stream_e0&_cdn_session=4152554579&_cdn_token=8c9db7e3c9fa6ec4d13eb961efdd2013c3ccb453
 
-#EXTINF:    Iskhodnyy="✔️ИИИ✅"              tvg-logo="https://play-lh.googleusercontent.com/JaR2adDlhrsrR1LLozpLA5FK5tysYVpn9GkxsXCziMEuC1147BgDHV48-0X5fR12oCDocx85_jI1J0UkDkS7=s48-rw" group-title="🎌 Anime 👀",¡Vamos vamos a jugar! 🇨🇱 (1920x1080) GoGoPlay
+#EXTINF:    Iskhodnyy="✔️ИИИ✅"              tvg-logo="https://play-lh.googleusercontent.com/JaR2adDlhrsrR1LLozpLA5FK5tysYVpn9GkxsXCziMEuC1147BgDHV48-0X5fR12oCDocx85_jI1J0UkDkS7=s48-rw" group-title="🎌 Animea 👀",¡Vamos vamos a jugar! 🇨🇱 (1920x1080) GoGoPlay
 https://live20.bozztv.com/akamaissh101/ssh101/gogoplay/chunks.m3u8
 
-#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FBITME.png&auto=format&auto=compress&fit=max" group-title="🎌 Anime 👀",Poco A Mi 🇲🇽 (1280x720) BitMe
+#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FBITME.png&auto=format&auto=compress&fit=max" group-title="🎌 Animea 👀",Poco A Mi 🇲🇽 (1280x720) BitMe
 https://cdnback3.win.cdn.moderntv.eu:7909/win/stream/BITME/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DBITME_stream_kl&_cdn_session=6808028934&_cdn_token=f22d8681ccc57f99e12079ee1a2b38ab2166fcac
-#EXTINF:    Iskhodnyy="💵CF💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FBITME.png&auto=format&auto=compress&fit=max" group-title="🎌 Anime 👀",Poco A Mi 🇲🇽 (1024x576) BitMe
+#EXTINF:    Iskhodnyy="💵CF💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FBITME.png&auto=format&auto=compress&fit=max" group-title="🎌 Animea 👀",Poco A Mi 🇲🇽 (1024x576) BitMe
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/BITME/20-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DBITME_stream_n7&_cdn_session=4152557947&_cdn_token=66047937d2b2e6c9b4ba823605684fa6cb55cc5b
 
-#EXTINF:    Iskhodnyy="✔️АЗ✅"              tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300029LP_20250326T013525SQUARE.png" group-title="🎌 Anime 👀",Anime Vision 🇪🇸 (1920x1080)
+#EXTINF:    Iskhodnyy="✔️АЗ✅"              tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES300029LP_20250326T013525SQUARE.png" group-title="🎌 Animea 👀",Anime Vision 🇪🇸 (1920x1080)
 https://jmp2.uk/stvp-ES300029LP
 
-#EXTINF:    Iskhodnyy="✔️АЗК✅"              tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3000288I_20250326T013528SQUARE.png" group-title="🎌 Anime 👀",Anime Vision Clasicos 🇪🇸 (1920x1080)
+#EXTINF:    Iskhodnyy="✔️АЗК✅"              tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES3000288I_20250326T013528SQUARE.png" group-title="🎌 Animea 👀",Anime Vision Clasicos 🇪🇸 (1920x1080)
 https://jmp2.uk/stvp-ES3000288I
 
-#EXTINF:    Iskhodnyy="✔️АМ✅"              tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCRyIeb5IY-BbZf4GL-ljuAxXmg2Y8Mttf5ZlEauL6LL1ainsD_Ly8-atcCtLZQAghALzHpJmRfDdY6pGjGxyLkbCWqmPlxqvyxuGK9EBdAz8nvJ41GDIB7ijVrgBj99pbuIvhA48c7eqncuN21Boz6_qkdhgER098nZkyp41u-LggItFxnv5Cit6U9Lg/s800/max-anime.jpg" group-title="🎌 Anime 👀",Anime Maximo 🇦🇷 (1920x1080) Max Anime
+#EXTINF:    Iskhodnyy="✔️АМ✅"              tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCRyIeb5IY-BbZf4GL-ljuAxXmg2Y8Mttf5ZlEauL6LL1ainsD_Ly8-atcCtLZQAghALzHpJmRfDdY6pGjGxyLkbCWqmPlxqvyxuGK9EBdAz8nvJ41GDIB7ijVrgBj99pbuIvhA48c7eqncuN21Boz6_qkdhgER098nZkyp41u-LggItFxnv5Cit6U9Lg/s800/max-anime.jpg" group-title="🎌 Animea 👀",Anime Maximo 🇦🇷 (1920x1080) Max Anime
 https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8
 
-#EXTINF:    Iskhodnyy="✔️AS✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nzAtWPaXtbl0uE7h9MjHQhgdc9EVu1fGTXHDB4BRrWMg=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Anime 👀",Anime Estacion 🇦🇷 (1280x720)
+#EXTINF:    Iskhodnyy="✔️AS✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nzAtWPaXtbl0uE7h9MjHQhgdc9EVu1fGTXHDB4BRrWMg=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Anime Estacion 🇦🇷 (1280x720)
 https://live20.bozztv.com/akamaissh101/ssh101/livestreamingtv/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️AS✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nzAtWPaXtbl0uE7h9MjHQhgdc9EVu1fGTXHDB4BRrWMg=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Anime 👀",Anime Estacion 🇦🇷 (1280x720)
+#EXTINF:    Iskhodnyy="✔️AS✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nzAtWPaXtbl0uE7h9MjHQhgdc9EVu1fGTXHDB4BRrWMg=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Anime Estacion 🇦🇷 (1280x720)
 https://live20.bozztv.com/akamaissh101/ssh101/livestreamingtv/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️АнимеX✅"              tvg-logo="https://yt3.googleusercontent.com/cy0UCxxS6C4MkU_NmsMKlY67KHiGb43ba1UGgzmC_bO8Al0eeMPoxPl71aaXo3uDBlEyFJc5=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Anime 👀",Anime X 🇩🇴 (854x480)
+#EXTINF:    Iskhodnyy="✔️АнимеX✅"              tvg-logo="https://yt3.googleusercontent.com/cy0UCxxS6C4MkU_NmsMKlY67KHiGb43ba1UGgzmC_bO8Al0eeMPoxPl71aaXo3uDBlEyFJc5=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Anime X 🇩🇴 (854x480)
 http://animezonetv.net:81/live_hls/animetest/index.m3u8
-#EXTINF:    Iskhodnyy="✔️АнимеX✅"              tvg-logo="https://yt3.googleusercontent.com/cy0UCxxS6C4MkU_NmsMKlY67KHiGb43ba1UGgzmC_bO8Al0eeMPoxPl71aaXo3uDBlEyFJc5=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Anime 👀",Anime X 🇩🇴 (854x480)
+#EXTINF:    Iskhodnyy="✔️АнимеX✅"              tvg-logo="https://yt3.googleusercontent.com/cy0UCxxS6C4MkU_NmsMKlY67KHiGb43ba1UGgzmC_bO8Al0eeMPoxPl71aaXo3uDBlEyFJc5=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Anime X 🇩🇴 (854x480)
 http://146.19.49.197:81/live/animextv_hi/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Зюн✅"              tvg-logo="https://pbs.twimg.com/profile_images/1914751025598128128/GUSnkM_M.jpg" group-title="🎌 Anime 👀",Zyoon 🇨🇱 (1280x720)
+#EXTINF:    Iskhodnyy="✔️Зюн✅"              tvg-logo="https://pbs.twimg.com/profile_images/1914751025598128128/GUSnkM_M.jpg" group-title="🎌 Animea 👀",Zyoon 🇨🇱 (1280x720)
 https://live20.bozztv.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️ЭГР✅"              tvg-logo="https://energeek.cl/wp-content/themes/EnerGeek-Theme-pop/assets/img/logo.png" group-title="🎌 Anime 👀",Energia Adicta Retro 🇨🇱 (1920x1080) EnerGeek Retro
+#EXTINF:    Iskhodnyy="✔️ЭГР✅"              tvg-logo="https://energeek.cl/wp-content/themes/EnerGeek-Theme-pop/assets/img/logo.png" group-title="🎌 Animea 👀",Energia Adicta Retro 🇨🇱 (1920x1080) EnerGeek Retro
 https://backend.energeek.cl/webtv/egretroweb/tracks-v1a1/mono.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Гул✅"              tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kqjrELl3INMI8lqxxYk7SuvGmJT2tIvv2PFBHD6L0w9A=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Anime 👀",Buzz 🇪🇸 (1280x720)
+#EXTINF:    Iskhodnyy="✔️Гул✅"              tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kqjrELl3INMI8lqxxYk7SuvGmJT2tIvv2PFBHD6L0w9A=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Buzz 🇪🇸 (1280x720)
 https://lbgo.bozztv.com/ssh101/ssh101/canalbuzz2026/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️яД✅"              tvg-logo="https://yt3.googleusercontent.com/Cz49oHuxdP8--pZOzRU0X8avNlqIPD4mgRc_hcAsqTgkatQRgF4jt-m5OnCfngcslhU3g3IG-WU=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Anime 👀",Movimiento Japones 🇯🇵 (1280x720) JapMotion
+#EXTINF:    Iskhodnyy="✔️яД✅"              tvg-logo="https://yt3.googleusercontent.com/Cz49oHuxdP8--pZOzRU0X8avNlqIPD4mgRc_hcAsqTgkatQRgF4jt-m5OnCfngcslhU3g3IG-WU=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Movimiento Japones 🇯🇵 (1280x720) JapMotion
 https://tv.japanmotion.com/iptv/session/1/hls.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
@@ -801,6 +814,12 @@ https://cdn4.eco.cdn.moderntv.eu/econocable/stream/KARIBENA/40-hls/live-media.m3
 https://cdnback3.win.cdn.moderntv.eu:7909/win/stream/TopLatino_win/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DTopLatino_win_stream_0s&_cdn_session=6816516342&_cdn_token=8f9493123f3d0748ed192a01cd0ac6abbd62bb1e
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FTOPLATINO.png&auto=format&auto=compress&fit=max" group-title="🎧 Melodiya 🇵🇪 🔊",Arriba Latino 🇵🇪 (1280x720)
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/TOPLATINO/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DTOPLATINO_stream_qf&_cdn_session=4153416995&_cdn_token=6f49974f1065db6f11a3c55316ec3e985fa8106c
+
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="" group-title="🎧 Melodiya 🇵🇪 🔊",Música Bitel 🇵🇪 ()
+https://live-evg13.tv360.bitel.com.pe/bitel/bmusic/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="" group-title="🎧 Melodiya 🇵🇪 🔊",Aciertos .com 🇵🇪 ()
+https://live-evg13.tv360.bitel.com.pe/bitel/comgohits/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️СвятойБорха✅"                  tvg-logo="https://radiosanborjatv.com/wp-content/uploads/2020/12/LOGO-RSB-TV.png" group-title="🎧 Melodiya 🇵🇪 🔊",Radio San Borja 🇵🇪 (1920x1080)
 https://stream.mediacorp.pe/srt/3/playlist.m3u8
