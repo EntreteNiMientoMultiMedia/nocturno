@@ -2,91 +2,94 @@
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/08/05/22/1785945473708/d82fcd114eb0_480_270.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Satelite 🇵🇪 (1920x1080)
-https://live-evg5.tv360.bitel.com.pe/bitel/satelitemasHLS/playlist.m3u8
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981288829/458c6c3c2cde_480_270.jpeg" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Música Bitel 🇵🇪 ()
+https://live-evg13.tv360.bitel.com.pe/bitel/bmusic/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️КПН✅"                  tvg-logo="https://yt3.googleusercontent.com/wpdEF_fm_vg00xENNyx_qDm-jLHlCABMHxrV2DAPOBTra5aCdV64nSmqLaNG7I-4LMcRAL2qwA=s160-c-k-c0x00ffffff-no-rj" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Peru Noticias 🇵🇪 (1280x720) Cable Video Peru
+#EXTINF:    Iskhodnyy="✔️КПН✅"                  tvg-logo="https://yt3.googleusercontent.com/wpdEF_fm_vg00xENNyx_qDm-jLHlCABMHxrV2DAPOBTra5aCdV64nSmqLaNG7I-4LMcRAL2qwA=s160-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Peru Noticias 🇵🇪 (1280x720) Cable Video Peru
 https://video2.lhdserver.es/cableperu/live.m3u8
 
-#EXTINF:    Iskhodnyy="✔️КЗ✅"                  tvg-logo="https://yt3.googleusercontent.com/wX5oMFUHITq1g8Z2sy5Clu4V2O56lnGN9qQbaLU8Gds1kbh7nbkZP4chysCKVT1vYeykthB4Iqo=s160-c-k-c0x00ffffff-no-rj" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Vision 🇵🇪 (1280x720) Cable Vision
+#EXTINF:    Iskhodnyy="✔️КЗ✅"                  tvg-logo="https://yt3.googleusercontent.com/wX5oMFUHITq1g8Z2sy5Clu4V2O56lnGN9qQbaLU8Gds1kbh7nbkZP4chysCKVT1vYeykthB4Iqo=s160-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Vision 🇵🇪 (1280x720) Cable Vision
 https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Сиском✅"                  tvg-logo="https://siscomtv.com/imagenes/logo.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Siscom 🇵🇪 (1920x1080) Av. Bernardo Balaguer Mz. B Lt. 10 - Urb. Alameda 1ra Etapa - Ñaña
+#EXTINF:    Iskhodnyy="✔️Сиском✅"                  tvg-logo="https://siscomtv.com/imagenes/logo.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Siscom 🇵🇪 (1920x1080) Av. Bernardo Balaguer Mz. B Lt. 10 - Urb. Alameda 1ra Etapa - Ñaña
 https://video2.lhdserver.es/siscomtv/live.m3u8
 
-#EXTINF:    Iskhodnyy="❓кП❔"                  tvg-logo="https://yt3.googleusercontent.com/CLwrr6AgezK18olQVA-g40gHG7fHV2APLmmnzNZ6Cu4ZHhJuM5GE5d5LKaJ8iVl4iB9XsdZWrQ=s160-c-k-c0x00ffffff-no-rj" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Canal Claro 🇲🇽 (1920x1080) Claro
-http://190.61.101.11:7050/play/a04w/index.m3u8
-#EXTINF:    Iskhodnyy="❓кП❔"                  tvg-logo="https://yt3.googleusercontent.com/CLwrr6AgezK18olQVA-g40gHG7fHV2APLmmnzNZ6Cu4ZHhJuM5GE5d5LKaJ8iVl4iB9XsdZWrQ=s160-c-k-c0x00ffffff-no-rj" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Canal Claro 🇲🇽 (544x480) Claro
-http://190.61.90.17:40000/play/a0fv/index.m3u8
-
-#EXTINF:    Iskhodnyy="✔️Хатун✅"                  tvg-logo="https://yt3.googleusercontent.com/MlyLsY8exzz_iOovpBhXPmvt3QrXv0c59RwY-t64julqKXUgL2H0773zmaVNzh_cJsM3CByuPw=s160-c-k-c0x00ffffff-no-rj" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Hatun 🇵🇪 (1920x1080) Bestia Cable
+#EXTINF:    Iskhodnyy="✔️Хатун✅"                  tvg-logo="https://yt3.googleusercontent.com/MlyLsY8exzz_iOovpBhXPmvt3QrXv0c59RwY-t64julqKXUgL2H0773zmaVNzh_cJsM3CByuPw=s160-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Hatun 🇵🇪 (1920x1080) Bestia Cable
 https://live-evg13.tv360.bitel.com.pe/bitel/tarpuy/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️УХТЫ✅"                  tvg-logo="https://yt3.googleusercontent.com/UPj12VPlhl_2bWrRqFrb3Fr12jxPyLkfm-GZ8CmWBsPP27-ZrQF0T0ow2qNRHQK9s8XtMpDFNQ=s160-c-k-c0x00ffffff-no-rj" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",WOW 🇸🇻 (1920x1080) WOW
-https://cdn1.cef-technology.com/wow/wow_tv/chunks.m3u8
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/08/05/22/1785945473708/d82fcd114eb0_480_270.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Satelite 🇵🇪 (1920x1080)
+https://live-evg5.tv360.bitel.com.pe/bitel/satelitemasHLS/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️СД✅"                  tvg-logo="https://bhtv.pe/wp-content/uploads/2025/01/logo-2025web-300x205.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
+#EXTINF:    Iskhodnyy="✔️УХТЫ✅"                  tvg-logo="https://yt3.googleusercontent.com/UPj12VPlhl_2bWrRqFrb3Fr12jxPyLkfm-GZ8CmWBsPP27-ZrQF0T0ow2qNRHQK9s8XtMpDFNQ=s160-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",WOW 🇸🇻 (1920x1080) WOW
+https://cdn1.cef-technology.com/wow/wow_tv/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="❓кП❔"                  tvg-logo="https://yt3.googleusercontent.com/CLwrr6AgezK18olQVA-g40gHG7fHV2APLmmnzNZ6Cu4ZHhJuM5GE5d5LKaJ8iVl4iB9XsdZWrQ=s160-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Canal Claro 🇲🇽 (1920x1080) Claro
+http://190.61.101.11:7050/play/a04w/index.m3u8
+#EXTINF:    Iskhodnyy="❓кП❔"                  tvg-logo="https://yt3.googleusercontent.com/CLwrr6AgezK18olQVA-g40gHG7fHV2APLmmnzNZ6Cu4ZHhJuM5GE5d5LKaJ8iVl4iB9XsdZWrQ=s160-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Canal Claro 🇲🇽 (544x480) Claro
+http://190.61.90.17:40000/play/a0fv/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️СД✅"                  tvg-logo="https://bhtv.pe/wp-content/uploads/2025/01/logo-2025web-300x205.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
 https://5949aa132c8fb.streamlock.net:1963/iptvbhtv/livebhtvtv/chunklist_w712406729.m3u8
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/02/1767640937611/3e9e20e09e21_480_270.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/02/1767640937611/3e9e20e09e21_480_270.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
 https://live-evg10.tv360.bitel.com.pe/bitel/bhtv/playlist.m3u8
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FBH_TV.png&auto=format&auto=compress&fit=max" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FBH_TV.png&auto=format&auto=compress&fit=max" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
 https://cdnback3.win.cdn.moderntv.eu:7909/win/stream/BH_TV/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DBH_TV_stream_i8&_cdn_session=6832197798&_cdn_token=0467c6e52d6b8bcb42b62c4fab3d47da03156565
-#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FBHTV.png&auto=format&auto=compress&fit=max" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
+#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FBHTV.png&auto=format&auto=compress&fit=max" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/BHTV/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DBHTV_stream_v0&_cdn_session=4155128603&_cdn_token=671863ae413bda36ce5fc0bc0da13c15e71ca5f7
 
-#EXTINF:    Iskhodnyy="✔️Спомощью✅"                  tvg-logo="https://viatelevision.pe/wp-content/uploads/2021/11/logo-retina.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Via 🇵🇪 (1280x720) Jr. Elias Linares 357 - Partido Alto
+#EXTINF:    Iskhodnyy="✔️Спомощью✅"                  tvg-logo="https://viatelevision.pe/wp-content/uploads/2021/11/logo-retina.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Via 🇵🇪 (1280x720) Jr. Elias Linares 357 - Partido Alto
 https://videoserver.tmcreativos.com:19360/cablerasvia/cablerasvia.m3u8
-#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FVIATV.png&auto=format&auto=compress&fit=max" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Via 🇵🇪 (1280x720) Jr. Elias Linares 357 - Partido Alto
+#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FVIATV.png&auto=format&auto=compress&fit=max" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Via 🇵🇪 (1280x720) Jr. Elias Linares 357 - Partido Alto
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/VIATV/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DVIATV_stream_c4&_cdn_session=4171062851&_cdn_token=96e2285e379ca57b7e49b59715e1a5fa310bc809
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767643989170/95a31b8cfe7d_480_270.jpg" group-title="🌄🇵🇪 Regional DesCentralizado 📡",Via 🇵🇪 (1920x1080) Jr. Elias Linares 357 - Partido Alto
 https://live-evg11.tv360.bitel.com.pe/bitel/viatvSRT/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️СК✅"                  tvg-logo="https://supercanal.com.pe/wp-content/uploads/2025/09/cropped-cropped-logo-toxica-white.ai_.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Super Canal 🇵🇪 (1280x720) Jr. Julio C. Arana 423 - Yurimaguas
+#EXTINF:    Iskhodnyy="✔️СК✅"                  tvg-logo="https://supercanal.com.pe/wp-content/uploads/2025/09/cropped-cropped-logo-toxica-white.ai_.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Super Canal 🇵🇪 (1280x720) Jr. Julio C. Arana 423 - Yurimaguas
 https://live.obslivestream.com/supercanal/tracks-v1a1/mono.m3u8
-#EXTINF:    Iskhodnyy="✔️СК✅"                  tvg-logo="https://supercanal.com.pe/wp-content/uploads/2025/09/LOGO-SUPER_000003.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Super Canal 🇵🇪 (1280x720) Jr. Julio C. Arana 423 - Yurimaguas
+#EXTINF:    Iskhodnyy="✔️СК✅"                  tvg-logo="https://supercanal.com.pe/wp-content/uploads/2025/09/LOGO-SUPER_000003.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Super Canal 🇵🇪 (1280x720) Jr. Julio C. Arana 423 - Yurimaguas
 https://live.obslivestream.com/supercanal/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767648031339/324534dee0ff_480_270.png" group-title="🌄🇵🇪 Regional DesCentralizado 📡",Super Canal 🇵🇪 (1280x720) Jr. Julio C. Arana 423 - Yurimaguas
 https://live-evg7.tv360.bitel.com.pe/bitel/supercanalSRT/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Запад✅"                  tvg-logo="https://yt3.googleusercontent.com/oVqyBldW5ySoFbq_iplMjRKG_iVPiwiN_bhTn6HbfsK1LCH-jhre_7a5yi9_b3hXeKJ4CmmHnA=s160-c-k-c0x00ffffff-no-rj" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Oeste 🇵🇪 (1920x1080) Cable Red (Maytacapac 113 - Independencia)
+#EXTINF:    Iskhodnyy="✔️Запад✅"                  tvg-logo="https://yt3.googleusercontent.com/oVqyBldW5ySoFbq_iplMjRKG_iVPiwiN_bhTn6HbfsK1LCH-jhre_7a5yi9_b3hXeKJ4CmmHnA=s160-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Oeste 🇵🇪 (1920x1080) Cable Red (Maytacapac 113 - Independencia)
 https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️АЗЮН✅"                  tvg-logo="https://alpavision.com.co/wp-content/uploads/2022/07/logo-alpa_Mesa-de-trabajo-1.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Alfa Visión Sur Neiva 🇨🇴 (1280x720) Canal 2
+#EXTINF:    Iskhodnyy="✔️АЗЮН✅"                  tvg-logo="https://alpavision.com.co/wp-content/uploads/2022/07/logo-alpa_Mesa-de-trabajo-1.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Alfa Visión Sur Neiva 🇨🇴 (1280x720) Canal 2
 https://stmv1.voxtvhd.com.br/alpavision/alpavision/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️ТелеКрасный✅"                  tvg-logo="https://canalprovincial.com.ar/wp-content/themes/canalprovincia/images/logo.jpg" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Provincial de TeleRed 🇦🇷 (720x480) Canal 11
+#EXTINF:    Iskhodnyy="✔️ТелеКрасный✅"                  tvg-logo="https://canalprovincial.com.ar/wp-content/themes/canalprovincia/images/logo.jpg" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Provincial de TeleRed 🇦🇷 (720x480) Canal 11
 https://streaming.telered.com.ar/provincial/streaming/mystream.m3u8
 
-#EXTINF:    Iskhodnyy="✔️ТЦЗО✅"                  tvg-logo="https://tdconline.com.ar/wp-content/uploads/2022/05/online.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Televisión Digital Codificada En Linea 🇦🇷 (1920x1080)
+#EXTINF:    Iskhodnyy="✔️ТЦЗО✅"                  tvg-logo="https://tdconline.com.ar/wp-content/uploads/2022/05/online.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Televisión Digital Codificada En Linea 🇦🇷 (1920x1080)
 https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Козеспу✅"                  tvg-logo="https://cosespu.com/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-06-at-15.21.21-1-4.jpeg" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Cosespu 🇨🇴 (1280x1024) Canal 9
+#EXTINF:    Iskhodnyy="✔️Козеспу✅"                  tvg-logo="https://cosespu.com/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-06-at-15.21.21-1-4.jpeg" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Cosespu 🇨🇴 (1280x1024) Canal 9
 https://video2.lhdserver.es/canal9cosespu/live.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Вечеринка✅"                  tvg-logo="https://www.fiestafm.com.co/images/fiesta_tv.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Fiesta 🇨🇴 (1280x720) InterFlash
+#EXTINF:    Iskhodnyy="✔️Вечеринка✅"                  tvg-logo="https://www.fiestafm.com.co/images/fiesta_tv.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Fiesta 🇨🇴 (1280x720) InterFlash
 https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Калу✅"                  tvg-logo="https://yt3.googleusercontent.com/sHYROmiBmtWU_uvRBpCw56ogLI8pMFIVLiLmV5uoFJEvwJBHKJXzdDwbMPPXn0Oq3wZNmI9n=s160-c-k-c0x00ffffff-no-rj" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Kalu 🇨🇴 (1280x720)
+#EXTINF:    Iskhodnyy="✔️Калу✅"                  tvg-logo="https://yt3.googleusercontent.com/sHYROmiBmtWU_uvRBpCw56ogLI8pMFIVLiLmV5uoFJEvwJBHKJXzdDwbMPPXn0Oq3wZNmI9n=s160-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Kalu 🇨🇴 (1280x720)
 https://tv.kaludecolombia.com/memfs/d71c0104-4752-4690-bdbf-19aa849da6c4.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://online.cootel.com.ni/online/page/images/logo1.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Coo 🇳🇮 (1920x1080)
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://online.cootel.com.ni/online/page/images/logo1.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Coo 🇳🇮 (1920x1080)
 http://138.117.4.70:8075/channel9/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/pX0A3-2QqmnBbGqgH8dfcbpvAG4_XIc_14gw6Ttwh1Xz5f5eG5zMGgxNWjCBqqiqqzU7pN-EOA=s72-c-k-c0x00ffffff-no-rj" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Solo por el Once 🇭🇳 (1920x1080) Cable Color Rosenthal
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/pX0A3-2QqmnBbGqgH8dfcbpvAG4_XIc_14gw6Ttwh1Xz5f5eG5zMGgxNWjCBqqiqqzU7pN-EOA=s72-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Solo por el Once 🇭🇳 (1920x1080) Cable Color Rosenthal
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canal11.hn/wp-content/uploads/2026/11/logo_30_anos-300x250.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Solo por el Once 🇭🇳 (1920x1080) Cable Color Rosenthal
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canal11.hn/wp-content/uploads/2026/11/logo_30_anos-300x250.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Solo por el Once 🇭🇳 (1920x1080) Cable Color Rosenthal
 https://jireh-8-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/canal11hn/livestream0/chunks.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canal11.hn/wp-content/uploads/2026/11/logo_30_anos-300x250.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Solo por el Once 🇭🇳 (1920x1080) Cable Color Rosenthal
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canal11.hn/wp-content/uploads/2026/11/logo_30_anos-300x250.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Solo por el Once 🇭🇳 (1920x1080) Cable Color Rosenthal
 https://jireh-8-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/canal11hn/livestream2/chunks.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://streaming.imagenfm105-1.com/img/ltv.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Lenca (La Esperanza) 🇭🇳 (1280x720)
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://streaming.imagenfm105-1.com/img/ltv.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Lenca (La Esperanza) 🇭🇳 (1280x720)
 https://lencatelevision.com/hls/0/stream.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://streaming.imagenfm105-1.com/img/ideal.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Radio Ideal 104.7 FM (La Esperanza) 🇭🇳 (1280x720) Lenca
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://streaming.imagenfm105-1.com/img/ideal.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Radio Ideal 104.7 FM (La Esperanza) 🇭🇳 (1280x720) Lenca
 https://www.idealfm104-7.com/hls/0/stream.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://imagenfm105-1.com/wp-content/uploads/2022/09/Radio-Imagen-Web.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Radio Imagen 105.1 FM 🇭🇳 (1280x720) Lenca
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://imagenfm105-1.com/wp-content/uploads/2022/09/Radio-Imagen-Web.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Radio Imagen 105.1 FM 🇭🇳 (1280x720) Lenca
 https://streaming.imagenfm105-1.com/hls/stream.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://abacusai-apps-c46c7f4c2123ea75ff17fa2e-us-west-2.s3.us-west-2.amazonaws.com/48674/public/uploads/1780083567142-MulticableTV%20000.png" group-title="🌈 Señal Prisma 💎 Exclusiva ✨🔐",Sula 🇭🇳 (1920x1080) MultiCable
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://abacusai-apps-c46c7f4c2123ea75ff17fa2e-us-west-2.s3.us-west-2.amazonaws.com/48674/public/uploads/1780083567142-MulticableTV%20000.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Sula 🇭🇳 (1920x1080) MultiCable
 https://restreamer.multicable.hn/memfs/8a0f3d8a-0475-4169-89f2-f8facf11b723.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
@@ -280,7 +283,7 @@ https://live-evg10.tv360.bitel.com.pe/bitel/bicolorSRT/playlist.m3u8
 #EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FL1.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",L1 🇵🇪 (1280x720)
 https://cdnback5.win.cdn.moderntv.eu:7909/win/stream/liga_1/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dliga_1_stream_wv&_cdn_session=6213614214&_cdn_token=05e098253546477c4665ea2aa03540127263052d
 
-#EXTINF:    Iskhodnyy="❓Л1Макс❔"              tvg-logo="https://play-lh.googleusercontent.com/c1VBjhbbiVDH25FZqZA1OwPQCTB5C5L5H6oYVysZ_G1Iq_I4WyGsnQyhsKFpzX_0V9dEi9s9BKSNvYBgC6JOO7E=w240-h480-rw" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪 (1920x1080)
+#EXTINF:    Iskhodnyy="❓Л1Макс❔"              tvg-logo="https://yt3.googleusercontent.com/cp7qNLBYvbhQH4uvyDiGo-yRUKP2TpMxKxTlfJGXiNj9mF_33xi0tz8rkyX8FtAAGVJNXfBK5vY=s72-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪 (1920x1080)
 http://181.224.255.210:8001/play/a0sf/index.m3u8
 
 #EXTINF:    Iskhodnyy="💵EC💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FSUPERTV.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",Super 🇵🇪 (1280x720)
@@ -815,10 +818,7 @@ https://cdnback3.win.cdn.moderntv.eu:7909/win/stream/TopLatino_win/40-hls/live-m
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FTOPLATINO.png&auto=format&auto=compress&fit=max" group-title="🎧 Melodiya 🇵🇪 🔊",Arriba Latino 🇵🇪 (1280x720)
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/TOPLATINO/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DTOPLATINO_stream_qf&_cdn_session=4153416995&_cdn_token=6f49974f1065db6f11a3c55316ec3e985fa8106c
 
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="" group-title="🎧 Melodiya 🇵🇪 🔊",Música Bitel 🇵🇪 ()
-https://live-evg13.tv360.bitel.com.pe/bitel/bmusic/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="" group-title="🎧 Melodiya 🇵🇪 🔊",Aciertos .com 🇵🇪 ()
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981088406/f6c738da89e1_480_270.jpeg" group-title="🎧 Melodiya 🇵🇪 🔊",Aciertos .com 🇵🇪 ()
 https://live-evg13.tv360.bitel.com.pe/bitel/comgohits/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️СвятойБорха✅"                  tvg-logo="https://radiosanborjatv.com/wp-content/uploads/2020/12/LOGO-RSB-TV.png" group-title="🎧 Melodiya 🇵🇪 🔊",Radio San Borja 🇵🇪 (1920x1080)
