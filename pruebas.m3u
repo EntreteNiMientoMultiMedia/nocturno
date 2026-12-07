@@ -1165,12 +1165,12 @@ http://181.78.82.130:8000/play/a0rv/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/04/02/05/1775081979482/ddba258dd964_480_270.png" group-title="🌊 Para Variar... de la Costa 🏖️",Voz Digital (1920x1080) Jr. Tacna 525 - La Perla
 https://live-evg8.tv360.bitel.com.pe/bitel/vozdigitalperu/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️голос✅"                  tvg-logo="https://voxfmarequipa.com/wp-content/uploads/2022/12/cropped-LOGO-WHITE-1024x4081-11-e1671551044338.png" group-title="🌊 Para Variar... de la Costa 🏖️",Vox () Calle Jorge Chávez N° 512 - Miraflores 04004
+#EXTINF:    Iskhodnyy="✔️голос✅"                  tvg-logo="https://voxfmarequipa.com/wp-content/uploads/2022/12/cropped-LOGO-WHITE-1024x4081-11-e1671551044338.png" group-title="🌊 Para Variar... de la Costa 🏖️",Vox (1920x1080) Calle Jorge Chávez N° 512 - Miraflores 04004
 https://7.innovatestream.pe:19360/voxtv/voxtv.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/08/28/22/1787929333679/27112dd8184c_480_270.jpeg" group-title="🌊 Para Variar... de la Costa 🏖️",Vox (1920x1080) Calle Jorge Chávez N° 512 - Miraflores 04004
 https://live-evg8.tv360.bitel.com.pe/bitel/voxtvSRT-TRA/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Вису✅"                  tvg-logo="https://visutvdigital.com/wp-content/uploads/2022/07/visu.png" group-title="🌊 Para Variar... de la Costa 🏖️",Visu () Jr. Manuel Candamo N° 322 - Lince 15073
+#EXTINF:    Iskhodnyy="✔️Вису✅"                  tvg-logo="https://visutvdigital.com/wp-content/uploads/2022/07/visu.png" group-title="🌊 Para Variar... de la Costa 🏖️",Visu (1280x720) Jr. Manuel Candamo N° 322 - Lince 15073
 https://ia.cpustream.com/visutv/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/10/14/23/1791996746478/ede5510eb0fb_480_270.jpeg" group-title="🌊 Para Variar... de la Costa 🏖️",Visu (1280x720) Jr. Manuel Candamo N° 322 - Lince 15073
 https://live-evg13.tv360.bitel.com.pe/bitel/visutv/playlist.m3u8
@@ -1298,7 +1298,7 @@ https://live.obslivestream.com/canal8/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767649054853/2c1806974be8_480_270.png" group-title="🌊 Para Variar... de la Costa 🏖️",Casma (854x480) Luis Ormeño Mz. L Lte. 6 - 02661
 https://live-evg7.tv360.bitel.com.pe/bitel/casmatvSRT-TRA/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Карузо✅"                  tvg-logo="https://caruso.pe/img/logo.png" group-title="🌊 Para Variar... de la Costa 🏖️",Caruso () Nuevo Chimbote - Áncash
+#EXTINF:    Iskhodnyy="✔️Карузо✅"                  tvg-logo="https://caruso.pe/img/logo.png" group-title="🌊 Para Variar... de la Costa 🏖️",Caruso (1280x720) Nuevo Chimbote - Áncash
 https://play.corporacionobiaga.pe/Caruso/playlist.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/12/02/21/1796223200352/e70d2f3fbda0_480_270.jpeg" group-title="🌊 Para Variar... de la Costa 🏖️",Caruso (1280x720) Nuevo Chimbote - Áncash
 https://live-evg13.tv360.bitel.com.pe/bitel/caruso/playlist.m3u8
@@ -1564,12 +1564,12 @@ https://live.obslivestream.com/supercanal/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767648031339/324534dee0ff_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Super Canal (1280x720) Jr. Julio C. Arana 423 - Yurimaguas
 https://live-evg7.tv360.bitel.com.pe/bitel/supercanalSRT/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767648727764/7bcd8f05bd31_480_270.jpg" group-title="🌳 De la Selva su Encanto 🐒",Selvática () Pucallpa
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767648727764/7bcd8f05bd31_480_270.jpg" group-title="🌳 De la Selva su Encanto 🐒",Selvática (1280x720) Pucallpa
 https://live-evg11.tv360.bitel.com.pe/bitel/selvaticaSRT/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Джунгли✅"                  tvg-logo="https://www.selvatv.pe/wp-content/uploads/2024/03/Recurso-2.png" group-title="🌳 De la Selva su Encanto 🐒",Selva () Calle Samanez Ocampo 172 - Iquitos 16002
+#EXTINF:    Iskhodnyy="✔️Джунгли✅"                  tvg-logo="https://www.selvatv.pe/wp-content/uploads/2024/03/Recurso-2.png" group-title="🌳 De la Selva su Encanto 🐒",Selva (854x480) Calle Samanez Ocampo 172 - Iquitos 16002
 https://videoserver.tmcreativos.com:2020/hls/selvatv/selvatv.m3u8
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/02/1767642779143/6c30962d9635_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Selva () Calle Samanez Ocampo 172 - Iquitos 16002
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/02/1767642779143/6c30962d9635_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Selva (854x480) Calle Samanez Ocampo 172 - Iquitos 16002
 https://live-evg7.tv360.bitel.com.pe/bitel/selvatv/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️СанХуанера✅"                  tvg-logo="https://www.sanjuaneratv.com/Recursos/img/banner.png" group-title="🌳 De la Selva su Encanto 🐒",SanJuanera (1280x720) Jiron 25 De Mayo - Moyobamba 22001
@@ -1578,9 +1578,9 @@ https://live.obslivestream.com/sanjuanera/tracks-v1a1/mono.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767646050913/6a2a4615d884_480_270.jpg" group-title="🌳 De la Selva su Encanto 🐒",RioS (1920x1080) Julio C. Tello Vargas Puerta 251 Piso 1 Interior 109 - San Francisco de Borja
 https://live-evg7.tv360.bitel.com.pe/bitel/riotvSRT/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️РТ✅"                  tvg-logo="https://radiotropical.pe/wp-content/uploads/2020/08/logo-png-fondo-blanco.jpg" group-title="🌳 De la Selva su Encanto 🐒",Radio Tropical 99.1 () Jr. Bolognesi 157 Cuadra 1 - Tarapoto
+#EXTINF:    Iskhodnyy="✔️РТ✅"                  tvg-logo="https://radiotropical.pe/wp-content/uploads/2020/08/logo-png-fondo-blanco.jpg" group-title="🌳 De la Selva su Encanto 🐒",Radio Tropical 99.1 (1280x720) Jr. Bolognesi 157 Cuadra 1 - Tarapoto
 https://videoserver.tmcreativos.com:2020/hls/raditropical/raditropical.m3u8
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/03/04/1767387726515/441c3231df73_480_270.jpg" group-title="🌳 De la Selva su Encanto 🐒",Radio Tropical 99.1 () Jr. Bolognesi 157 Cuadra 1 - Tarapoto
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/03/04/1767387726515/441c3231df73_480_270.jpg" group-title="🌳 De la Selva su Encanto 🐒",Radio Tropical 99.1 (1280x720) Jr. Bolognesi 157 Cuadra 1 - Tarapoto
 https://live-evg11.tv360.bitel.com.pe/bitel/tropical/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️РДТ✅"                  tvg-logo="https://radioselvatv.pe/wp-content/uploads/2023/12/logo.png" group-title="🌳 De la Selva su Encanto 🐒",Radio Selva Television (1280x720) Av. Ignacia Velazques 161 - Moyobamba
@@ -1612,7 +1612,7 @@ https://videoserver.tmcreativos.com:19360/nqvnhujhrx/nqvnhujhrx.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/02/1767641975903/ead8f9206acf_480_270.jpg" group-title="🌳 De la Selva su Encanto 🐒",Miel (1920x1080) Jr. Junin 162A - 3er Piso - La Merced
 https://live-evg5.tv360.bitel.com.pe/bitel/mieltvSRT/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/07/03/03/1783022829725/02eb070a7bdb_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Maestro () Madre de Dios
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/07/03/03/1783022829725/02eb070a7bdb_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Maestro (1280x720) Madre de Dios
 https://live-evg5.tv360.bitel.com.pe/bitel/mastertvMADSRT/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Владелец✅"                  tvg-logo="https://mastertvradio.com/wp-content/uploads/2024/11/logoweb1.png" group-title="🌳 De la Selva su Encanto 🐒",Maestro (854x480) Jr. Union 226 - Piso 3
@@ -1634,9 +1634,9 @@ https://cloudvideo.servers10.com:8081/impactotv/index.m3u8
 #EXTINF:    Iskhodnyy="✔️Гении✅"                  tvg-logo="https://geniostv.pe/uploads/branding/logo-genios.png" group-title="🌳 De la Selva su Encanto 🐒",Genios (1920x1080) Jr. Libertad 406 - Barrio de Huastilla
 https://sc3.wasidata.com/Genios2_1902/tracks-v1a1/mono.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Ча✅"                  tvg-logo="https://yt3.googleusercontent.com/7o-vpq79rq8wUGR5EPBf-6H--X3GeSxp2Dc_q0jH95q5bPFnet6lgxO65u0f-eRauvGo9hWy=s72-c-k-c0x00ffffff-no-rj" group-title="🌳 De la Selva su Encanto 🐒",Frecuencia Amazónica () Calle Huallaga N° 505 (frente a la Sunarp) - Yurimaguas 16501
+#EXTINF:    Iskhodnyy="✔️Ча✅"                  tvg-logo="https://yt3.googleusercontent.com/7o-vpq79rq8wUGR5EPBf-6H--X3GeSxp2Dc_q0jH95q5bPFnet6lgxO65u0f-eRauvGo9hWy=s72-c-k-c0x00ffffff-no-rj" group-title="🌳 De la Selva su Encanto 🐒",Frecuencia Amazónica () Calle Huallaga 505 - Yurimaguas 16501
 https://vivatv.juanjuiserver.com:3112/live/frecuenciaamazonicalive.m3u8
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/05/28/03/1779913852711/baf834a15bda_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Frecuencia Amazónica () Calle Huallaga N° 505 (frente a la Sunarp) - Yurimaguas 16501
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/05/28/03/1779913852711/baf834a15bda_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Frecuencia Amazónica () Calle Huallaga 505 - Yurimaguas 16501
 https://live-evg10.tv360.bitel.com.pe/bitel/frecuenciaamazonicaSRT/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Дельта✅"                  tvg-logo="https://www.deltatv50.com/wp-content/uploads/2022/11/cropped-DELTA-TV-2048x1916.png" group-title="🌳 De la Selva su Encanto 🐒",Delta (1920x1080) Jr. Iquitos 235 - Tabalosos - Lamas
