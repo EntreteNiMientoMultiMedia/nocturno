@@ -36,7 +36,7 @@ http://190.61.90.17:40000/play/a0fv/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767648750885/42f22e0f704f_480_270.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",+ (1920x1080) Av. Daniel Alcides Carrion 304 - San Juan Yanacancha
 https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️ПИ✅"                  tvg-logo="https://yt3.googleusercontent.com/nO1MVS8aE0fGFyhXTEYu-wsqDykVMMiB_wbGxkSC_z1iCtUnb7ByhJLB2hJ3nPYmtp6QkeBMfw=s160-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Premium Go () Jr. Iquitos N° 481 - Callería - Coronel Portillo
+#EXTINF:    Iskhodnyy="✔️ПИ✅"                  tvg-logo="https://yt3.googleusercontent.com/nO1MVS8aE0fGFyhXTEYu-wsqDykVMMiB_wbGxkSC_z1iCtUnb7ByhJLB2hJ3nPYmtp6QkeBMfw=s160-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Premium Go (1920x1080) Jr. Iquitos N° 481 - Callería - Coronel Portillo
 http://190.108.83.69:8000/play/a082/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/10/19/21/1792420353426/e8a7bc402e52_480_270.jpeg" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Premium Go (1920x1080) Jr. Iquitos N° 481 - Callería - Coronel Portillo
 https://live-evg8.tv360.bitel.com.pe/bitel/premiumgoSRT-TRA/playlist.m3u8
@@ -309,17 +309,14 @@ https://cdnmain7.win.cdn.moderntv.eu:7909/win/stream/Liga_1_max/40-hls/live-medi
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/05/12/21/1778595077993/fab7d5b9650a_480_270.png" group-title="⚽ Futbola 🏆",BiColor 🇵🇪 (1920x1080)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/bitel/bicolorfree_source/playlist.m3u8
 
+#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FL1.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",L1 🇵🇪 (1280x720)
+https://cdnback5.win.cdn.moderntv.eu:7909/win/stream/liga_1/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dliga_1_stream_wv&_cdn_session=6213614214&_cdn_token=05e098253546477c4665ea2aa03540127263052d
+
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/00/1790183086681/1dff7002a22a_480_270.png" group-title="⚽ Futbola 🏆",BiColor Premium 🇵🇪 (1920x1080)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorSRT/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/09/24/03/1790194132371/1e57475a9a6b_480_270.png" group-title="⚽ Futbola 🏆",BiColor Premium 2 🇵🇪 (1920x1080)
 https://live-evg10.tv360.bitel.com.pe/bitel/bicolorSRT/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FL1.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",L1 🇵🇪 (1280x720)
-https://cdnback5.win.cdn.moderntv.eu:7909/win/stream/liga_1/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dliga_1_stream_wv&_cdn_session=6213614214&_cdn_token=05e098253546477c4665ea2aa03540127263052d
-
-#EXTINF:    Iskhodnyy="❓Л1Макс❔"              tvg-logo="https://yt3.googleusercontent.com/cp7qNLBYvbhQH4uvyDiGo-yRUKP2TpMxKxTlfJGXiNj9mF_33xi0tz8rkyX8FtAAGVJNXfBK5vY=s72-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪 (1920x1080)
-http://181.224.255.210:8001/play/a0sf/index.m3u8
 
 #EXTINF:    Iskhodnyy="💵EC💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FSUPERTV.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",Super 🇵🇪 (1280x720)
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/SUPERTV/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DSUPERTV_stream_04&_cdn_session=4065337915&_cdn_token=8d5d0df84d06e57c2436fed33b8692a5d4857438
