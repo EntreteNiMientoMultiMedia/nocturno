@@ -3445,16 +3445,12 @@ http://181.119.177.253:8000/play/a03o/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://alba-gt-chapintv.cdn.mediatiquepress.com/wp-content/uploads/2023/08/signal-canal-7-4.png" group-title="🇬🇹 GuateMala 🇬🇹",7 (544x480)
 https://guastream.com:3695/stream/play.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://alba-gt-chapintv.cdn.mediatiquepress.com/wp-content/uploads/2023/08/signal-canal-7-4.png" group-title="🇬🇹 GuateMala 🇬🇹",7 (544x480)
-http://181.119.177.253:8000/play/a03n/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://alba-gt-chapintv.cdn.mediatiquepress.com/wp-content/uploads/2023/08/logo-4-150x74.png" group-title="🇬🇹 GuateMala 🇬🇹",13 (544x480)
 http://190.61.101.11:7050/play/a07f/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.opencaster.com/imageChannel/canal13chiquimulap.png" group-title="🇬🇹 GuateMala 🇬🇹",13 Chiquimula (1920x1080)
 https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.opencaster.com/imageChannel/canal13chiquimulap.png" group-title="🇬🇹 GuateMala 🇬🇹",13 Chiquimula (1920x1080)
-https://www.tl.com.gt/live.php?file=0.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://prensalibre-com-develop.go-vip.co/guatevision/wp-content/uploads/sites/2/2026/04/Diseno-sin-titulo.png" group-title="🇬🇹 GuateMala 🇬🇹",GuateVision (1280x720)
 https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8
@@ -3496,16 +3492,12 @@ https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.talangavision.com/wp-content/uploads/2025/06/cropped-cropped-Diseno-sin-titulo-55.png" group-title="🇭🇳 Honduras 🇭🇳",7 Talanga Visión (1280x720)
 https://amixtv.com:8081/talangavision/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/xO8RyWYd5KlcG_7TbSAWt5DCHmK2t-zjppK2XZ4Ja7OStv5tSY7dIzSyzleoBG8zWe0uMl5Cb4p9M1sjXkTRNg=w240-h480-rw" group-title="🇭🇳 Honduras 🇭🇳",7 Talanga Visión (1280x720)
-https://cdn.amixtv.com/talangavision/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.chtv.hn/wp-content/themes/barta/assets/img/logo-light.png" group-title="🇭🇳 Honduras 🇭🇳",Hondureño (1920x1080)
 https://viewhn.com/chtv/live/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://girasolmultimedios.com/portal/wp-content/uploads/Logo-Girasol-TV-1024x500px-768x375.png" group-title="🇭🇳 Honduras 🇭🇳",Girasol (1920x1080)
 https://s.emisoras.tv:8081/girasoltv/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://girasolmultimedios.com/portal/wp-content/uploads/Logo-Girasol-Multimedios-1024x520px.png" group-title="🇭🇳 Honduras 🇭🇳",Girasol (1920x1080)
-https://viewhn.com/girasoltv/unD8i4ky6MYW9BQd/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://guayapetv.hn/img/logo-web-sm-banner.png" group-title="🇭🇳 Honduras 🇭🇳",Guayape (1280x720)
 https://tv.bitstreaming.net:8443/live/guayapetv.m3u8
@@ -3536,8 +3528,6 @@ https://s.emisoras.tv:8081/tvcopan/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://unetvhn.com/wp-content/uploads/2022/09/logo-1.png" group-title="🇭🇳 Honduras 🇭🇳",Une (1280x720)
 https://amixtv.com:8081/unetvhn/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://unetvhn.com/wp-content/uploads/2022/09/logo.png" group-title="🇭🇳 Honduras 🇭🇳",Une (1280x720)
-http://45.166.93.156:9999/play/a0jo/index.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
@@ -3546,8 +3536,6 @@ https://tigocloud.desdeparaguay.net/agrtv/agrtv/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://static.wixstatic.com/media/cea420_e17b8bda7832457eb802f6ae3367226b~mv2.png/v1/crop/x_0,y_0,w_3239,h_902/fill/w_124,h_34,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo%20BM%202026.png" group-title="🇵🇾 Paraguay 🇵🇾",Bruno Alfonso Masi Guggiari (1920x1080)
 https://rds3.desdeparaguay.net/brunomasitv/brunomasitv/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/_giPB-UdK-xn2yOtSahJ1iZnU4aPLVfoMsUV9KIxGuewGWQUG8-DV4wgkzaZ0h9YsrJPR8ziSQ=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj" group-title="🇵🇾 Paraguay 🇵🇾",Bruno Alfonso Masi Guggiari (1920x1080)
-https://video.hostingcaaguazu.com:19360/brunomasi/brunomasi.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/ZS0NTHRHSJJ8av84kGysplJ---fiJ8UwkK-58Xcj_-wcyI-Ug0E4WuB67lCgcvuVvkWTQVB5D2YpV1LvNZ9M5g=w240-h480-rw" group-title="🇵🇾 Paraguay 🇵🇾",Concepción Al Día (1280x720) CAD
 https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8
@@ -3641,8 +3629,6 @@ https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://uniontv.com.py/wp-content/uploads/2023/03/logo_retina-01.png" group-title="🇵🇾 Paraguay 🇵🇾",Union (1920x1080)
 https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/m--zDQrW_oIIJF-ErQ5NntJr4A0UsFSUm1Ffi2CAXeFvB20Lk9q6qUT9dloBIzRgajhopVFiKg=s160-c-k-c0x00ffffff-no-rj" group-title="🇵🇾 Paraguay 🇵🇾",Union (1920x1080)
-https://rds3gen.desdeparaguay.net/800tv/800tv/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://uniradiopy.com/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-18-at-15.14.30.jpeg" group-title="🇵🇾 Paraguay 🇵🇾",UniRadio Estacion 7 (1280x720)  - 104.7 FM
 https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8
@@ -3657,8 +3643,6 @@ http://200.59.191.177:8000/play/a0lb/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/Aq9RoszCdsq3ZBinngRygif8yFW0hBCuB3AEtsWvo7PfKKxEXQn65yAUUoMjebR-06XLx2OU=s160-c-k-c0x00ffffff-no-rj" group-title="🇻🇪 Venezuela 🇻🇪",Abejales (1280x720)
 https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/pPjZ3DNB4VHOWrB8gTqFKLEJFF16_oAhfZencAM2Zrmg8D6x-w1jUophDbLzjnzibv-qzXTrayWSiM3FSgDSrw=s48-rw" group-title="🇻🇪 Venezuela 🇻🇪",Abejales (1280x720)
-https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://aguacatetv.com/wp-content/uploads/2025/03/LOGO-UNIFORME-DEFINITIVO-300x200-1.png" group-title="🇻🇪 Venezuela 🇻🇪",AguaCate (1920x1080)
 https://stream.aguacatetv.com:3949/hybrid/play.m3u8
@@ -3684,9 +3668,7 @@ http://200.59.191.177:8000/play/a00j/index.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://laraenredes.com/wp-content/uploads/2024/10/logoh.png" group-title="🇻🇪 Venezuela 🇻🇪",Lara En Redes (1920x804)
 https://streamtv.laraenredes.com:3020/hybrid/play.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://latinamedios.com/wp-content/uploads/2023/04/logo.png" group-title="🇻🇪 Venezuela 🇻🇪",Latina (1920x804)
-https://streamtv.laraenredes.com:3020/stream/play.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/26R34coKA9dAZMvvPaOjBJdq8G9OgXkIoViAXActxX8zBg6bgR8Pjvz4tYuHVytKB2-4qDT0Fg=s160-c-k-c0x00ffffff-no-rj" group-title="🇻🇪 Venezuela 🇻🇪",Latina (1280x720)
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://latinamedios.com/wp-content/uploads/2023/04/logo.png" group-title="🇻🇪 Venezuela 🇻🇪",Latina (1280x720)
 https://streamtv.latinamedios.com:3413/live/latinatvlive.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/X0u1xzEaM0-bBDNItW0NKjUGew-_QjTtAuj-hMYsqhsWtaFB8qyM4cVXgfbJQwNMN4RQwZa6Dg=s160-c-k-c0x00ffffff-no-rj" group-title="🇻🇪 Venezuela 🇻🇪",Más conversación (1920x1080)
@@ -3735,8 +3717,6 @@ https://sistemastr.tropicalmoonmedia.com/live/7FFCFEC3978B68D1A2ED0A38DE96AF76/1
 
 #EXTINF:    Iskhodnyy="✔️ПС✅"                  tvg-logo="https://platform-upload.cdn-brlogic.com/252023/logo-horizontal/eb50c137398563b8ba50e40cd5c72ddf.png" group-title="🇵🇦 Panama 🇵🇦",Fabulosa Estereo 100.5 FM (1920x1080)
 https://www.streaming507.net:19360/videofabulosa/videofabulosa.m3u8
-#EXTINF:    Iskhodnyy="✔️ПС✅"                  tvg-logo="https://platform-upload.cdn-brlogic.com/252023/logo-horizontal/eb50c137398563b8ba50e40cd5c72ddf.png" group-title="🇵🇦 Panama 🇵🇦",Fabulosa Estereo 100.5 FM (1920x1080)
-https://www.streaming507.net:19360/videofabulosa/Source.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Планета✅"                  tvg-logo="https://panel.planet1009.net/uploads/images/2026/11/d35a7bf5bfe4000cb33a15a7.png" group-title="🇵🇦 Panama 🇵🇦",Planet 100.9 FM (1920x1080)
 https://streamlov.alsolnet.com/planet1009fm/live/playlist.m3u8
