@@ -494,6 +494,9 @@ https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
 #EXTINF:    Iskhodnyy="❓ПС❔"              tvg-logo="https://play-lh.googleusercontent.com/zFPHigI8l5v42ToIW88GatyY49SC4ohu_8lJcIFIz2GGqevVeSsNS41K_EARp1oJcYOwrSgQmiFq0JrhbbmqFw=w240-h480-rw" group-title="💪🏼 DeportivaMente 🥇",EstarEn Deportes Español 🇺🇸 (1024x576) beIN ñ
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/9416579a-7851-4e11-9930-3916076984c2/0.m3u8
 
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://as3sport.online/wp-content/uploads/2025/12/logo1000.png" group-title="💪🏼 DeportivaMente 🥇",AS3 Deportes 🇻🇪 (640x360)
+https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
 #EXTINF:    Iskhodnyy="✔️РС✅"                  tvg-logo="https://1a-1791.com/video/z8/6/7/h/m/67hma.baa-RTES-rvkuq9.png" group-title="📰🌐 Noticias del Mundo 🚨",Hoy Rusia 🇷🇺 (1920X1080) RT
@@ -2032,7 +2035,7 @@ https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://radiocardinal.com.ar/wp-content/uploads/2024/12/logocardinal.jpeg.jpg" group-title="🇦🇷 Argentina 🇦🇷",Miramar de Ansenuza (1280x720) Canal 99
 https://vivo.solumedia.com:19360/cardinal/cardinal.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://lumpentv.com.ar/lumpen.png" group-title="🇦🇷 Argentina 🇦🇷",Espectaculos deportivos (960x540)
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://lumpentv.com.ar/lumpen.png" group-title="🇦🇷 Argentina 🇦🇷",Espectaculos Lumpen (960x540)
 https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canal.mdp.edu.ar/resources/views/frontend/img/canal_iso_new.png" group-title="🇦🇷 Argentina 🇦🇷",Universidad Nacional de Mar del Plata (1280x720)
@@ -2445,7 +2448,7 @@ https://unlimited1-cl-isp.dps.live/coopetv/coopetv.smil/playlist.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.coyhaique-tv.cl/Recursos/Img/Logo%20GPT_4.png" group-title="🇨🇱 Chile 🇨🇱",Coyhaique (1280x720)
 https://v2.tustreaming.cl/coyhaiquetv/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://crtvchile.cl/wp-content/uploads/2026/06/cropped-WhatsApp-Image-2026-06-06-at-13.49.04-1.jpeg" group-title="🇨🇱 Chile 🇨🇱",Canal de Radio y Television de Deportes y Mas (1280x720)
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://crtvchile.cl/wp-content/uploads/2026/06/cropped-WhatsApp-Image-2026-06-06-at-13.49.04-1.jpeg" group-title="🇨🇱 Chile 🇨🇱",Canal de Radio y Television y Mas (1280x720)
 https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/wJO29Abh-Qa99bhIN2BIh-aJ85zO2BZFBUOTxAJ7K5VdaJd1rEHVm2naQPKeoZkspRkMfyIeCT8=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇱 Chile 🇨🇱",Cultura en Linea (1280x720)
@@ -3654,9 +3657,6 @@ https://streamtv.intervenhosting.net:3228/live/abejalestvlive.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://aguacatetv.com/wp-content/uploads/2025/03/LOGO-UNIFORME-DEFINITIVO-300x200-1.png" group-title="🇻🇪 Venezuela 🇻🇪",AguaCate (1920x1080)
 https://stream.aguacatetv.com:3949/hybrid/play.m3u8
-
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://as3sport.online/wp-content/uploads/2025/12/logo1000.png" group-title="🇻🇪 Venezuela 🇻🇪",AS3 Deportes (640x360)
-https://streamtv.as3sport.online:3394/hybrid/play.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://btatv.tv/wp-content/uploads/2022/09/logobta.png" group-title="🇻🇪 Venezuela 🇻🇪",BeTA (854x480)
 https://cloud.fastchannel.es/manifiest/hls/prog9/btatv.m3u8
