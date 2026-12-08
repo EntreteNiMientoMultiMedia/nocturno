@@ -8,15 +8,6 @@ https://video2.lhdserver.es/cableperu/live.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981288829/458c6c3c2cde_480_270.jpeg" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Música Bitel 🇵🇪 (1920x1080)
 https://live-evg13.tv360.bitel.com.pe/bitel/bmusic/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FBH_TV.png&auto=format&auto=compress&fit=max" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
-https://cdnback3.win.cdn.moderntv.eu:7909/win/stream/BH_TV/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DBH_TV_stream_i8&_cdn_session=6832197798&_cdn_token=0467c6e52d6b8bcb42b62c4fab3d47da03156565
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/02/1767640937611/3e9e20e09e21_480_270.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
-https://live-evg10.tv360.bitel.com.pe/bitel/bhtv/playlist.m3u8
-#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FBHTV.png&auto=format&auto=compress&fit=max" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
-https://cdn5.eco.cdn.moderntv.eu/econocable/stream/BHTV/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DBHTV_stream_v0&_cdn_session=4155128603&_cdn_token=671863ae413bda36ce5fc0bc0da13c15e71ca5f7
-#EXTINF:    Iskhodnyy="✔️СД✅"                  tvg-logo="https://bhtv.pe/wp-content/uploads/2025/01/logo-2025web-300x205.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
-https://5949aa132c8fb.streamlock.net:1963/iptvbhtv/livebhtvtv/chunklist_w712406729.m3u8
-
 #EXTINF:    Iskhodnyy="✔️Хатун✅"                  tvg-logo="https://yt3.googleusercontent.com/MlyLsY8exzz_iOovpBhXPmvt3QrXv0c59RwY-t64julqKXUgL2H0773zmaVNzh_cJsM3CByuPw=s160-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Hatun 🇵🇪 (1920x1080) Bestia Cable
 https://live-evg13.tv360.bitel.com.pe/bitel/tarpuy/playlist.m3u8
 
@@ -78,6 +69,15 @@ https://live-evg7.tv360.bitel.com.pe/bitel/telecentro/playlist.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/cosmovision/playlist.m3u8
 #EXTINF:    Iskhodnyy="✔️КЗ✅"                  tvg-logo="https://yt3.googleusercontent.com/c-_OvpDxmD0GgAMLX1nd3HdY_F9UkJwlwJM8z0UFPOXAo89d5RKsftBpl9HP9kvxm0USwlDC=s72-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Cosmo Vision 🇵🇪 (1280x720) Calle Zamora N° 818 - Yurimaguas
 https://vivatv.juanjuiserver.com:3320/live/cosmovisionlive.m3u8
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FBH_TV.png&auto=format&auto=compress&fit=max" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
+https://cdnback3.win.cdn.moderntv.eu:7909/win/stream/BH_TV/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DBH_TV_stream_i8&_cdn_session=6832197798&_cdn_token=0467c6e52d6b8bcb42b62c4fab3d47da03156565
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/02/1767640937611/3e9e20e09e21_480_270.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
+https://live-evg10.tv360.bitel.com.pe/bitel/bhtv/playlist.m3u8
+#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FBHTV.png&auto=format&auto=compress&fit=max" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
+https://cdn5.eco.cdn.moderntv.eu/econocable/stream/BHTV/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DBHTV_stream_v0&_cdn_session=4155128603&_cdn_token=671863ae413bda36ce5fc0bc0da13c15e71ca5f7
+#EXTINF:    Iskhodnyy="✔️СД✅"                  tvg-logo="https://bhtv.pe/wp-content/uploads/2025/01/logo-2025web-300x205.png" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Casa Azul 🇵🇪 (1280x720) CableMas
+https://5949aa132c8fb.streamlock.net:1963/iptvbhtv/livebhtvtv/chunklist_w712406729.m3u8
 
 #EXTINF:    Iskhodnyy="❓кП❔"                  tvg-logo="https://yt3.googleusercontent.com/CLwrr6AgezK18olQVA-g40gHG7fHV2APLmmnzNZ6Cu4ZHhJuM5GE5d5LKaJ8iVl4iB9XsdZWrQ=s160-c-k-c0x00ffffff-no-rj" group-title="🌈💎 Sinatu Esklusiboa ✨🔐",Canal Claro 🇲🇽 (1920x1080) América Móvil
 http://190.61.101.11:7050/play/a04w/index.m3u8
