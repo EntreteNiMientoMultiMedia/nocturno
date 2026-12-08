@@ -1240,6 +1240,15 @@ https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8
 #EXTINF:    Iskhodnyy="✔️Зурак✅"                  tvg-logo="https://play-lh.googleusercontent.com/jLu43GbScLjwS1-eCuDK6yv7viXd3A1NxjsUf2Lm5dyL_4XoForeaSgW0nwEj2O8067toP47ivexrS51nJyV=w240-h480-rw" group-title="📈 Negocios y Emprendimiento 🚀",Zuraca 🇧🇴 (1280x720)
 https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8
 
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/wJO29Abh-Qa99bhIN2BIh-aJ85zO2BZFBUOTxAJ7K5VdaJd1rEHVm2naQPKeoZkspRkMfyIeCT8=s160-c-k-c0x00ffffff-no-rj" group-title="📈 Negocios y Emprendimiento 🚀",Cultura en Linea 🇨🇱 (1280x720)
+https://streaming.bitsur.cl:3399/live/vdo532live.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/4M3DWBlAqiBfNaW_sB2VDacmK6Qhm4nS0b63Y2_Yjg6cWySJNv9hb415trH3r5EywB-DbKZFsg=s72-c-k-c0x00ffffff-no-rj" group-title="📈 Negocios y Emprendimiento 🚀",Zoom 🇨🇴 (720x480)
+http://138.121.15.230:9002/ZOOM/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/9QPma8KxKUr0L6JcfMkcbqVlycZ7dKD4gw2X3XqK6fXGd5-Z2oVZOlImzBSQMkdw3A2NHxa_dhI=s160-c-k-c0x00ffffff-no-rj" group-title="📈 Negocios y Emprendimiento 🚀",Colombeia 🇻🇪 (720x480)
+http://200.59.191.177:8000/play/a0la/index.m3u8
+
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FRumbo_minero.png&auto=format&auto=compress&fit=max" group-title="🚜 Campo & Minería 💎",Rumbo Minero 🇵🇪 (1280x720)
@@ -2488,9 +2497,6 @@ https://v2.tustreaming.cl/coyhaiquetv/index.m3u8
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://crtvchile.cl/wp-content/uploads/2026/06/cropped-WhatsApp-Image-2026-06-06-at-13.49.04-1.jpeg" group-title="🇨🇱 Chile 🇨🇱",Canal de Radio y Television y Mas (1280x720)
 https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/wJO29Abh-Qa99bhIN2BIh-aJ85zO2BZFBUOTxAJ7K5VdaJd1rEHVm2naQPKeoZkspRkMfyIeCT8=s160-c-k-c0x00ffffff-no-rj" group-title="🇨🇱 Chile 🇨🇱",Cultura en Linea (1280x720)
-https://streaming.bitsur.cl:3399/live/vdo532live.m3u8
-
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.dancefm.cl/wp-content/uploads/2022/10/Recurso-3@300x-2048x695.png" group-title="🇨🇱 Chile 🇨🇱",Bailar Frecuencia Modulada (1280x720)
 https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
 
@@ -2922,9 +2928,6 @@ https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/q0a6eSca_SlMV1E3QXWdBUi8bzJW0ccsJh4RtbVVmCn3IpeAj9M1vHeSZ7Z_zpXH_H9aG4dQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Win+ FutBol (1920x1080)
 http://190.61.42.218:9000/play/a01s/index.m3u8
-
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/4M3DWBlAqiBfNaW_sB2VDacmK6Qhm4nS0b63Y2_Yjg6cWySJNv9hb415trH3r5EywB-DbKZFsg=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Zoom (720x480)
-http://138.121.15.230:9002/ZOOM/index.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
@@ -3675,9 +3678,6 @@ https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://catatumbo.tv/wp-content/uploads/2022/09/logocatatumbo.png" group-title="🇻🇪 Venezuela 🇻🇪",Catatumbo (720x406)
 https://cloud.fastchannel.es/manifiest/hls/prog9/catatumbotv.m3u8
-
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/9QPma8KxKUr0L6JcfMkcbqVlycZ7dKD4gw2X3XqK6fXGd5-Z2oVZOlImzBSQMkdw3A2NHxa_dhI=s160-c-k-c0x00ffffff-no-rj" group-title="🇻🇪 Venezuela 🇻🇪",Colombeia (720x480)
-http://200.59.191.177:8000/play/a0la/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://guarotv.net/wp-content/uploads/2024/08/LOGO-NUEVO-800x300-1.png" group-title="🇻🇪 Venezuela 🇻🇪",Guaro (1280x720)
 https://stream.guarotv.net:3592/hybrid/play.m3u8
