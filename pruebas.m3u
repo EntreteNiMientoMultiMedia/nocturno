@@ -336,6 +336,13 @@ http://181.224.255.210:8001/play/a0lv/index.m3u8
 #EXTINF:    Iskhodnyy="❓MВ❔"                  tvg-logo="https://static-mega.cdn.mdstrm.com/menu/151/151_138_logo-mega_.png" group-title="🥀 Drama y Novelas 🍷",Mega Ficción 🇨🇱 (1920x1080)
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://css2.rtve.es/css/rtve.comercial/i/LogoComercial.png" group-title="🥀 Drama y Novelas 🍷",Estrella 🇪🇸 (1920x1080)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://css2.rtve.es/css/rtve.comercial/i/LogoComercial.png" group-title="🥀 Drama y Novelas 🍷",Estrella 🇪🇸 (1920x1080)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
+#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/8UWxXVG3aKLfNd3i5iFooQESqm4MbIwP7K4CQS3H3s4tGbmVx8Kp1en4qAM_o5RI15NNj4Do1qA=s72-c-k-c0x00ffffff-no-rj" group-title="🥀 Drama y Novelas 🍷",Estrella 🇪🇸 (1024x576)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
+
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
 #EXTINF:    Iskhodnyy="✔️Л1Макс✅"              tvg-logo="https://play-lh.googleusercontent.com/c1VBjhbbiVDH25FZqZA1OwPQCTB5C5L5H6oYVysZ_G1Iq_I4WyGsnQyhsKFpzX_0V9dEi9s9BKSNvYBgC6JOO7E=w240-h480-rw" group-title="⚽ Futbola 🏆",L1 Max 🇵🇪 (720x576)
@@ -3397,13 +3404,6 @@ https://streaming007.gestec-video.com/hls/artequatreTVA.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/CDwobAQP-8JyCntM-HhCIBVTahbs7Djcspug1IPf-PLP8xqR_x6nHTIv4kDR48wP8IAwfdu-ag=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Sabadell-Vallès (1920x1080)
 https://ingest1-video.streaming-pro.com/canaltaronja/sabadell/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://css2.rtve.es/css/rtve.comercial/i/LogoComercial.png" group-title="🇪🇸 España 🇪🇸",Estrella (1920x1080)
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://css2.rtve.es/css/rtve.comercial/i/LogoComercial.png" group-title="🇪🇸 España 🇪🇸",Estrella (1920x1080)
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/8UWxXVG3aKLfNd3i5iFooQESqm4MbIwP7K4CQS3H3s4tGbmVx8Kp1en4qAM_o5RI15NNj4Do1qA=s72-c-k-c0x00ffffff-no-rj" group-title="🇪🇸 España 🇪🇸",Estrella (1024x576)
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://crtvg-bucket.flumotion.cloud/clients_logos/57e7882d6db04f1dbe5ef82702891ea6.png" group-title="🇪🇸 España 🇪🇸",Galicia 2 (1280x720)
 https://crtvg-tvg2.flumotion.cloud/playlist.m3u8
