@@ -384,6 +384,8 @@ http://186.148.163.17:8000/play/a0az/index.m3u8
 #EXTINF:    Iskhodnyy="❓ОКПФ❔"                  tvg-logo="https://play-lh.googleusercontent.com/u7zkNdjdjnH8EMzD1ajGuzFsEljE80C_jcwZFJ7Dv1-nsf9YttLdaQO7_VK4ns76mQp4KTXHqwL2mq5SSgeIaw=w240-h480-rw" group-title="⚽ Futbola 🏆",El canal del FutBol 🇪🇨 (720x480)
 http://181.119.185.32:8000/play/a002/index.m3u8
 
+#EXTINF:    Iskhodnyy="❓П+Ф❔"                  tvg-logo="https://yt3.googleusercontent.com/q0a6eSca_SlMV1E3QXWdBUi8bzJW0ccsJh4RtbVVmCn3IpeAj9M1vHeSZ7Z_zpXH_H9aG4dQ=s72-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Win+ FutBol 🇨🇴 (1920x1080)
+http://190.61.42.218:9000/play/a01s/index.m3u8
 #EXTINF:    Iskhodnyy="❓П+Ф❔"                tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="⚽ Futbola 🏆",Win+ Futbol 🇨🇴 (1280x960)
 http://190.217.66.92:8000/play/a0qs/index.m3u8
 #EXTINF:    Iskhodnyy="❓П+Ф❔"                tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="⚽ Futbola 🏆",Win+ Futbol 🇨🇴 (720x576)
@@ -2932,9 +2934,6 @@ https://live.amelbatv.co:81/teleopita/index.fmp4.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/GcibBKuIwgQE0Vy1LU7-cnuZn9S_h122qRmYdUsIyoZYsU67yh6aKNBrPCn0680HsVXXMdTnYj5K6vPpiXbZLA=w240-h480-rw" group-title="🇨🇴 Colombia 🇨🇴",Golfo Uraba (1920x1080)
 https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/q0a6eSca_SlMV1E3QXWdBUi8bzJW0ccsJh4RtbVVmCn3IpeAj9M1vHeSZ7Z_zpXH_H9aG4dQ=s72-c-k-c0x00ffffff-no-rj" group-title="🇨🇴 Colombia 🇨🇴",Win+ FutBol (1920x1080)
-http://190.61.42.218:9000/play/a01s/index.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
