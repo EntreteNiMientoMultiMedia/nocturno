@@ -539,8 +539,6 @@ https://cdn4.eco.cdn.moderntv.eu/econocable/stream/NOTICIASCARACOL/40-hls/live-m
 https://stream1.bitred.cl/ntn24/index.m3u8
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FNTN24.png&auto=format&auto=compress&fit=max" group-title="📰🌐 Noticias del Mundo 🚨",Nuestra Tele Noticias 24 🇨🇴 (1280x720) NTN24
 https://cdnmain6.win.cdn.moderntv.eu:7909/win/stream/NTN24_SIGNAL/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DNTN24_stream_vu&_cdn_session=6989972515&_cdn_token=5c7a2c8c74c61a3ac0373adc86f13c97cb49a19a
-#EXTINF:    Iskhodnyy="❓НТНДчЧ❔"                  tvg-logo="https://yt3.googleusercontent.com/gL9W31c7XyR520N88pnXfQxk94Ug4RLuPrR2n9lqvEbAIm9edvJ7OflcvwXchUry7ocnG6KO=s160-c-k-c0x00ffffff-no-rj" group-title="📰🌐 Noticias del Mundo 🚨",Nuestra Tele Noticias 24 Horas 🇨🇴 (1920x1080)
-http://181.78.12.119:16123/play/ch80/index.m3u8
 #EXTINF:    Iskhodnyy="❓НТНДчЧ❔"                  tvg-logo="https://yt3.googleusercontent.com/gL9W31c7XyR520N88pnXfQxk94Ug4RLuPrR2n9lqvEbAIm9edvJ7OflcvwXchUry7ocnG6KO=s160-c-k-c0x00ffffff-no-rj" group-title="📰🌐 Noticias del Mundo 🚨",Nuestra Tele Noticias 24 Horas 🇨🇴 (720x480)
 http://181.224.200.5:2277/play/a026/index.m3u8
 
@@ -576,11 +574,6 @@ https://app-videoplayer-proxy-prod-eu-001.azurewebsites.net/proxy/live/ngrp:cabl
 #EXTINF:    Iskhodnyy="❓Кн❔"                  tvg-logo="https://yt3.googleusercontent.com/loVGJnaqYvNUqWS8kMZZGXabRHHuZi8lKB_rrjmVbEDvJI1hda7kTZAHi2C_SjRF4m0Jpq-daPY=s160-c-k-c0x00ffffff-no-rj" group-title="📰🌐 Noticias del Mundo 🚨",CableNoticias 🇨🇴 (1920x1080)
 http://181.78.211.244:8005/play/a09u/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️НдП✅"                  tvg-logo="https://90minutos.co/wp-content/themes/90min-theme/img/logo-90minutos.png" group-title="📰🌐 Noticias del Mundo 🚨",Noticiero 90 Minutos 🇨🇴 (1920x1080)
-https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️НдП✅"                  tvg-logo="https://yt3.googleusercontent.com/7rNWCdgymGkXX6K6D7UIotKOV2hQqQDh9-bP4W3SXL5TxchoAACL9WlMxoN3K6th1RhcURDihA4=s160-c-k-c0x00ffffff-no-rj" group-title="📰🌐 Noticias del Mundo 🚨",Noticiero 90 Minutos 🇨🇴 (1920x1080) 🌙💤
-https://live-edge-par-1.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/live-5000/index.m3u8
-
 #EXTINF:    Iskhodnyy="✔️МДЧ✅"                  tvg-logo="https://yt3.googleusercontent.com/AtEHThvo3pDwM5lm8dSkFpQybLt9VKn2CpHS8wQQiWd4gdS6LxhciFjunPv2aruCerlUOD5mK2s=s160-c-k-c0x00ffffff-no-rj" group-title="📰🌐 Noticias del Mundo 🚨",Momento 24 🇨🇴 (1920x1080) 
 https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
 
@@ -592,11 +585,16 @@ https://panel.tvstream.cl:1936/puekxmssxt/puekxmssxt/playlist.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/12/08/01/1796668564434/5bc1f07cfd98_480_270.png" group-title="📰🌐 Noticias del Mundo 🚨",GiroVisual 🇨🇱 (1920x1080)
 https://live-evg8.tv360.bitel.com.pe/bitel/girovisualSRT-TRA/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Информативный✅"                  tvg-logo="https://yt3.googleusercontent.com/6opzDjW1uaNZ-WLZRo9W6WxfPWzFz43HiAJpt-fJqkhmzolV1zxOCIxgf_-65yPpMIZ092PJVg=s160-c-k-c0x00ffffff-no-rj" group-title="📰🌐 Noticias del Mundo 🚨",Informativo 🇻🇪 (1920x1080) 🌙💤
-https://streaming.canal-i.com/canal-i/live/master.m3u8
-
 #EXTINF:    Iskhodnyy="✔️ТелеЮг✅"                  tvg-logo="https://yt3.googleusercontent.com/aS4NpzUqnC9bnETSlxCYllF5GeYFfdLzClYVsjNIDI4psYBJtGMTfv0LCIpUOEE7aPxK14v9Og=s160-c-k-c0x00ffffff-no-rj" group-title="📰🌐 Noticias del Mundo 🚨",TeleSur 🇻🇪 (640x360)
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/480p/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️НдП✅"                  tvg-logo="https://90minutos.co/wp-content/themes/90min-theme/img/logo-90minutos.png" group-title="📰🌐 Noticias del Mundo 🚨",Noticiero 90 Minutos 🇨🇴 (1920x1080)
+https://play.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/021/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️НдП✅"                  tvg-logo="https://yt3.googleusercontent.com/7rNWCdgymGkXX6K6D7UIotKOV2hQqQDh9-bP4W3SXL5TxchoAACL9WlMxoN3K6th1RhcURDihA4=s160-c-k-c0x00ffffff-no-rj" group-title="📰🌐 Noticias del Mundo 🚨",Noticiero 90 Minutos 🇨🇴 (1920x1080) 🌙💤
+https://live-edge-par-1.cdn.enetres.net/621B146D29C541AFB1507809F038F471021/live-5000/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️Информативный✅"                  tvg-logo="https://yt3.googleusercontent.com/6opzDjW1uaNZ-WLZRo9W6WxfPWzFz43HiAJpt-fJqkhmzolV1zxOCIxgf_-65yPpMIZ092PJVg=s160-c-k-c0x00ffffff-no-rj" group-title="📰🌐 Noticias del Mundo 🚨",Informativo 🇻🇪 (1920x1080) 🌙💤
+https://streaming.canal-i.com/canal-i/live/master.m3u8
 
 #EXTINF:    Iskhodnyy="✔️КДН✅"                  tvg-logo="https://alba-py-c9n.cdn.mediatiquepress.com/wp-content/uploads/2023/07/logo.png" group-title="📰🌐 Noticias del Mundo 🚨",Canal 9 Noticias 🇵🇾 (1280x720) 🌙💤 C9N
 https://d3gucni34mngr4.cloudfront.net/0_3/index.m3u8
@@ -683,11 +681,11 @@ https://master.tucableip.com/dmoda/index.m3u8
 #EXTINF:    Iskhodnyy="✔️ТО✅"                  tvg-logo="https://static.wixstatic.com/media/dc92ad_487b89e0ec7c469a96569c1fb2dd8f05~mv2.png" group-title="🏙️ Magazin 🎭 Farandula & Tendencias 🤳",Tendencias Prime 🇨🇱 (1280x720)
 https://v4.tustreaming.cl/tendenciastv/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️ПО✅"                  tvg-logo="https://play-lh.googleusercontent.com/cRpLhulZ3Jw2irS65-Ol2S7Yx1kYNTZ0nIOlHNxJe91iMzLyhlKmuNCbTCYPGXdT-Xk3A580Sz-XzjQSNFgQsQ=w240-h480-rw" group-title="🏙️ Magazin 🎭 Farandula & Tendencias 🤳",Mostrar Venezuela 🇻🇪 (1280x720)
-https://cdnbarinas.tvzamora.com/showven/index.m3u8
-
 #EXTINF:    Iskhodnyy="✔️Плус✅"                  tvg-logo="https://www.ploustv.com/logo-ploustv.png" group-title="🏙️ Magazin 🎭 Farandula & Tendencias 🤳",Plous 🇻🇪 (1920x1080)
 https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️ПО✅"                  tvg-logo="https://play-lh.googleusercontent.com/cRpLhulZ3Jw2irS65-Ol2S7Yx1kYNTZ0nIOlHNxJe91iMzLyhlKmuNCbTCYPGXdT-Xk3A580Sz-XzjQSNFgQsQ=w240-h480-rw" group-title="🏙️ Magazin 🎭 Farandula & Tendencias 🤳",Mostrar Venezuela 🇻🇪 (1280x720)
+https://cdnbarinas.tvzamora.com/showven/index.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
@@ -697,20 +695,14 @@ https://cdnback3.win.cdn.moderntv.eu:7909/win/stream/Titan_MIC/40-hls/live-media
 #EXTINF:    Iskhodnyy="✔️ВбТб✅"                tvg-logo="https://yt3.googleusercontent.com/NrjpW38Y4KnhK5k-xhg-oNvNz7cMZ3l_qg6SO7CmyObQCl3z55mb6SgloRg-WX88FJIaEsgP=s160-c-k-c0x00ffffff-no-rj" group-title="🥊 Combate & Accion 🥋",Torneo de Lucha Destacado 🇧🇷 (1280x720) SFT Combat
 https://hrm-sftc.otteravision.com/hrm/sftc/sftc.m3u8
 
-#EXTINF:    Iskhodnyy="✔️ОбЧ✅"                tvg-logo="https://yt3.googleusercontent.com/qxsTGNMcFPwqYRykApeJyLbdQCBZRPr_gCXuxwDbYuYZah5ZYmKs4bq0rtkCLLC011A0MgsGs10=s160-c-k-c0x00ffffff-no-rj" group-title="🥊 Combate & Accion 🥋",Campeonato de Lucha Definitivo 🇺🇸 (1920x1080) UFC
-https://aegis-cloudfront-1.tubi.video/a78ea283-8666-44a1-a0f6-fde5d229ac21/playlist.m3u8
-
 #EXTINF:    Iskhodnyy="✔️СП✅"                tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kDm0LgmuZ6YBLmfnip23dHSVP_cyqFB0kZc5BCrys7YAk=s160-c-k-c0x00ffffff-no-rj" group-title="🥊 Combate & Accion 🥋",KickBoxing de la Gloria 🇳🇱 (1280x720) Glory KickBoxing
 https://9baf5bf3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZXNfR2xvcnlLaWNrYm94aW5nX0hMUw/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ПБЛСМИ✅"                tvg-logo="https://yt3.googleusercontent.com/rE9KHIFc7HVG3N1x7nid-DlStOusk8dZ3xeuOYG9Onws-X3PO2XgDs9XPGIP1UM0jmF3-0hKHQ=s160-c-k-c0x00ffffff-no-rj" group-title="🥊 Combate & Accion 🥋",Liga de Luchadores Profesionales de Artes Marciales Mixtas 🇺🇸 (1280x720) PFL MMA
 https://32528224.wurl.com/TEctZXNfUEZMTU1BX0hMUw/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️ЖССМИ✅"                tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mK6g_wkxcJhSrCRwaW5t4NW5gSQD8hLQrttEmB3lO9uA=s160-c-k-c0x00ffffff-no-rj" group-title="🥊 Combate & Accion 🥋",Golpes Duros de Artes Marciales Mixtas 🇨🇦 (1280x720) Hard Knocks MMA
-https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
-
-#EXTINF:    Iskhodnyy="✔️БП✅"                tvg-logo="https://yt3.googleusercontent.com/d-Eo6-PcOi7ZHf1_B_Kcj5YsBw31swOftqvXSYA191HZL_qkOqgdJmKNJCzfZ118DdEV4h1qnQ=s160-c-k-c0x00ffffff-no-rj" group-title="🥊 Combate & Accion 🥋",Lucha Plus 🇲🇽 (1920x1080)
-https://amg17334-amg17334c1-plex-us-6729.playouts.now.amagi.tv/playlist/amg17334-luchalibrefast-luchalibre-plexus/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️СЧЛ✅"              tvg-logo="https://strongmancl.com/wp-content/uploads/2019/08/SCL-logo.png" group-title="🥊 Combate & Accion 🥋",Liga de Campeones de Hombres Fuertes 🇳🇱 (1280x720) StrongMan Champions League
+https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️КБ✅"                tvg-logo="https://yt3.googleusercontent.com/EJbx3XSVH0_eTBATyJVLqpKXyDTf9YZ1y6B_25WFkyny2eMZos_gGcQgcem-X-IzTe6GDtFq=s160-c-k-c0x00ffffff-no-rj" group-title="🥊 Combate & Accion 🥋",Toro Rojo 🇦🇹 (1920x1080)
 https://73554b8d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1JlZEJ1bGxUVl9ITFM/playlist.m3u8
@@ -718,8 +710,14 @@ https://73554b8d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 #EXTINF:    Iskhodnyy="✔️Серфинг✅"                tvg-logo="https://surfchanneltv.com/wp-content/uploads/2026/01/logo512.png" group-title="🥊 Combate & Accion 🥋",Surf 🇪🇸 (1920x1080)
 https://dr4jwhk0sty71.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/STIRR-MuxIP-SurfingPlus/444.m3u8
 
-#EXTINF:    Iskhodnyy="✔️СЧЛ✅"              tvg-logo="https://strongmancl.com/wp-content/uploads/2019/08/SCL-logo.png" group-title="🥊 Combate & Accion 🥋",Liga de Campeones de Hombres Fuertes 🇳🇱 (1280x720) StrongMan Champions League
-https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️БП✅"                tvg-logo="https://yt3.googleusercontent.com/d-Eo6-PcOi7ZHf1_B_Kcj5YsBw31swOftqvXSYA191HZL_qkOqgdJmKNJCzfZ118DdEV4h1qnQ=s160-c-k-c0x00ffffff-no-rj" group-title="🥊 Combate & Accion 🥋",Lucha Plus 🇲🇽 (1920x1080)
+https://amg17334-amg17334c1-plex-us-6729.playouts.now.amagi.tv/playlist/amg17334-luchalibrefast-luchalibre-plexus/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️ОбЧ✅"                tvg-logo="https://yt3.googleusercontent.com/qxsTGNMcFPwqYRykApeJyLbdQCBZRPr_gCXuxwDbYuYZah5ZYmKs4bq0rtkCLLC011A0MgsGs10=s160-c-k-c0x00ffffff-no-rj" group-title="🥊 Combate & Accion 🥋",Campeonato de Lucha Definitivo 🇺🇸 (1920x1080) 🌙💤 UFC
+https://aegis-cloudfront-1.tubi.video/a78ea283-8666-44a1-a0f6-fde5d229ac21/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️ЖССМИ✅"                tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mK6g_wkxcJhSrCRwaW5t4NW5gSQD8hLQrttEmB3lO9uA=s160-c-k-c0x00ffffff-no-rj" group-title="🥊 Combate & Accion 🥋",Golpes Duros de Artes Marciales Mixtas 🇨🇦 (1280x720) 🌙💤 Hard Knocks MMA
+https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883037
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
