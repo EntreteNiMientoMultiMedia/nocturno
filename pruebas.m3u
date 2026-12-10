@@ -935,6 +935,10 @@ https://live-evg13.tv360.bitel.com.pe/bitel/comgohits/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️СвятойБорха✅"                  tvg-logo="https://radiosanborjatv.com/wp-content/uploads/2020/12/LOGO-RSB-TV.png" group-title="🎧 Melodiya 🇵🇪 🔊",Radio San Borja 🇵🇪 (1920x1080)
 https://video.mediacorp.pe/live/stream/index.m3u8
+#EXTINF:    Iskhodnyy="✔️СвятойБорха✅"                  tvg-logo="https://radiosanborjatv.com/wp-content/uploads/2020/12/LOGO-RSB-TV.png" group-title="🎧 Melodiya 🇵🇪 🔊",Radio San Borja 🇵🇪 (1920x1080)
+https://video.mediacorp.pe/hls/live/stream/index.m3u8
+#EXTINF:    Iskhodnyy="✔️СвятойБорха✅"                  tvg-logo="https://radiosanborjatv.com/wp-content/uploads/2020/12/LOGO-RSB-TV.png" group-title="🎧 Melodiya 🇵🇪 🔊",Radio San Borja 🇵🇪 (1920x1080)
+https://video.mediacorp.pe/hls/live/stream/tracks-a1v1/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Чалака✅"                  tvg-logo="https://radiochalaca.pe/logo.png" group-title="🎧 Melodiya 🇵🇪 🔊",Radio Chalaca 🇵🇪 (1920x1080)
 https://live.teve.pro/live/vergaratv2/index.m3u8
@@ -1121,9 +1125,6 @@ https://live-radiocontact.digiteka.com/1564284079/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️RVT✅"                  tvg-logo="https://yt3.googleusercontent.com/kDR4lHBgmyIK3ZdMAX3KI8kXZQtCZ3vByjINyohforuBFZaRlr_kAPJa1wQN6hG4dDAL3K09=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",Brit Asia 🇬🇧 (1920x1080)
 https://hls.autopo.st/hls/britasiatv/index.m3u8
-
-#EXTINF:    Iskhodnyy="✔️ДР✅"                  tvg-logo="https://deluxemusic.de/wp-content/uploads/sites/4/2023/01/DLX_RAP_LOGO_RGB-1.png" group-title="🎧 Melodiya Mundua 🌐🔊",De Lujo Rap 🇩🇪 (1920x1080)
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/6a7dff021a805_33669365_2608130529_5.m3u8
 
 #EXTINF:    Iskhodnyy="✔️КМ✅"                  tvg-logo="https://yt3.googleusercontent.com/K8bZftUR-Oz-_BA5mig2dAm9KxPkRpYEYXZrG-RF4mhIJOD49LLYxTz8RkZ62WjxSV0EmQi1=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",Musica de Oxigeno 🇷🇺 (1280x720)
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
