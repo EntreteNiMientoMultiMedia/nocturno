@@ -1396,83 +1396,6 @@ https://e46fa4a445464f8a9150fa7d510eb85c.mediatailor.us-west-2.amazonaws.com/v1/
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
-#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FFILMSandARTS.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Cine y Artes 🇪🇸 (1280x720) Film & Arts
-https://cdn5.eco.cdn.moderntv.eu/econocable/stream/FILMSANDARTS/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DFILMSANDARTS_stream_cb&_cdn_session=4172763147&_cdn_token=d6478e0131711eb407f66e58fd1661308e7a3a59
-
-#EXTINF:    Iskhodnyy="💵EC💸"          tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FUniversal_Channel.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Canal Universal 🇺🇸 (1280x720)
-https://cdn4.eco.cdn.moderntv.eu/econocable/stream/UNIVERSALCH/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DUNIVERSAL_stream_4o&_cdn_session=4174312131&_cdn_token=d46e3b1fdd9a3e90b8d3bfb122c8a87c77e44eab
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FUNIVERSAL.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Canal Universal 🇺🇸 (1280x720)
-https://cdnback6.win.cdn.moderntv.eu:7909/win/stream/Universal_channel/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DUniversal_channel_stream_58&_cdn_session=7214036739&_cdn_token=51fbd20721aebd9c3502e652a6f4745a0ad5f9a9
-
-#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FUSA.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Red de EE. UU. 🇺🇸 (1280x720)
-https://cdn5.eco.cdn.moderntv.eu/econocable/stream/USA/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DUSA_stream_97&_cdn_session=4174352187&_cdn_token=4464e8898b3f1f1e28705df5333d4103c1bada84
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FUSA.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Red de EE. UU. 🇺🇸 (1280x720)
-https://cdnback5.win.cdn.moderntv.eu:7909/win/stream/USA/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DUSA_stream_pn&_cdn_session=7214455859&_cdn_token=ba9456b294cf465348cec9ee69019579d48f7da5
-
-#EXTINF:    Iskhodnyy="✔️ЛК✅"                  tvg-logo="https://assets.rudo.video/assets/latina/live/logoApi_41f7da8c23667b5df6d91c67782924e81757541245.png" group-title="📹📷 MultiVersos Seriales 🎥📽️",Latina Clasicos 🇵🇪 (1920x1080)
-https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️ЛК✅"                  tvg-logo="https://assets.rudo.video/assets/latina/live/logoApi_41f7da8c23667b5df6d91c67782924e81757541245.png" group-title="📹📷 MultiVersos Seriales 🎥📽️",Latina Clasicos 🇵🇪 (1920x1080)
-https://jireh-6-hls-video-us-isp.dps.live/hls-video/plus226/latina2/latina2.smil/latina2/livestream0/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FDISTRITOCOMEDIA.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Distrito Comedia 🇲🇽 (1024x576)
-https://cdn4.eco.cdn.moderntv.eu/econocable/stream/DISTRITOCOMEDIA/20-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DDISTRITOCOMEDIA_stream_0o&_cdn_session=4151871029&_cdn_token=4e213e7b75a4e33331bb2db9dd8eb95189681f0c
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2Fdistrito.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Distrito Comedia 🇲🇽 (1280x720)
-https://cdnback5.win.cdn.moderntv.eu:7909/win/stream/DISTRITO_COMEDIA/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DDISTRITO_COMEDIA_stream_17&_cdn_session=6805190454&_cdn_token=15385837b25bedc71d384d1d99d154f0b064f57c
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FSONY.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Canal Sonido 🇺🇸 (1280x720)
-https://cdnmain3.win.cdn.moderntv.eu:7909/win/stream/SONY_CHANNEL/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DSONY_CHANNEL_stream_1n&_cdn_session=7215044227&_cdn_token=ccc72e073963f1c400ce209dd37b3a6fdf7d0670
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FAXN.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Red de Accion Extrema 🇺🇸 (1280x720)
-https://cdnback7.win.cdn.moderntv.eu:7909/win/stream/AXN/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DAXN_stream_r9&_cdn_session=7213997203&_cdn_token=cf647669e000690f94aeb18cdce8f54d13670642
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FCineClick.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",CineClick 🇺🇸 (1280x720)
-https://cdnmain7.win.cdn.moderntv.eu:7909/win/stream/CineClick_SIGNAL/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DCineClick_SIGNAL_stream_k1&_cdn_session=7214989731&_cdn_token=39ca211529bc58bdc4a165dc2c9bc3edb98ecef5
-
-#EXTINF:    Iskhodnyy="❓ТСТР❔"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FTNT_SERIES.png" group-title="📹📷 MultiVersos Seriales 🎥📽️",Turner Series 🇦🇷 (1920x1080)
-http://181.224.255.210:8001/play/a0ls/index.m3u8
-#EXTINF:    Iskhodnyy="❓ТСТР❔"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FTNT_SERIES.png" group-title="📹📷 MultiVersos Seriales 🎥📽️",Turner Series 🇦🇷 (1280x720)
-http://186.33.26.18:8000/play/a0l8/index.m3u8
-
-#EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
-
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981672636/d7b724f5088f_480_270.jpeg" group-title="🎬🎥 Cine en tus Manos 🎟️📱",+Acción 🇵🇪 (1920x1080)
-https://live-evg13.tv360.bitel.com.pe/bitel/+movieaccion/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981478762/e86edd653d89_480_270.jpeg" group-title="🎬🎥 Cine en tus Manos 🎟️📱",+Terror 🇵🇪 (1920x1080)
-https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FEUROPAEUROPA.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Europa Europa 🇪🇸 (1280x720)
-https://cdn5.eco.cdn.moderntv.eu/econocable/stream/EUROPAEUROPA/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DEUROPAEUROPA_stream_gf&_cdn_session=4173954331&_cdn_token=85a0b5673f35292096d108d15fcd7b7e87c43f6d
-
-#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FTCM.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Peliculas Clasicas de Turner 🇺🇸 (1280x720) TCM
-https://cdn5.eco.cdn.moderntv.eu/econocable/stream/TCM/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DTCM_stream_ta&_cdn_session=4174263923&_cdn_token=dc46d57ab3152533911b46e9c4d9a597e6f6a99f
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FSONYMOVIES.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Sony Peliculas 🇺🇸 (1280x720)
-https://cdnback7.win.cdn.moderntv.eu:7909/win/stream/SONY_MOVIES/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DSONY_MOVIES_stream_01&_cdn_session=7213306275&_cdn_token=be117e3370fd0d7730041ef48305a527607209db
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FSTUDIOUNIVERSAL.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Estudio Universal 🇺🇸 (1280x720)
-https://cdnmain4.win.cdn.moderntv.eu:7909/win/stream/Studio_Universal/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DStudio_Universal_stream_hm&_cdn_session=7213347811&_cdn_token=0a0c36bf7373e5a62de52ef58d13751c98fb64df
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FGOLDENLATINO.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Latino Dorado 🇲🇽 (1280x720)
-https://cdnmain7.win.cdn.moderntv.eu:7909/win/stream/GOLDEN_LATINO/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DGOLDEN_LATINO_stream_um&_cdn_session=7213504003&_cdn_token=19d281559c5859d1dbe504cdda30c3a3c6b1a065
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FGOLDENPLUS.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Plus Dorado 🇲🇽 (1280x720)
-https://cdnmain4.win.cdn.moderntv.eu:7909/win/stream/GOLDEN_PLUS/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DGOLDEN_PLUS_stream_mh&_cdn_session=7213662963&_cdn_token=fc60df91e3bdffdd3711999d0c28ac8b7d8c2456
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FXtime_channel.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Canal de Tiempo X 🇺🇸 (1280x720)
-https://cdnback4.win.cdn.moderntv.eu:7909/win/stream/Xtime_Channel_SIGNAL/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DXtime_Channel_SIGNAL_stream_ny&_cdn_session=7213679283&_cdn_token=7d014324b90b34a73f7e5a4fa2ba706a0e7d1aaa
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/08/01/07/1785542703900/5480b3cd5d79_480_270.png" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Familia y Peliculas Hogar - Peliculas 🇵🇪 (1280x720) FMH Peliculas
-https://cdnmain5.win.cdn.moderntv.eu:7909/win/stream/FMHMovies_MIC/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dmovies_stream_89&_cdn_session=7213895827&_cdn_token=8299a72e810ce1c36ef389a89e356ba4fd0e7c02
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FREWIND.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Rebobinar 🇺🇸 (1280x720)
-https://cdnmain3.win.cdn.moderntv.eu:7909/win/stream/Rewind_MIC_V2/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DRewind_MIC_V2_stream_x3&_cdn_session=7213933827&_cdn_token=f5acb87e9f90da48c1d89dd6459c833c1f320246
-
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FFMH_FAMILY.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Familia y Peliculas Hogar - Familia 🇵🇪 (1280x720) FMH Familia
-https://cdnmain4.win.cdn.moderntv.eu:7909/win/stream/FMHFamily_MIC/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dfamily_stream_mn&_cdn_session=7214950723&_cdn_token=72ab1e2ac1c70b4798371830ed0d6aa0520bb5ab
-
-#EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
-
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/04/02/05/1775081979482/ddba258dd964_480_270.png" group-title="🌊 Para Variar... de la Costa 🏖️",Voz Digital (1920x1080) Jr. Tacna 525 - La Perla
 https://live-evg8.tv360.bitel.com.pe/bitel/vozdigitalperu/playlist.m3u8
 
@@ -1996,11 +1919,88 @@ https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981672636/d7b724f5088f_480_270.jpeg" group-title="🎬🎥 Cine en tus Manos 🎟️📱",+Acción 🇵🇪 (1920x1080)
+https://live-evg13.tv360.bitel.com.pe/bitel/+movieaccion/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="🎯T3B2⏲️"              tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981478762/e86edd653d89_480_270.jpeg" group-title="🎬🎥 Cine en tus Manos 🎟️📱",+Terror 🇵🇪 (1920x1080)
+https://live-evg13.tv360.bitel.com.pe/bitel/movieterror/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FEUROPAEUROPA.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Europa Europa 🇪🇸 (1280x720)
+https://cdn5.eco.cdn.moderntv.eu/econocable/stream/EUROPAEUROPA/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DEUROPAEUROPA_stream_gf&_cdn_session=4173954331&_cdn_token=85a0b5673f35292096d108d15fcd7b7e87c43f6d
+
+#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FTCM.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Peliculas Clasicas de Turner 🇺🇸 (1280x720) TCM
+https://cdn5.eco.cdn.moderntv.eu/econocable/stream/TCM/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DTCM_stream_ta&_cdn_session=4174263923&_cdn_token=dc46d57ab3152533911b46e9c4d9a597e6f6a99f
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FSONYMOVIES.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Sony Peliculas 🇺🇸 (1280x720)
+https://cdnback7.win.cdn.moderntv.eu:7909/win/stream/SONY_MOVIES/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DSONY_MOVIES_stream_01&_cdn_session=7213306275&_cdn_token=be117e3370fd0d7730041ef48305a527607209db
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FSTUDIOUNIVERSAL.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Estudio Universal 🇺🇸 (1280x720)
+https://cdnmain4.win.cdn.moderntv.eu:7909/win/stream/Studio_Universal/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DStudio_Universal_stream_hm&_cdn_session=7213347811&_cdn_token=0a0c36bf7373e5a62de52ef58d13751c98fb64df
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FGOLDENLATINO.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Latino Dorado 🇲🇽 (1280x720)
+https://cdnmain7.win.cdn.moderntv.eu:7909/win/stream/GOLDEN_LATINO/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DGOLDEN_LATINO_stream_um&_cdn_session=7213504003&_cdn_token=19d281559c5859d1dbe504cdda30c3a3c6b1a065
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FGOLDENPLUS.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Plus Dorado 🇲🇽 (1280x720)
+https://cdnmain4.win.cdn.moderntv.eu:7909/win/stream/GOLDEN_PLUS/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DGOLDEN_PLUS_stream_mh&_cdn_session=7213662963&_cdn_token=fc60df91e3bdffdd3711999d0c28ac8b7d8c2456
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FXtime_channel.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Canal de Tiempo X 🇺🇸 (1280x720)
+https://cdnback4.win.cdn.moderntv.eu:7909/win/stream/Xtime_Channel_SIGNAL/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DXtime_Channel_SIGNAL_stream_ny&_cdn_session=7213679283&_cdn_token=7d014324b90b34a73f7e5a4fa2ba706a0e7d1aaa
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/08/01/07/1785542703900/5480b3cd5d79_480_270.png" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Familia y Peliculas Hogar - Peliculas 🇵🇪 (1280x720) FMH Peliculas
+https://cdnmain5.win.cdn.moderntv.eu:7909/win/stream/FMHMovies_MIC/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dmovies_stream_89&_cdn_session=7213895827&_cdn_token=8299a72e810ce1c36ef389a89e356ba4fd0e7c02
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FREWIND.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Rebobinar 🇺🇸 (1280x720)
+https://cdnmain3.win.cdn.moderntv.eu:7909/win/stream/Rewind_MIC_V2/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DRewind_MIC_V2_stream_x3&_cdn_session=7213933827&_cdn_token=f5acb87e9f90da48c1d89dd6459c833c1f320246
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FFMH_FAMILY.png&auto=format&auto=compress&fit=max" group-title="🎬🎥 Cine en tus Manos 🎟️📱",Familia y Peliculas Hogar - Familia 🇵🇪 (1280x720) FMH Familia
+https://cdnmain4.win.cdn.moderntv.eu:7909/win/stream/FMHFamily_MIC/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dfamily_stream_mn&_cdn_session=7214950723&_cdn_token=72ab1e2ac1c70b4798371830ed0d6aa0520bb5ab
+
+#EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
+
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FPLAYBOY.png&auto=format&auto=compress&fit=max" group-title="😈 +18 🔒 Solo Adultos 🔞",🐰 Jugar con el Chiquito 🥂 🇺🇸 (1280x720) PlayBoy
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/PLAYBOY/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DPLAYBOY_stream_qg&_cdn_session=4066300275&_cdn_token=af75313f55fff962872e4767f6715337ca3f7952
 
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FVENUS.png&auto=format&auto=compress&fit=max" group-title="😈 +18 🔒 Solo Adultos 🔞",👠 Venus 👄🍒 🇦🇷 (1024x576)
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/VENUS/20-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DVENUS_stream_o3&_cdn_session=4066298819&_cdn_token=3454e758a09690bc48c645ea7b8f87174ad697a2
+
+#EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
+
+#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FFILMSandARTS.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Cine y Artes 🇪🇸 (1280x720) Film & Arts
+https://cdn5.eco.cdn.moderntv.eu/econocable/stream/FILMSANDARTS/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DFILMSANDARTS_stream_cb&_cdn_session=4172763147&_cdn_token=d6478e0131711eb407f66e58fd1661308e7a3a59
+
+#EXTINF:    Iskhodnyy="💵EC💸"          tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FUniversal_Channel.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Canal Universal 🇺🇸 (1280x720)
+https://cdn4.eco.cdn.moderntv.eu/econocable/stream/UNIVERSALCH/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DUNIVERSAL_stream_4o&_cdn_session=4174312131&_cdn_token=d46e3b1fdd9a3e90b8d3bfb122c8a87c77e44eab
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FUNIVERSAL.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Canal Universal 🇺🇸 (1280x720)
+https://cdnback6.win.cdn.moderntv.eu:7909/win/stream/Universal_channel/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DUniversal_channel_stream_58&_cdn_session=7214036739&_cdn_token=51fbd20721aebd9c3502e652a6f4745a0ad5f9a9
+
+#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FUSA.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Red de EE. UU. 🇺🇸 (1280x720)
+https://cdn5.eco.cdn.moderntv.eu/econocable/stream/USA/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DUSA_stream_97&_cdn_session=4174352187&_cdn_token=4464e8898b3f1f1e28705df5333d4103c1bada84
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FUSA.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Red de EE. UU. 🇺🇸 (1280x720)
+https://cdnback5.win.cdn.moderntv.eu:7909/win/stream/USA/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DUSA_stream_pn&_cdn_session=7214455859&_cdn_token=ba9456b294cf465348cec9ee69019579d48f7da5
+
+#EXTINF:    Iskhodnyy="✔️ЛК✅"                  tvg-logo="https://assets.rudo.video/assets/latina/live/logoApi_41f7da8c23667b5df6d91c67782924e81757541245.png" group-title="📹📷 MultiVersos Seriales 🎥📽️",Latina Clasicos 🇵🇪 (1920x1080)
+https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️ЛК✅"                  tvg-logo="https://assets.rudo.video/assets/latina/live/logoApi_41f7da8c23667b5df6d91c67782924e81757541245.png" group-title="📹📷 MultiVersos Seriales 🎥📽️",Latina Clasicos 🇵🇪 (1920x1080)
+https://jireh-6-hls-video-us-isp.dps.live/hls-video/plus226/latina2/latina2.smil/latina2/livestream0/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FDISTRITOCOMEDIA.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Distrito Comedia 🇲🇽 (1024x576)
+https://cdn4.eco.cdn.moderntv.eu/econocable/stream/DISTRITOCOMEDIA/20-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DDISTRITOCOMEDIA_stream_0o&_cdn_session=4151871029&_cdn_token=4e213e7b75a4e33331bb2db9dd8eb95189681f0c
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2Fdistrito.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Distrito Comedia 🇲🇽 (1280x720)
+https://cdnback5.win.cdn.moderntv.eu:7909/win/stream/DISTRITO_COMEDIA/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DDISTRITO_COMEDIA_stream_17&_cdn_session=6805190454&_cdn_token=15385837b25bedc71d384d1d99d154f0b064f57c
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FSONY.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Canal Sonido 🇺🇸 (1280x720)
+https://cdnmain3.win.cdn.moderntv.eu:7909/win/stream/SONY_CHANNEL/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DSONY_CHANNEL_stream_1n&_cdn_session=7215044227&_cdn_token=ccc72e073963f1c400ce209dd37b3a6fdf7d0670
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FAXN.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Red de Accion Extrema 🇺🇸 (1280x720)
+https://cdnback7.win.cdn.moderntv.eu:7909/win/stream/AXN/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DAXN_stream_r9&_cdn_session=7213997203&_cdn_token=cf647669e000690f94aeb18cdce8f54d13670642
+
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FCineClick.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",CineClick 🇺🇸 (1280x720)
+https://cdnmain7.win.cdn.moderntv.eu:7909/win/stream/CineClick_SIGNAL/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DCineClick_SIGNAL_stream_k1&_cdn_session=7214989731&_cdn_token=39ca211529bc58bdc4a165dc2c9bc3edb98ecef5
+
+#EXTINF:    Iskhodnyy="❓ТСТР❔"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FTNT_SERIES.png" group-title="📹📷 MultiVersos Seriales 🎥📽️",Turner Series 🇦🇷 (1920x1080)
+http://181.224.255.210:8001/play/a0ls/index.m3u8
+#EXTINF:    Iskhodnyy="❓ТСТР❔"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FTNT_SERIES.png" group-title="📹📷 MultiVersos Seriales 🎥📽️",Turner Series 🇦🇷 (1280x720)
+http://186.33.26.18:8000/play/a0l8/index.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
