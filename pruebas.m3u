@@ -1008,7 +1008,12 @@ https://cdn4.eco.cdn.moderntv.eu/econocable/stream/HTV/40-hls/live-media.m3u8?_c
 https://d2xijrr4wx5ch6.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6t0qpfdg3pp0p/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Кумбия✅"                  tvg-logo="https://tvomix.com/Logos/Cumbiamix.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Cumbia Mix 🇦🇷 (1280x720)
-https://cloud.tvomix.com/CUMBIAMIX/tracks-v1a1/mono.m3u8
+https://cloud.tvomix.com/CUMBIAMIX/index.m3u8
+
+#EXTINF:    Iskhodnyy="✔️Венера✅"                  tvg-logo="https://www.venus.com.py/wp-content/uploads/2019/05/logo2-large@2x.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Venus Media 🇵🇾 (1920x1080)
+https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️Венера✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nZWMwLdm_Ag4eNCbhhowHXvSupNE-bCpsLWmZte1tLLq8=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Venus Media 🇵🇾 (1920x1080)
+https://copaco.desdeparaguay.net/venusmedia/venusmedia_alt/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ОТ✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nre7PEGpDEv1mSeYW1T2WF8QMLqJfmthMa56vyO6fLpw=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Salsa Gorda 🇨🇴 (1920x1080)
 https://live20.bozztv.com/akamaissh101/ssh101/qMUAZEy/playlist.m3u8
@@ -1022,8 +1027,8 @@ https://mdstrm.com/live-stream-playlist/58d191f07290fbb058025843.m3u8
 #EXTINF:    Iskhodnyy="✔️ВР✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kh2POyIxTsudl0DdWs5Abf6GMqCRe7qKojNV6lZ4peimc=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Vevo 🇺🇸 Retro (1920x1080)
 https://dh732bpen9wqx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xpcm3pisx9sj8/VevoRetro_ES.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Ретроспектива✅"                  tvg-logo="https://tvomix.com/Logos/FlashBackMix.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Retrospectiva Mix 🇦🇷 (1280x720)
-https://cloud.tvomix.com/FLASHBACKMIX/tracks-v1a1/mono.m3u8
+#EXTINF:    Iskhodnyy="✔️Ретроспектива✅"                  tvg-logo="https://tvomix.com/Logos/Urbanmix.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Urbano Mix 🇦🇷 (1280x720)
+https://cloud.tvomix.com/URBANMIX/index.m3u8
 
 #EXTINF:    Iskhodnyy="❓Ностальгия❔"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Nostalgia 🇨🇴 (1920x1080)
 http://38.134.250.110:8000/play/a01q/index.m3u8
@@ -1042,7 +1047,7 @@ https://vdochile.com:3864/stream/play.m3u8
 http://158.172.217.18:8000/play/a01k/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ЮжнаяКорея✅"                  tvg-logo="https://tvomix.com/Logos/Kpopmix.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",K Pop Mix 🇦🇷 (1280x720)
-https://cloud.tvomix.com/KPOPMIX/tracks-v1a1/mono.m3u8
+https://cloud.tvomix.com/KPOPMIX/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ВП✅"                  tvg-logo="https://yt3.googleusercontent.com/sNDNiX3TszpV_w-z-DTAQcxTmeqJOeHWe8GfqVosRkAfAv6gbffagSgvcsXsi9rEmhM2ji9urTo=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Vevo 🇺🇸 Pop (1920x1080)
 https://d3e0llp20n59j5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fs5u02h1uaofy/playlist.m3u8
@@ -1085,10 +1090,11 @@ https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main.m3u8
 #EXTINF:    Iskhodnyy="✔️СезонСорок✅"                  tvg-logo="https://grupovierci.brightspotcdn.com/dims4/default/853d5fc/2147483647/strip/true/crop/994x472+0+0/resize/400x190!/quality/90/?url=https%3A%2F%2Fk2-prod-grupo-vierci.s3.us-east-1.amazonaws.com%2Fbrightspot%2F66%2Fbd%2F3159d2b245dbb75fe3c0aad32eac%2Flogo-e40-2026.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Estacion 40 🇵🇾 (1920x1080) E40
 https://copacotf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion
 
-#EXTINF:    Iskhodnyy="✔️Венера✅"                  tvg-logo="https://www.venus.com.py/wp-content/uploads/2019/05/logo2-large@2x.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Venus Media 🇵🇾 (1920x1080)
-https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️Венера✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nZWMwLdm_Ag4eNCbhhowHXvSupNE-bCpsLWmZte1tLLq8=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Venus Media 🇵🇾 (1920x1080)
-https://copaco.desdeparaguay.net/venusmedia/venusmedia_alt/playlist.m3u8
+#EXTINF:    Iskhodnyy="✔️ОВ107.7✅"                  tvg-logo="https://www.latop.hn/wp-content/uploads/2021/02/latop-tgu-200x138-1.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",La Top 107.7 🇭🇳 (1920x1080)
+https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8
+
+#EXTINF:    Iskhodnyy="✔️ОВ102.9✅"                  tvg-logo="https://d32139y4w3ahij.cloudfront.net/wp-content/uploads/2021/02/LA-TOP-102.9.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",La Top 102.9 🇭🇳 (1280x720)
+https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ПС✅"                  tvg-logo="https://yt3.googleusercontent.com/GiYqxLpIHK8VThyE4oFYz_93Bd4RgmOgRo7ceL9RvnuU5nhjAoNFsT8s2ho-6gJBmjPS1TUnz28=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",HEi Ahora 🇵🇾 (1280x720)
 https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion
@@ -1098,12 +1104,6 @@ https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ИФ✅"                  tvg-logo="https://yt3.googleusercontent.com/x4c05Vk5AQEyXj8VobZ5a4LGZ-XRvLGgG76WlvtOFYEb9vjURFw0UzFEFzPMfWeLuYpiHSBYHw=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Jugar Farra 🇵🇾 (426x238)
 https://stream.farra.com.py/live/farra_low.m3u8
-
-#EXTINF:    Iskhodnyy="✔️ОВ107.7✅"                  tvg-logo="https://www.latop.hn/wp-content/uploads/2021/02/latop-tgu-200x138-1.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",La Top 107.7 🇭🇳 (1920x1080)
-https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="✔️ОВ102.9✅"                  tvg-logo="https://d32139y4w3ahij.cloudfront.net/wp-content/uploads/2021/02/LA-TOP-102.9.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",La Top 102.9 🇭🇳 (1280x720)
-https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
