@@ -239,7 +239,7 @@ https://live-evg5.tv360.bitel.com.pe/bitel/nativa/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Новости✅"                  tvg-logo="https://lanoticia.com.pe/wp-content/uploads/2025/10/la-noticia-peru.jpg" group-title="🇵🇪🗞️ Noticias 🚨",La Noticia 🇵🇪 (1280x720)
 https://play.agenciastreaming.com:8081/lanoticiatv/index.m3u8
-#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FLANOTICIATV.png&auto=format&auto=compress&fit=max" group-title="🇵🇪🗞️ Noticias 🚨",La Noticia 🇵🇪 (1280x720)
+#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FLANOTICIATV.png&auto=format&auto=compress&fit=max" group-title="🇵🇪🗞️ Noticias 🚨",La Noticia 🇵🇪 (1280x720) 🌙💤
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/LANOTICIATV/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DLANOTICIATV_stream_p1&_cdn_session=4065185035&_cdn_token=9d1c65c515d507dfb585c99a9fd21a36a37c0cab
 
 #EXTINF:    Iskhodnyy="✔️Национальный✅"                  tvg-logo="https://yt3.googleusercontent.com/79JX6QwOREZ2Es-sIKJrRTt_XJr3SL-UStTyqkR2LROaUfdkoYeRem9S9Uxhj_AbnC5uHPvCOA=s160-c-k-c0x00ffffff-no-rj" group-title="🇵🇪🗞️ Noticias 🚨",Nacional 🇵🇪 (1280x720)
@@ -278,7 +278,7 @@ https://cdn5.eco.cdn.moderntv.eu/econocable/stream/CANALCONGRESO/40-hls/live-med
 
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FJUSTICIATV.png&auto=format&auto=compress&fit=max" group-title="🇵🇪🗞️ Noticias 🚨",Justicia 🇵🇪 (1280x720)
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/JUSTICIATV/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DJUSTICIATV_stream_rx&_cdn_session=4065186515&_cdn_token=0e0d123921285cee1f6bfd6195c5e7fb2955b8ec
-#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FJusticiaTV_WIN.png&auto=format&auto=compress&fit=max" group-title="🇵🇪🗞️ Noticias 🚨",Justicia 🇵🇪 (720x576)
+#EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FJusticiaTV_WIN.png&auto=format&auto=compress&fit=max" group-title="🇵🇪🗞️ Noticias 🚨",Justicia 🇵🇪 (720x576) 🌙💤
 https://cdnmain6.win.cdn.moderntv.eu:7909/win/stream/justiciatv/10-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Djusticiatv_stream_1d&_cdn_session=6209020006&_cdn_token=06c8f27af868d2213059d0101e56c2726951ee20
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
@@ -287,6 +287,13 @@ https://cdnmain6.win.cdn.moderntv.eu:7909/win/stream/justiciatv/10-hls/live-medi
 https://cdnmain6.win.cdn.moderntv.eu:7909/win/stream/LAS_ESTRELLAS/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DLAS_ESTRELLAS_stream_rg&_cdn_session=6805103670&_cdn_token=b97d058b18dd9c507dd3b9b782e60c0ab6d0a9c0
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FCHESTRELLAS.png&auto=format&auto=compress&fit=max" group-title="🥀 Drama y Novelas 🍷",Las Estrellas 🇲🇽 (1024x576)
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/CHESTRELLAS/20-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DCHESTRELLAS_stream_8c&_cdn_session=4151862965&_cdn_token=65af047128ba10c4c61ef86d93f4d5d503b04daa
+
+#EXTINF:    Iskhodnyy="✔️Звезда✅"                  tvg-logo="https://css2.rtve.es/css/rtve.comercial/i/LogoComercial.png" group-title="🥀 Drama y Novelas 🍷",Estrella 🇪🇸 (1920x1080)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
+#EXTINF:    Iskhodnyy="✔️Звезда✅"                  tvg-logo="https://css2.rtve.es/css/rtve.comercial/i/LogoComercial.png" group-title="🥀 Drama y Novelas 🍷",Estrella 🇪🇸 (1920x1080)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
+#EXTINF:    Iskhodnyy="✔️Звезда✅"                  tvg-logo="https://yt3.googleusercontent.com/8UWxXVG3aKLfNd3i5iFooQESqm4MbIwP7K4CQS3H3s4tGbmVx8Kp1en4qAM_o5RI15NNj4Do1qA=s72-c-k-c0x00ffffff-no-rj" group-title="🥀 Drama y Novelas 🍷",Estrella 🇪🇸 (1024x576)
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
 
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FTLNOVELAS.png&auto=format&auto=compress&fit=max" group-title="🥀 Drama y Novelas 🍷",TL Novelas 🇲🇽 (1280x720)
 https://cdnmain4.win.cdn.moderntv.eu:7909/win/stream/TLNOVELAS/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DTLNOVELAS_stream_45&_cdn_session=6995061715&_cdn_token=f959aabeaa8ad5989a2260bdd3bf82f94c8334d8
@@ -306,12 +313,8 @@ http://181.224.255.210:8001/play/a0lv/index.m3u8
 
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FNOVELAS.png&auto=format&auto=compress&fit=max" group-title="🥀 Drama y Novelas 🍷",Radio Cadena Nacional Novelas 🇨🇴 (1280x720)
 https://cdnback6.win.cdn.moderntv.eu:7909/win/stream/Novelas_SIGNAL/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DNovelas_stream_qw&_cdn_session=6995227075&_cdn_token=20b3973b51e4499745e3503dd758d54b122a2119
-#EXTINF:    Iskhodnyy="✔️РЦНР✅"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FNOVELAS.png&auto=format&auto=compress&fit=max" group-title="🥀 Drama y Novelas 🍷",Radio Cadena Nacional Novelas 🇨🇴 (1920x1080)
+#EXTINF:    Iskhodnyy="✔️РЦНР✅"                  tvg-logo="https://yt3.googleusercontent.com/XYHQ_UbaNkjSbi-v9spMGhJu4FotnjZOUWkriSrUD-_VMpnTiE26BpX-uGAhX8zEsoNqtDxElQ=s160-c-k-c0x00ffffff-no-rj" group-title="🥀 Drama y Novelas 🍷",Radio Cadena Nacional Novelas 🇨🇴 (1920x1080)
 https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️РЦНР✅"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FNOVELAS.png&auto=format&auto=compress&fit=max" group-title="🥀 Drama y Novelas 🍷",Radio Cadena Nacional Novelas 🇨🇴 (1920x1080)
-https://stream1.bitred.cl/rcn-novelas/index.m3u8
-#EXTINF:    Iskhodnyy="✔️РЦНР✅"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FNOVELAS.png&auto=format&auto=compress&fit=max" group-title="🥀 Drama y Novelas 🍷",Radio Cadena Nacional Novelas 🇨🇴 (1280x720)
-https://streaming.onnethn.com/RCN_NOVELAS/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FCorazon.png&auto=format&auto=compress&fit=max" group-title="🥀 Drama y Novelas 🍷",Corazón 🇲🇽 (1280x720)
 https://cdnmain5.win.cdn.moderntv.eu:7909/win/stream/Corazon_SIGNAL/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DCorazon_SIGNAL_stream_8c&_cdn_session=6995403507&_cdn_token=5f17cda8b38becec97661e6ff28232d001818049
@@ -343,13 +346,6 @@ http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️тТР✅"                  tvg-logo="https://yt3.googleusercontent.com/d1lMOILbNU6iqX_NNkLhR2ih_kXjXtAH-8JD7N1PWDLXCBJRHiu-H4ndswgew12T0SHFexWMaeE=s160-c-k-c0x00ffffff-no-rj" group-title="🥀 Drama y Novelas 🍷",13 Teleseries 🇨🇱 (1920x1080)
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
-
-#EXTINF:    Iskhodnyy="✔️Звезда✅"                  tvg-logo="https://css2.rtve.es/css/rtve.comercial/i/LogoComercial.png" group-title="🥀 Drama y Novelas 🍷",Estrella 🇪🇸 (1920x1080)
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
-#EXTINF:    Iskhodnyy="✔️Звезда✅"                  tvg-logo="https://css2.rtve.es/css/rtve.comercial/i/LogoComercial.png" group-title="🥀 Drama y Novelas 🍷",Estrella 🇪🇸 (1920x1080)
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
-#EXTINF:    Iskhodnyy="✔️Звезда✅"                  tvg-logo="https://yt3.googleusercontent.com/8UWxXVG3aKLfNd3i5iFooQESqm4MbIwP7K4CQS3H3s4tGbmVx8Kp1en4qAM_o5RI15NNj4Do1qA=s72-c-k-c0x00ffffff-no-rj" group-title="🥀 Drama y Novelas 🍷",Estrella 🇪🇸 (1024x576)
-https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_576.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
@@ -395,17 +391,11 @@ https://cdnback7.win.cdn.moderntv.eu:7909/win/stream/OVACION/40-hls/live-media.m
 #EXTINF:    Iskhodnyy="💵EC💸"                tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FOVACION.png&auto=format&auto=compress&fit=max" group-title="⚽ Futbola 🏆",Ovacion 🇵🇪 (1280x720)
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/OVACION/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DOVACION_stream_zr&_cdn_session=4065377827&_cdn_token=3adc4a03c4c8aa633e8e0f99a97eeae2ff02615c
 
-#EXTINF:    Iskhodnyy="❓ТСТ❔"              tvg-logo="https://yt3.googleusercontent.com/aeyLuevStCjBPQOlnymEaOvzZdywR353xR22S88bG2pWs4sEHctqeLTA6rb4rY8qS05-Itlhfg=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Turner Deportes 🇦🇷 (1920x1080)
-http://205.235.6.29:8000/play/a104/index.m3u8
-
 #EXTINF:    Iskhodnyy="❓П+Ф❔"                tvg-logo="https://www.winsportsmas.com/sites/default/files/inline-images/WinfutbolNaranja.png" group-title="⚽ Futbola 🏆",Win+ Futbol 🇨🇴 (1920x1080)
 http://186.148.184.22:8000/play/a0ih/index.m3u8
 
 #EXTINF:    Iskhodnyy="❓ОКПФ❔"                  tvg-logo="https://play-lh.googleusercontent.com/u7zkNdjdjnH8EMzD1ajGuzFsEljE80C_jcwZFJ7Dv1-nsf9YttLdaQO7_VK4ns76mQp4KTXHqwL2mq5SSgeIaw=w240-h480-rw" group-title="⚽ Futbola 🏆",El canal del FutBol 🇪🇨 (720x480)
 http://181.119.185.32:8000/play/a002/index.m3u8
-
-#EXTINF:    Iskhodnyy="✔️НМ✅"                tvg-logo="https://play-lh.googleusercontent.com/YHmx_8EDKN2cTA1RHnYCoY5pirfxZ3x8gErczCEuBXqnbYDn9TB0z8wbpXNJrSLhl048yUom5xOHBoSQOhLm=w240-h480-rw" group-title="⚽ Futbola 🏆",Real Madrid 🇪🇸 (1280x720)
-https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Барселона✅"                tvg-logo="https://yt3.googleusercontent.com/Ia0SxyBlKMsA1Ly3YIhkxFJDgmV1H8OagZN99pXplP_srx3Fw-ykVO-WyUp_xGlcSw2ilc0_=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Barcelona 🇪🇸 (1920x1080)
 https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaspanish-rakutenes/playlist.m3u8
@@ -488,6 +478,9 @@ http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 #EXTINF:    Iskhodnyy="❓ПС❔"              tvg-logo="https://yt3.googleusercontent.com/74v3sDKiXB-uC-zDRcDoMzf97PfTKlXj_K8UzpuaqilFtiLJw3Ij_eKzP4dnIM3ilLjOmjaB=s160-c-k-c0x00ffffff-no-rj" group-title="💪🏼 DeportivaMente 🥇",Win Deportes 🇨🇴 (720x480)
 http://190.217.66.92:8000/play/a0fh/index.m3u8u
 
+#EXTINF:    Iskhodnyy="❓ТСТ❔"              tvg-logo="https://yt3.googleusercontent.com/aeyLuevStCjBPQOlnymEaOvzZdywR353xR22S88bG2pWs4sEHctqeLTA6rb4rY8qS05-Itlhfg=s160-c-k-c0x00ffffff-no-rj" group-title="⚽ Futbola 🏆",Turner Deportes 🇦🇷 (1920x1080)
+http://205.235.6.29:8000/play/a104/index.m3u8
+
 #EXTINF:    Iskhodnyy="❓КСП❔"              tvg-logo="https://yt3.googleusercontent.com/TzefJpalKWO0akoDZBlYLwAsgYLhK8OTkdclGr8KHW0V8EIi6uhfQZEpaB2Ln3hKjOgYjgiS4w=s160-c-k-c0x00ffffff-no-rj" group-title="💪🏼 DeportivaMente 🥇",Zorro Deportes 🇲🇽 (1920x1080)
 http://190.61.101.11:7050/play/a08t/index.m3u8
 
@@ -518,6 +511,9 @@ https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae04
 
 #EXTINF:    Iskhodnyy="✔️AS3✅"                  tvg-logo="https://as3sport.online/wp-content/uploads/2025/12/logo1000.png" group-title="💪🏼 DeportivaMente 🥇",AS3 Deportes 🇻🇪 (640x360)
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+
+#EXTINF:    Iskhodnyy="✔️НМ✅"                tvg-logo="https://play-lh.googleusercontent.com/YHmx_8EDKN2cTA1RHnYCoY5pirfxZ3x8gErczCEuBXqnbYDn9TB0z8wbpXNJrSLhl048yUom5xOHBoSQOhLm=w240-h480-rw" group-title="⚽ Futbola 🏆",Real Madrid 🇪🇸 (1280x720)
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
