@@ -459,8 +459,6 @@ http://181.224.255.210:8001/play/a0m5/index.m3u8
 
 #EXTINF:    Iskhodnyy="❓РСПСП❔"                  tvg-logo="https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/69d43e41647215b0a66f37c6_espnpremium.jpg" group-title="💪🏼 DeportivaMente 🥇",ESPN Premium 🇦🇷 (1920x1080)
 http://181.224.255.210:8001/play/a0pt/index.m3u8
-#EXTINF:    Iskhodnyy="❓РСПСП❔"                  tvg-logo="https://cdn.prod.website-files.com/605a3cacba514a77ca2e6ab5/69d43e41647215b0a66f37c6_espnpremium.jpg" group-title="💪🏼 DeportivaMente 🥇",ESPN Premium 🇦🇷 (1280x720)
-http://190.217.66.92:8000/play/a0pj/index.m3u8
 
 #EXTINF:    Iskhodnyy="❓ТСТ❔"              tvg-logo="https://yt3.googleusercontent.com/aeyLuevStCjBPQOlnymEaOvzZdywR353xR22S88bG2pWs4sEHctqeLTA6rb4rY8qS05-Itlhfg=s160-c-k-c0x00ffffff-no-rj" group-title="💪🏼 DeportivaMente 🥇",Turner Deportes 🇦🇷 (1920x1080)
 http://205.235.6.29:8000/play/a104/index.m3u8
@@ -494,11 +492,11 @@ http://190.61.101.11:7050/play/a08t/index.m3u8
 #EXTINF:    Iskhodnyy="❓ПС❔"              tvg-logo="https://www.clarosports.com/resources/themes/clarosports-v4/assets/images/claroSportsSitio-170x36.png" group-title="💪🏼 DeportivaMente 🥇",Claro Deportes 2 🇲🇽 (1920x1080)
 http://190.61.101.11:7050/play/a04v/index.m3u8
 
-#EXTINF:    Iskhodnyy="❓ПС❔"                  tvg-logo="https://yt3.googleusercontent.com/74v3sDKiXB-uC-zDRcDoMzf97PfTKlXj_K8UzpuaqilFtiLJw3Ij_eKzP4dnIM3ilLjOmjaB=s72-c-k-c0x00ffffff-no-rj" group-title="💪🏼 DeportivaMente 🥇",Win Deportes 🇨🇴 (1920x1080)
-http://138.121.15.230:9002/WIN-SPORT/index.m3u8
-
 #EXTINF:    Iskhodnyy="✔️AS3✅"                  tvg-logo="https://as3sport.online/wp-content/uploads/2025/12/logo1000.png" group-title="💪🏼 DeportivaMente 🥇",AS3 Deportes 🇻🇪 (640x360)
 https://streamtv.as3sport.online:3394/hybrid/play.m3u8
+
+#EXTINF:    Iskhodnyy="❓ПС❔"                  tvg-logo="https://yt3.googleusercontent.com/74v3sDKiXB-uC-zDRcDoMzf97PfTKlXj_K8UzpuaqilFtiLJw3Ij_eKzP4dnIM3ilLjOmjaB=s72-c-k-c0x00ffffff-no-rj" group-title="💪🏼 DeportivaMente 🥇",Win Deportes 🇨🇴 (1920x1080)
+http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
