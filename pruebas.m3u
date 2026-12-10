@@ -896,9 +896,6 @@ https://cdn4.eco.cdn.moderntv.eu/econocable/stream/TOONCAST/40-hls/live-media.m3
 #EXTINF:    Iskhodnyy="✔️Делми✅"                  tvg-logo="https://serenotv.com/wp-content/uploads/2026/07/Delmi-Channel-150x150.png" group-title="🎮 Juvenil ⚡ 7 a 14 años",Delmi 🇪🇸 (1280x720)
 https://183.giatvcdn.com/giatvplayout7/giatv-210634/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️РВ✅"                  tvg-logo="https://yt3.googleusercontent.com/CzquR2TXgIpZ32C7Nm8_Jfa4bONgKxVoEXZpOZ2T9E6O2AB6dVty-6ZTB5vDTv46Tx7tnGBpWA=s160-c-k-c0x00ffffff-no-rj" group-title="🎮 Juvenil ⚡ 7 a 14 años",Retro Magico 🇨🇱 (1280x720)
-https://cloud.odysee.live/content/6547e8628a67060604d524174ede3aa43efd3cbb/live.m3u8
-
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/11/06/23/1793981903574/a81c20e9ef21_480_270.jpeg" group-title="🎌 Animea 👀",Anime 🇵🇪 (1920x1080)
@@ -907,9 +904,9 @@ https://live-evg13.tv360.bitel.com.pe/bitel/animetv/playlist.m3u8
 #EXTINF:    Iskhodnyy="💵EC💸"              tvg-logo="https://yt3.googleusercontent.com/oGhBcOj4r0zwibT0YBO70um0bKh5g-DW7cuamIha3zmdJ7wxcinJUMybzVwhXCn6PXnFf8zP=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Natacion para Adultos 🇺🇸 (1280x720) Adult Swim
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/ADULTSWIM/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DADULTSWIM_stream_e0&_cdn_session=4152554579&_cdn_token=8c9db7e3c9fa6ec4d13eb961efdd2013c3ccb453
 
-#EXTINF:    Iskhodnyy="✔️ИИИ✅"              tvg-logo="https://play-lh.googleusercontent.com/JaR2adDlhrsrR1LLozpLA5FK5tysYVpn9GkxsXCziMEuC1147BgDHV48-0X5fR12oCDocx85_jI1J0UkDkS7=s48-rw" group-title="🎌 Animea 👀",¡Vamos vamos a jugar! 🇨🇱 (1920x1080) GoGoPlay
+#EXTINF:    Iskhodnyy="✔️ИИИ✅"              tvg-logo="https://play-lh.googleusercontent.com/JaR2adDlhrsrR1LLozpLA5FK5tysYVpn9GkxsXCziMEuC1147BgDHV48-0X5fR12oCDocx85_jI1J0UkDkS7=s48-rw" group-title="🎌 Animea 👀",¡Vamos vamos a jugar! 🇨🇱 (852x480) GoGoPlay
 https://183.giatvcdn.com/ssh101/ssh101/gogoplay/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️ИИИ✅"              tvg-logo="https://play-lh.googleusercontent.com/JaR2adDlhrsrR1LLozpLA5FK5tysYVpn9GkxsXCziMEuC1147BgDHV48-0X5fR12oCDocx85_jI1J0UkDkS7=s48-rw" group-title="🎌 Animea 👀",¡Vamos vamos a jugar! 🇨🇱 (1920x1080) GoGoPlay
+#EXTINF:    Iskhodnyy="✔️ИИИ✅"              tvg-logo="https://play-lh.googleusercontent.com/JaR2adDlhrsrR1LLozpLA5FK5tysYVpn9GkxsXCziMEuC1147BgDHV48-0X5fR12oCDocx85_jI1J0UkDkS7=s48-rw" group-title="🎌 Animea 👀",¡Vamos vamos a jugar! 🇨🇱 (852x480) GoGoPlay
 https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="🔱WT📺"                tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FBITME.png&auto=format&auto=compress&fit=max" group-title="🎌 Animea 👀",Poco A Mi 🇲🇽 (1280x720) BitMe
@@ -926,27 +923,13 @@ https://jmp2.uk/stvp-ES3000288I
 #EXTINF:    Iskhodnyy="✔️АМ✅"              tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCRyIeb5IY-BbZf4GL-ljuAxXmg2Y8Mttf5ZlEauL6LL1ainsD_Ly8-atcCtLZQAghALzHpJmRfDdY6pGjGxyLkbCWqmPlxqvyxuGK9EBdAz8nvJ41GDIB7ijVrgBj99pbuIvhA48c7eqncuN21Boz6_qkdhgER098nZkyp41u-LggItFxnv5Cit6U9Lg/s800/max-anime.jpg" group-title="🎌 Animea 👀",Anime Maximo 🇦🇷 (1920x1080) Max Anime
 https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8
 
-#EXTINF:    Iskhodnyy="✔️AS✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nzAtWPaXtbl0uE7h9MjHQhgdc9EVu1fGTXHDB4BRrWMg=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Anime Estacion 🇦🇷 (1280x720)
-https://live20.bozztv.com/akamaissh101/ssh101/livestreamingtv/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️AS✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nzAtWPaXtbl0uE7h9MjHQhgdc9EVu1fGTXHDB4BRrWMg=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Anime Estacion 🇦🇷 (1280x720)
-https://live20.bozztv.com/akamaissh101/ssh101/livestreamingtv/playlist.m3u8
-
 #EXTINF:    Iskhodnyy="✔️АнимеX✅"              tvg-logo="https://yt3.googleusercontent.com/cy0UCxxS6C4MkU_NmsMKlY67KHiGb43ba1UGgzmC_bO8Al0eeMPoxPl71aaXo3uDBlEyFJc5=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Anime X 🇩🇴 (854x480)
 http://animezonetv.net:81/live_hls/animetest/index.m3u8
-#EXTINF:    Iskhodnyy="✔️АнимеX✅"              tvg-logo="https://yt3.googleusercontent.com/cy0UCxxS6C4MkU_NmsMKlY67KHiGb43ba1UGgzmC_bO8Al0eeMPoxPl71aaXo3uDBlEyFJc5=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Anime X 🇩🇴 (854x480)
+#EXTINF:    Iskhodnyy="❓АнимеX❔"              tvg-logo="https://yt3.googleusercontent.com/cy0UCxxS6C4MkU_NmsMKlY67KHiGb43ba1UGgzmC_bO8Al0eeMPoxPl71aaXo3uDBlEyFJc5=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Anime X 🇩🇴 (854x480)
 http://146.19.49.197:81/live/animextv_hi/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Зюн✅"              tvg-logo="https://pbs.twimg.com/profile_images/1914751025598128128/GUSnkM_M.jpg" group-title="🎌 Animea 👀",Zyoon 🇨🇱 (1280x720)
-https://live20.bozztv.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8
-
 #EXTINF:    Iskhodnyy="✔️ЭГР✅"              tvg-logo="https://energeek.cl/wp-content/themes/EnerGeek-Theme-pop/assets/img/logo.png" group-title="🎌 Animea 👀",Energia Adicta Retro 🇨🇱 (1920x1080) EnerGeek Retro
-https://backend.energeek.cl/webtv/egretroweb/index.m3u8
-
-#EXTINF:    Iskhodnyy="✔️Гул✅"              tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kqjrELl3INMI8lqxxYk7SuvGmJT2tIvv2PFBHD6L0w9A=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Buzz 🇪🇸 (1280x720)
-https://lbgo.bozztv.com/ssh101/ssh101/canalbuzz2026/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="✔️яД✅"              tvg-logo="https://yt3.googleusercontent.com/Cz49oHuxdP8--pZOzRU0X8avNlqIPD4mgRc_hcAsqTgkatQRgF4jt-m5OnCfngcslhU3g3IG-WU=s160-c-k-c0x00ffffff-no-rj" group-title="🎌 Animea 👀",Movimiento Japones 🇯🇵 (1280x720) JapMotion
-https://tv.japanmotion.com/iptv/session/1/hls.m3u8
+https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
