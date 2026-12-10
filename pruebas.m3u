@@ -1171,7 +1171,7 @@ https://cdn5.eco.cdn.moderntv.eu/econocable/stream/IPE/40-hls/live-media.m3u8?_c
 https://cdnback3.win.cdn.moderntv.eu:7909/win/stream/IPE_WIN/10-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DIPE_WIN_stream_06&_cdn_session=6815544150&_cdn_token=c9f8422b082e08779385e8d33b6792f88198dd5b
 
 #EXTINF:    Iskhodnyy="✔️УСМдП✅"                  tvg-logo="https://cdn.usmptv.pe/v1/images/logo-usmptv-main.png" group-title="🔬 Ciencia & Cultura 🔭",San Martín de Porres Universidad 🇵🇪 (1280x720)
-https://streamusmptv.ddns.net/live/stream.m3u8
+https://stream.usmptvmedia.net.pe/hls/web_hls/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767648109382/b90c2a82637d_480_270.jpg" group-title="🔬 Ciencia & Cultura 🔭",San Martín de Porres Universidad 🇵🇪 (1920x1080)
 https://live-evg11.tv360.bitel.com.pe/bitel/usmp/playlist.m3u8
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FUSMP_WIN.png&auto=format&auto=compress&fit=max" group-title="🔬 Ciencia & Cultura 🔭",San Martín de Porres Universidad 🇵🇪 (1280x720)
@@ -1179,16 +1179,16 @@ https://cdnback6.win.cdn.moderntv.eu:7909/win/stream/USMP_HD/40-hls/live-media.m
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FUSMPTV.png&auto=format&auto=compress&fit=max" group-title="🔬 Ciencia & Cultura 🔭",San Martín de Porres Universidad 🇵🇪 (1280x720)
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/USMPTV/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DUSMPTV_stream_61&_cdn_session=4153315147&_cdn_token=887e197ba379412880e7133599265f2b7a65e883
 
-#EXTINF:    Iskhodnyy="✔️Диаспора✅"                  tvg-logo="https://dtv.pe/img/dtvlogo.png" group-title="🔬 Ciencia & Cultura 🔭",Diaspora 🇵🇪 (1280x720)
+#EXTINF:    Iskhodnyy="✔️Диаспора✅"                  tvg-logo="https://dtv.pe/img/dtvlogo.png" group-title="🔬 Ciencia & Cultura 🔭",Diaspora 🇵🇪 (1280x720) 🌙💤
 https://s1.tvdatta.com:3978/live/diasporatvlive.m3u8
 
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/08/01/07/1785542722791/c36919a12a29_480_270.png" group-title="🔬 Ciencia & Cultura 🔭",Planeta Historia 🇵🇪 (1920x1080)
-https://live-evg10.tv360.bitel.com.pe/bitel/planetahistoria/playlist.m3u8
+https://live-evg10.tv360.bitel.com.pe/bitel/planetahistoriaSRT-TRA/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FDISCOVERYCHANNEL.png&auto=format&auto=compress&fit=max" group-title="🔬 Ciencia & Cultura 🔭",Canal Descubridor 🇺🇸 (1280x720)
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/DISCOVERY/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DDISCOVERYCH_stream_hg&_cdn_session=4153315563&_cdn_token=205b23c0a88c01828a760549ea3c43bdb093b134
 
-#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FNATGEO.png&auto=format&auto=compress&fit=max" group-title="🔬 Ciencia & Cultura 🔭",Nacional Geografico 🇺🇸 (1280x720)
+#EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FNATGEO.png&auto=format&auto=compress&fit=max" group-title="🔬 Ciencia & Cultura 🔭",Geografico Nacional 🇺🇸 (1280x720)
 https://cdn5.eco.cdn.moderntv.eu/econocable/stream/NATGEO/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DNATGEO_stream_17&_cdn_session=4153317187&_cdn_token=a0a2dcb44826e50a5b012160e196de2330563a03
 
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FHistory_Channel.png&auto=format&auto=compress&fit=max" group-title="🔬 Ciencia & Cultura 🔭",Canal Historia 🇺🇸 (1280x720)
@@ -1217,7 +1217,7 @@ https://cdn4.eco.cdn.moderntv.eu/econocable/stream/DISCOVERYTHEATER/40-hls/live-
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/VENUS/20-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DVENUS_stream_o3&_cdn_session=4066298819&_cdn_token=3454e758a09690bc48c645ea7b8f87174ad697a2
 
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/08/01/07/1785542716473/f265f3903440_480_270.png" group-title="🔬 Ciencia & Cultura 🔭",Planeta Salvaje 🇺🇸
-https://cdn4.eco.cdn.moderntv.eu/econocable/stream/VENUS/20-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DVENUS_stream_o3&_cdn_session=4066298819&_cdn_token=3454e758a09690bc48c645ea7b8f87174ad697a2
+https://cdn5.eco.cdn.moderntv.eu/econocable/stream/PLAYBOY/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DPLAYBOY_stream_qg&_cdn_session=4066300275&_cdn_token=af75313f55fff962872e4767f6715337ca3f7952
 
 #EXTINF:    Iskhodnyy="✔️ТК✅"                  tvg-logo="https://yt3.googleusercontent.com/d1lMOILbNU6iqX_NNkLhR2ih_kXjXtAH-8JD7N1PWDLXCBJRHiu-H4ndswgew12T0SHFexWMaeE=s160-c-k-c0x00ffffff-no-rj" group-title="🔬 Ciencia & Cultura 🔭",13 Cultura 🇨🇱 (1920x1080)
 https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
@@ -1239,9 +1239,6 @@ http://190.181.61.93:8000/play/a00q/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ск✅"                  tvg-logo="https://d2pn8kiwq2w21t.cloudfront.net/original_images/e1a-SPHEREx_all_sky_stars_and_gas-dust.jpg" group-title="🔬 Ciencia & Cultura 🔭",Esfera Cosmos 🇧🇷 (1920x1080)
 https://stmv2.voxtvhd.com.br/xpherecosmos/xpherecosmos/playlist.m3u8
-
-#EXTINF:    Iskhodnyy="✔️сП✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mug73vcTl6mh8lbpTQw3YfXtVPCnvpKYI3II4OXN58AQo=s160-c-k-c0x00ffffff-no-rj" group-title="🔬 Ciencia & Cultura 🔭",Esfera Aventuras 🇧🇷 (1920x1080)
-https://stmv3.voxtvhd.com.br/aventurastv/aventurastv/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Культура✅"                  tvg-logo="https://yt3.googleusercontent.com/wJO29Abh-Qa99bhIN2BIh-aJ85zO2BZFBUOTxAJ7K5VdaJd1rEHVm2naQPKeoZkspRkMfyIeCT8=s160-c-k-c0x00ffffff-no-rj" group-title="🔬 Ciencia & Cultura 🔭",Cultura en Linea 🇨🇱 (1280x720) 🌙💤
 https://streaming.bitsur.cl:3399/live/vdo532live.m3u8
