@@ -582,7 +582,7 @@ https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd
 #EXTINF:    Iskhodnyy="✔️Теле13✅"                  tvg-logo="https://yt3.googleusercontent.com/QlXT9eo7ws4PZlMGvCRf1h3wU7-lPw1nIgJ3IFDpsdR_IDM3F9mYuzusaalNVDdylnVZzMhAUnk=s160-c-k-c0x00ffffff-no-rj" group-title="📰🌐 Noticias del Mundo 🚨",Tele 13 🇨🇱 (1280x720)
 https://redirector.dps.live/hls/t13/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="❓❔"                  tvg-logo="https://yt3.googleusercontent.com/htkscWIOrPdUqfKOaPPjB4keqvFXhpF9-ETdbfGGdkEiQJZV_QGyVPQM9sLjMC8XW8dlNsoTPs0=s160-c-k-c0x00ffffff-no-rj" group-title="📰🌐 Noticias del Mundo 🚨",Mega Noticias Ahora 🇨🇱 (1920x1080)
+#EXTINF:    Iskhodnyy="❓МНС❔"                  tvg-logo="https://yt3.googleusercontent.com/htkscWIOrPdUqfKOaPPjB4keqvFXhpF9-ETdbfGGdkEiQJZV_QGyVPQM9sLjMC8XW8dlNsoTPs0=s160-c-k-c0x00ffffff-no-rj" group-title="📰🌐 Noticias del Mundo 🚨",Mega Noticias Ahora 🇨🇱 (1920x1080)
 http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Долг✅"                  tvg-logo="https://pxcdn.eldeber.com.bo/eldeber/unico/1790948264790.png" group-title="📰🌐 Noticias del Mundo 🚨",El Deber 🇧🇴 (1920x1080)
@@ -1025,20 +1025,20 @@ https://dh732bpen9wqx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 #EXTINF:    Iskhodnyy="✔️Ретроспектива✅"                  tvg-logo="https://tvomix.com/Logos/FlashBackMix.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Retrospectiva Mix 🇦🇷 (1280x720)
 https://cloud.tvomix.com/FLASHBACKMIX/tracks-v1a1/mono.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Nostalgia 🇨🇴 (1920x1080)
+#EXTINF:    Iskhodnyy="❓Ностальгия❔"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Nostalgia 🇨🇴 (1920x1080)
 http://38.134.250.110:8000/play/a01q/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Nostalgia 🇨🇴 (1920x1080)
+#EXTINF:    Iskhodnyy="❓Ностальгия❔"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Nostalgia 🇨🇴 (1920x1080)
 http://181.78.211.244:8005/play/a06y/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Nostalgia 🇨🇴 (1920x1080)
+#EXTINF:    Iskhodnyy="❓Ностальгия❔"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mrOD2yU_j2TPTPfzAxHty9WjyoNh2GiNDQSmeOYQk_Xw=s72-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Nostalgia 🇨🇴 (1920x1080)
 http://190.124.20.69/TeleNostalgia/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️КР✅"                  tvg-logo="https://yt3.googleusercontent.com/Muwe-3ZZkgU-3gkQ01ExuTMczb48aBG4MEqGDWhEVtcDqtQky2qD8czQYf3f00qshpUFGCaUvjI=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Club Retro 🇦🇷 (1280x720) XYZ
 https://video03.logicahost.com.br/retroclub02/retroclub02/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://retromusica.cl/rm.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Retro Musica 🇨🇱 (640x368)
+#EXTINF:    Iskhodnyy="✔️РM✅"                  tvg-logo="https://retromusica.cl/rm.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Retro Musica 🇨🇱 (640x368)
 https://vdochile.com:3864/stream/play.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/7PyAg-CIJTjs29VYj7FXIabBnO8k3mups32PZhCS8D4h1jprrvl79AmxBIwDhUicRWwoyR77=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Radiola 🇨🇴 (720x480)
+#EXTINF:    Iskhodnyy="❓Радиола❔"                  tvg-logo="https://yt3.googleusercontent.com/7PyAg-CIJTjs29VYj7FXIabBnO8k3mups32PZhCS8D4h1jprrvl79AmxBIwDhUicRWwoyR77=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Radiola 🇨🇴 (720x480)
 http://158.172.217.18:8000/play/a01k/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ЮжнаяКорея✅"                  tvg-logo="https://tvomix.com/Logos/Kpopmix.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",K Pop Mix 🇦🇷 (1280x720)
@@ -1047,7 +1047,7 @@ https://cloud.tvomix.com/KPOPMIX/tracks-v1a1/mono.m3u8
 #EXTINF:    Iskhodnyy="✔️ВП✅"                  tvg-logo="https://yt3.googleusercontent.com/sNDNiX3TszpV_w-z-DTAQcxTmeqJOeHWe8GfqVosRkAfAv6gbffagSgvcsXsi9rEmhM2ji9urTo=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Vevo 🇺🇸 Pop (1920x1080)
 https://d3e0llp20n59j5.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fs5u02h1uaofy/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://pbs.twimg.com/profile_images/1912286446334935041/m37PJFCp.jpg" group-title="🎧 Melodiya Hispaniarra 🌍🔊",13 Festival 🇨🇱 (1920x1080)
+#EXTINF:    Iskhodnyy="✔️13Фестиваль✅"                  tvg-logo="https://pbs.twimg.com/profile_images/1912286446334935041/m37PJFCp.jpg" group-title="🎧 Melodiya Hispaniarra 🌍🔊",13 Festival 🇨🇱 (1920x1080)
 https://origin.dpsgo.com/ssai/event/Nftd0fM2SXasfDlRphvUsg/master.m3u8
 
 #EXTINF:    Iskhodnyy="✔️К&П95.9ЧМ✅"                  tvg-logo="https://play-lh.googleusercontent.com/mXdm3GYQUIXvfeX_FXGChH1AJiboPCmgqAiAv2vg_5AyqpXBf4PTksZsHKYABUSIhZ1H4wHC0zR3aDwwDtjnXNk=w240-h480-rw" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Rock & Pop 95.9 FM 🇦🇷 (1920x1080)
@@ -1059,21 +1059,19 @@ https://mdstrm.com/live-stream-playlist/68b74fd1d6512526f1f7c75a.m3u8
 #EXTINF:    Iskhodnyy="✔️Солнце✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kIlYLIKHxmz4mVNwOD-zBpoWW96Li3if1dbY2cxPkXBpw=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Sol 🇪🇸 (1280x720)
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://popworld.tv/wp-content/uploads/2024/11/cropped-512x512-transparent.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Mundo POP 🇪🇸 (1280x720)
+#EXTINF:    Iskhodnyy="✔️МPOP✅"                  tvg-logo="https://popworld.tv/wp-content/uploads/2024/11/cropped-512x512-transparent.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Mundo POP 🇪🇸 (1280x720)
 https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.dancefm.cl/wp-content/uploads/2022/10/Recurso-3@300x-2048x695.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Bailar Frecuencia Modulada 🇨🇱 (1280x720)
+#EXTINF:    Iskhodnyy="✔️ТанецЧМ✅"                  tvg-logo="https://www.dancefm.cl/wp-content/uploads/2022/10/Recurso-3@300x-2048x695.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Bailar Frecuencia Modulada 🇨🇱 (1280x720)
 https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://masmusica.fm/wp-content/uploads/2021/06/logommusica.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",+ Música Frecuencia Modulada 🇨🇴 (1280x720)
+#EXTINF:    Iskhodnyy="✔️+МузыкаЧМ✅"                  tvg-logo="https://masmusica.fm/wp-content/uploads/2021/06/logommusica.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",+ Música Frecuencia Modulada 🇨🇴 (1280x720)
 https://movil.ejeserver.com/live/masmusica.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://play-lh.googleusercontent.com/gW3R4Yz02yenpjxwvH2Lll11hLlOVoMsKrhiYvZreG2G9R-9t3U5dHpILVMil_3ZGC-UHW_x7Y1Op2SpqvxOSMc=w240-h480-rw" group-title="🎧 Melodiya Hispaniarra 🌍🔊",+ Música Frecuencia Modulada 🇨🇴 (1280x720)
+#EXTINF:    Iskhodnyy="✔️+МузыкаЧМ✅"                  tvg-logo="https://play-lh.googleusercontent.com/gW3R4Yz02yenpjxwvH2Lll11hLlOVoMsKrhiYvZreG2G9R-9t3U5dHpILVMil_3ZGC-UHW_x7Y1Op2SpqvxOSMc=w240-h480-rw" group-title="🎧 Melodiya Hispaniarra 🌍🔊",+ Música Frecuencia Modulada 🇨🇴 (1280x720)
 https://video.ejeserver.com/live/masmusica.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.spektratv.com/img/logo_intro.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Spektra 🇪🇸 (1280x720)
+#EXTINF:    Iskhodnyy="✔️Спектра✅"                  tvg-logo="https://www.spektratv.com/img/logo_intro.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Spektra 🇪🇸 (1280x720)
 https://cloudvideo.servers10.com:8081/8026/index.m3u8
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://spektrafm.es/wp-content/themes/spektra-custom/assets/img/logo-spektra.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Spektra 🇪🇸 (1280x720)
-https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ДЧМ95.9✅"                  tvg-logo="https://yt3.googleusercontent.com/_HVpT8u6iWhd4M4ZoEr2DpgRnzLw5dFhPSOWUxotz3UY59fcvlufbIajvVzIMbrwPF-npWmP=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Mas FM 95.9 🇦🇷 (1920x1080)
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
@@ -1081,7 +1079,7 @@ https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 #EXTINF:    Iskhodnyy="✔️ВОКС✅"                  tvg-logo="https://woxtv.net/wp-content/uploads/2026/06/cropped-wox-3d-logo-cabecera-112x48.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",WOX 🇦🇷 (1920x1080)
 https://tuvideoonline.com.ar:3332/live/xlevelmedialive.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://css2.rtve.es/css/rtve.2015.radio/cadenas/radio3/i/logo.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Radio 3 🇪🇸 (1280x720)
+#EXTINF:    Iskhodnyy="✔️Радио3✅"                  tvg-logo="https://css2.rtve.es/css/rtve.2015.radio/cadenas/radio3/i/logo.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Radio 3 🇪🇸 (1280x720)
 https://rtvelivestream.rtve.es/rtvesec/rne/rne3_main.m3u8
 
 #EXTINF:    Iskhodnyy="✔️СезонСорок✅"                  tvg-logo="https://grupovierci.brightspotcdn.com/dims4/default/853d5fc/2147483647/strip/true/crop/994x472+0+0/resize/400x190!/quality/90/?url=https%3A%2F%2Fk2-prod-grupo-vierci.s3.us-east-1.amazonaws.com%2Fbrightspot%2F66%2Fbd%2F3159d2b245dbb75fe3c0aad32eac%2Flogo-e40-2026.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Estacion 40 🇵🇾 (1920x1080) E40
@@ -1101,18 +1099,16 @@ https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8
 #EXTINF:    Iskhodnyy="✔️ИФ✅"                  tvg-logo="https://yt3.googleusercontent.com/x4c05Vk5AQEyXj8VobZ5a4LGZ-XRvLGgG76WlvtOFYEb9vjURFw0UzFEFzPMfWeLuYpiHSBYHw=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Hispaniarra 🌍🔊",Jugar Farra 🇵🇾 (426x238)
 https://stream.farra.com.py/live/farra_low.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://www.latop.hn/wp-content/uploads/2021/02/latop-tgu-200x138-1.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",La Top 107.7 🇭🇳 (1920x1080)
+#EXTINF:    Iskhodnyy="✔️ОВ107.7✅"                  tvg-logo="https://www.latop.hn/wp-content/uploads/2021/02/latop-tgu-200x138-1.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",La Top 107.7 🇭🇳 (1920x1080)
 https://59d39900ebfb8.streamlock.net/top107/top107/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://d32139y4w3ahij.cloudfront.net/wp-content/uploads/2021/02/LA-TOP-102.9.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",La Top 102.9 🇭🇳 (1280x720)
+#EXTINF:    Iskhodnyy="✔️ОВ102.9✅"                  tvg-logo="https://d32139y4w3ahij.cloudfront.net/wp-content/uploads/2021/02/LA-TOP-102.9.png" group-title="🎧 Melodiya Hispaniarra 🌍🔊",La Top 102.9 🇭🇳 (1280x720)
 https://59d39900ebfb8.streamlock.net/top102/top102/playlist.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
 #EXTINF:    Iskhodnyy="✔️Ретро✅"                  tvg-logo="https://play-lh.googleusercontent.com/fSVDUWdsTrqSdwC8NIXmDmxCkuZbvsrChC6zosvbWvrjptNY15_9jcVPSIgEvDLr0i9cHMw9dx0Rlkz_q90gDw=w240-h480-rw" group-title="🎧 Melodiya Mundua 🌐🔊",Retro 🇨🇿 (1280x720)
-https://newstream.mediawork.cz/retrotv/smil:retrotv_new.smil/chunklist_w860415805_b3256000.m3u8
-#EXTINF:    Iskhodnyy="✔️Ретро✅"                  tvg-logo="https://play-lh.googleusercontent.com/fSVDUWdsTrqSdwC8NIXmDmxCkuZbvsrChC6zosvbWvrjptNY15_9jcVPSIgEvDLr0i9cHMw9dx0Rlkz_q90gDw=w240-h480-rw" group-title="🎧 Melodiya Mundua 🌐🔊",Retro 🇨🇿 (1280x720)
-https://newstream.mediawork.cz/retrotv/smil:retrotv_new.smil/chunklist_w1512045336_b3256000.m3u8
+https://newstream.mediawork.cz/retrotv/smil:retrotv_new.smil/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️КЧМ✅"                  tvg-logo="https://play-lh.googleusercontent.com/XHmSklEPpVddQuU2ug90UDIwZjiuf-DAHwKzl93PEh1IHEn855sjzHvAdfBJy3T7U4OXn10npBhMNM8ZZ7D98w=w240-h480-rw" group-title="🎧 Melodiya Mundua 🌐🔊",Rock FM 🇷🇴 (1280x720)
 https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb_output_0.m3u8
@@ -1121,16 +1117,16 @@ https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb_output_0.
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Может✅"                  tvg-logo="https://cdn.powergroup.com.tr/image/500x500/powerapp/channels/v3/logo_44.png?v=1" group-title="🎧 Melodiya Mundua 🌐🔊",Poder 🇹🇷 (1920x1080)
-https://livetv.powerapp.com.tr/powerTV/powerhd.smil/chunklist_b7596000_sltur.m3u8
+https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ЧОЧМ✅"                  tvg-logo="https://www.numberone.com.tr/wp-content/uploads/2021/10/yeni-logonr1.png" group-title="🎧 Melodiya Mundua 🌐🔊",Numero 1 Fm 🇹🇷 (1280x720)
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8
-#EXTINF:    Iskhodnyy="✔️ЧОЧМ✅"                  tvg-logo="https://www.numberone.com.tr/wp-content/uploads/2021/10/yeni-logonr1.png" group-title="🎧 Melodiya Mundua 🌐🔊",Numero 1 Fm 🇹🇷 (1280x720)
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/chunklist_b400000.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ТРТМ✅"                  tvg-logo="https://yt3.googleusercontent.com/g5vX561pekzstEWs_0cYHyk5Fv1mb3PkF4-0jBGfYk5GGi6ZP81ewSd1WQOcLCxiULD2OIpVVw=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",TRT Muzik 🇹🇷 (1920x1080)
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 
+#EXTINF:    Iskhodnyy="✔️538✅"                  tvg-logo="https://yt3.googleusercontent.com/l41Q-378kuzW5f55NNRxt043d-jpKyuS2iwW8zdA-RzUg4jLiyB1n6bALPaKLKmJbD0vHnvA=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",538 🇳🇱 (1920x1080)
+https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index.m3u8
 #EXTINF:    Iskhodnyy="✔️538✅"                  tvg-logo="https://yt3.googleusercontent.com/l41Q-378kuzW5f55NNRxt043d-jpKyuS2iwW8zdA-RzUg4jLiyB1n6bALPaKLKmJbD0vHnvA=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",538 🇳🇱 (1920x1080)
 https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index_5.m3u8
 
@@ -1138,15 +1134,15 @@ https://radio538.prd1.talpatvcdn.nl/22e9bbf9616547d7bc162c993009c533/index_5.m3u
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131_output_0.m3u8
 
 #EXTINF:    Iskhodnyy="✔️АДБ✅"                  tvg-logo="https://www.vibee.tv/wp-content/uploads/2025/06/viib-v2beat-logo-neon-1280-x-720.jpg" group-title="🎧 Melodiya Mundua 🌐🔊",Vibracion para el ritmo 🇧🇬 (1280x720)
-https://abr.de1se01.v2beat.live/live/live6/chunks.m3u8
+https://abr.de1se01.v2beat.live/live/live6/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ЧВ✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mkeVSbgeBIWUOlB_Pfzv09bFNXYy6WFgsq_ZB26injYQ=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",Para Divertirse 🇵🇱 (1024x576)
-https://stream.4fun.tv:8888/hls/4f_high/index.m3u8
+https://stream.4fun.tv:8888/hd/4fun_hd_high.m3u8
 #EXTINF:    Iskhodnyy="✔️ЧВ✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mkeVSbgeBIWUOlB_Pfzv09bFNXYy6WFgsq_ZB26injYQ=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",Para Divertirse 🇵🇱 (512x288)
-https://stream.4fun.tv:8888/hls/4f_low/index.m3u8
+https://stream.4fun.tv:8888/hd/4fun_hd_low.m3u8
 
 #EXTINF:    Iskhodnyy="✔️КУ✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lgpjt4XY-iPt3cTTbRDYl0xg7rp8sKBJSUgr9jAN5EaSQ=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",Krone HIT 🇦🇹 (1920x1080)
-https://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
+https://bitcdn-kronehit.bitmovin.com/v2/hls/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ПЗ✅"                  tvg-logo="https://play-lh.googleusercontent.com/hgqxVvDATj4pQVigg1pdRTe0l2rrSuQnSUu8sZaiac2FtZFyagxZ71NK7sZk5x-PC6Nm9xuwGV1B1UWU_oI7BQ=w240-h480-rw" group-title="🎧 Melodiya Mundua 🌐🔊",Ocko Estrella 🇨🇿 (960x540)
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
@@ -1155,7 +1151,7 @@ https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_hq.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ЧХРК✅"                  tvg-logo="https://www.radiocontact.be/app/themes/radiocontact-new/static/assets/images/logo.png" group-title="🎧 Melodiya Mundua 🌐🔊",Sientete Bien 🇧🇪 (1920x1080) Radio Contacto
-https://live-radiocontact.digiteka.com/1564284079/tracks-v1a1/mono.ts.m3u8
+https://live-radiocontact.digiteka.com/1564284079/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️RVT✅"                  tvg-logo="https://yt3.googleusercontent.com/kDR4lHBgmyIK3ZdMAX3KI8kXZQtCZ3vByjINyohforuBFZaRlr_kAPJa1wQN6hG4dDAL3K09=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",Brit Asia 🇬🇧 (1920x1080)
 https://hls.autopo.st/hls/britasiatv/index.m3u8
@@ -1164,23 +1160,18 @@ https://hls.autopo.st/hls/britasiatv/index.m3u8
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/6a7dff021a805_33669365_2608130529_5.m3u8
 
 #EXTINF:    Iskhodnyy="✔️КМ✅"                  tvg-logo="https://yt3.googleusercontent.com/K8bZftUR-Oz-_BA5mig2dAm9KxPkRpYEYXZrG-RF4mhIJOD49LLYxTz8RkZ62WjxSV0EmQi1=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",Musica de Oxigeno 🇷🇺 (1280x720)
+https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
+#EXTINF:    Iskhodnyy="✔️КМ✅"                  tvg-logo="https://yt3.googleusercontent.com/K8bZftUR-Oz-_BA5mig2dAm9KxPkRpYEYXZrG-RF4mhIJOD49LLYxTz8RkZ62WjxSV0EmQi1=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",Musica de Oxigeno 🇷🇺 (1280x720)
 https://oxygenmusic.hu:2443/hls/oxygenmusic_2200.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ЧОЧМР✅"                  tvg-logo="https://www.numberone.com.tr/wp-content/uploads/2021/10/yeni-logonr1.png" group-title="🎧 Melodiya Mundua 🌐🔊",Numero 1 Rap 🇹🇷 (1280x720)
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/chunklist_b400000.m3u8
-
-#EXTINF:    Iskhodnyy="✔️ТИК✅"              tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lKY2touV1cuZEx9e5dJbmCbVfr0AbyfJbNZj7XnrNQfA=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",Idolos de Tokio 🇯🇵 (1920x1080)
-https://newidco-newkid-1-eu.xiaomi.wurl.tv/4300.m3u8
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ТТ✅"                  tvg-logo="https://balleballe.tv/wp-content/uploads/2019/07/logo-e1568618159543.png" group-title="🎧 Melodiya Mundua 🌐🔊",Baile Baile 🇮🇳 (1920x1080)
-https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.m3u8
-#EXTINF:    Iskhodnyy="✔️ММ✅"                  tvg-logo="https://balleballe.tv/wp-content/uploads/2019/07/logo-e1568618159543.png" group-title="🎧 Melodiya Mundua 🌐🔊",Baile Baile 🇮🇳 (1920x1080)
-https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.ts.m3u8
+https://mcncdndigital.com/balleballetv/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Музангала✅"                  tvg-logo="https://muzangala.tv/wp-content/uploads/2022/08/LOGO_MUZANGALA_TV_.png" group-title="🎧 Melodiya Mundua 🌐🔊",Muzangala 🇦🇴 (1920x1080)
-https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/chunklist_w223938361.m3u8
-#EXTINF:    Iskhodnyy="✔️Музангала✅"                  tvg-logo="https://muzangala.tv/wp-content/uploads/2022/08/LOGO_MUZANGALA_TV_.png" group-title="🎧 Melodiya Mundua 🌐🔊",Muzangala 🇦🇴 (1920x1080)
-https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/chunklist_w1890938145.m3u8
+https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️АМ✅"                  tvg-logo="https://yt3.googleusercontent.com/OKgYTAsf-t8jCbaeMo6JzCXQLeiSDe9VJvt0r-hlNPDMciGIdusMnPZClIl0UO3zPm4iJ0VXig=s160-c-k-c0x00ffffff-no-rj" group-title="🎧 Melodiya Mundua 🌐🔊",A Muscica 🇳🇬 (854x480)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_021/Stream/playlist.m3u8
@@ -1261,7 +1252,7 @@ https://stmv2.voxtvhd.com.br/xpherecosmos/xpherecosmos/playlist.m3u8
 #EXTINF:    Iskhodnyy="✔️сП✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mug73vcTl6mh8lbpTQw3YfXtVPCnvpKYI3II4OXN58AQo=s160-c-k-c0x00ffffff-no-rj" group-title="🔬 Ciencia & Cultura 🔭",Esfera Aventuras 🇧🇷 (1920x1080)
 https://stmv3.voxtvhd.com.br/aventurastv/aventurastv/playlist.m3u8
 
-#EXTINF:    Iskhodnyy="✔️АБК✅"                  tvg-logo="https://www.abe.bo/wp-content/uploads/2020/03/logoABE.png" group-title="🔬 Ciencia & Cultura 🔭",Agencia Boliviana Espacial 🇧🇴 (1280x720)
+#EXTINF:    Iskhodnyy="❓АБК❔"                  tvg-logo="https://www.abe.bo/wp-content/uploads/2020/03/logoABE.png" group-title="🔬 Ciencia & Cultura 🔭",Agencia Boliviana Espacial 🇧🇴 (1280x720)
 http://190.181.61.93:8000/play/a00q/index.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
@@ -1275,7 +1266,7 @@ https://live-evg8.tv360.bitel.com.pe/bitel/tvempresaSRT/playlist.m3u8
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/TVEMPRESA/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DTVEMPRESA_stream_yi&_cdn_session=4153359187&_cdn_token=1a8d0b0ec1f20fa6f2466a3e30f2a24fcb187354
 
 #EXTINF:    Iskhodnyy="✔️ХЦ✅"                  tvg-logo="https://ondadigitaltv.com/wp-content/uploads/2024/11/cropped-LOGO-ODTV-150x150.png" group-title="📈 Negocios y Emprendimiento 🚀",Onda Digital 🇵🇪 (1920x1080)
-https://live.ondadigitaltv.com/ODTV/tracks-a1v1/index.m3u8
+https://live.ondadigitaltv.com/ODTV/index.m3u8
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FODVT.png&auto=format&auto=compress&fit=max" group-title="📈 Negocios y Emprendimiento 🚀",Onda Digital 🇵🇪 (720x576)
 https://cdnback3.win.cdn.moderntv.eu:7909/win/stream/Onda_digital/10-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DOnda_digital_stream_ps&_cdn_session=7202830083&_cdn_token=6b13ec7fbf84b85c2c9e9d464536dda7a0827e7d
 
@@ -1292,7 +1283,7 @@ https://streaming013.gestec-video.com/hls/negociostv.m3u8
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Тевекс✅"                  tvg-logo="https://tevex.cl/brand/tevex-logo.png" group-title="📈 Negocios y Emprendimiento 🚀",Tevex 🇨🇱 (1920x1080)
-https://v2.tustreaming.cl/tevex/tracks-v1a1/mono.ts.m3u8
+https://v2.tustreaming.cl/tevex/index.m3u8
 #EXTINF:    Iskhodnyy="✔️Тевекс✅"                  tvg-logo="https://yt3.googleusercontent.com/cQnfvzNtGoY5lBZgQx6MGBeipba0diW8Sq07BKnhfaTu9Tsry9vl324wMJ4hohV03FXqQwFojg=s160-c-k-c0x00ffffff-no-rj" group-title="📈 Negocios y Emprendimiento 🚀",Tevex 🇨🇱 (1280x720)
 https://v4.tustreaming.cl/tevexinter/index.m3u8
 
@@ -1305,13 +1296,13 @@ https://master.tucableip.com/redtvshop/index.m3u8
 #EXTINF:    Iskhodnyy="✔️Зурак✅"                  tvg-logo="https://play-lh.googleusercontent.com/jLu43GbScLjwS1-eCuDK6yv7viXd3A1NxjsUf2Lm5dyL_4XoForeaSgW0nwEj2O8067toP47ivexrS51nJyV=w240-h480-rw" group-title="📈 Negocios y Emprendimiento 🚀",Zuraca 🇧🇴 (1280x720)
 https://tv3.bitstreaming.net:3680/live/zuracatvlive.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/wJO29Abh-Qa99bhIN2BIh-aJ85zO2BZFBUOTxAJ7K5VdaJd1rEHVm2naQPKeoZkspRkMfyIeCT8=s160-c-k-c0x00ffffff-no-rj" group-title="📈 Negocios y Emprendimiento 🚀",Cultura en Linea 🇨🇱 (1280x720)
+#EXTINF:    Iskhodnyy="✔️Культура✅"                  tvg-logo="https://yt3.googleusercontent.com/wJO29Abh-Qa99bhIN2BIh-aJ85zO2BZFBUOTxAJ7K5VdaJd1rEHVm2naQPKeoZkspRkMfyIeCT8=s160-c-k-c0x00ffffff-no-rj" group-title="📈 Negocios y Emprendimiento 🚀",Cultura en Linea 🇨🇱 (1280x720)
 https://streaming.bitsur.cl:3399/live/vdo532live.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/4M3DWBlAqiBfNaW_sB2VDacmK6Qhm4nS0b63Y2_Yjg6cWySJNv9hb415trH3r5EywB-DbKZFsg=s72-c-k-c0x00ffffff-no-rj" group-title="📈 Negocios y Emprendimiento 🚀",Zoom 🇨🇴 (720x480)
+#EXTINF:    Iskhodnyy="❓Зум❔"                  tvg-logo="https://yt3.googleusercontent.com/4M3DWBlAqiBfNaW_sB2VDacmK6Qhm4nS0b63Y2_Yjg6cWySJNv9hb415trH3r5EywB-DbKZFsg=s72-c-k-c0x00ffffff-no-rj" group-title="📈 Negocios y Emprendimiento 🚀",Zoom 🇨🇴 (720x480)
 http://138.121.15.230:9002/ZOOM/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://yt3.googleusercontent.com/9QPma8KxKUr0L6JcfMkcbqVlycZ7dKD4gw2X3XqK6fXGd5-Z2oVZOlImzBSQMkdw3A2NHxa_dhI=s160-c-k-c0x00ffffff-no-rj" group-title="📈 Negocios y Emprendimiento 🚀",Colombeia 🇻🇪 (720x480)
+#EXTINF:    Iskhodnyy="❓Колумбия❔"                  tvg-logo="https://yt3.googleusercontent.com/9QPma8KxKUr0L6JcfMkcbqVlycZ7dKD4gw2X3XqK6fXGd5-Z2oVZOlImzBSQMkdw3A2NHxa_dhI=s160-c-k-c0x00ffffff-no-rj" group-title="📈 Negocios y Emprendimiento 🚀",Colombeia 🇻🇪 (720x480)
 http://200.59.191.177:8000/play/a0la/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️✅"                  tvg-logo="https://canaldiplomatico.com/logo-w.png" group-title="📈 Negocios y Emprendimiento 🚀",Diplomatico 🇻🇪 (1920x1080)
@@ -1325,7 +1316,7 @@ https://cdnmain4.win.cdn.moderntv.eu:7909/win/stream/Rumbo_minero/40-hls/live-me
 https://live-evg8.tv360.bitel.com.pe/bitel/minero/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Агро✅"                  tvg-logo="https://www.teleagrotv.com/imgs/teleagrotv.png" group-title="🚜 Campo & Minería 💎",Agro 🇵🇪 (1280x720)
-https://play.agenciastreaming.com:8081/agrotv/tracks-v1a1/mono.m3u8
+https://play.agenciastreaming.com:8081/agrotv/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767643749223/9f3126636484_480_270.png" group-title="🚜 Campo & Minería 💎",Agro 🇵🇪 (1280x720)
 https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FAGROTV.png&auto=format&auto=compress&fit=max" group-title="🚜 Campo & Minería 💎",Agro 🇵🇪 (1024X576)
@@ -1336,19 +1327,19 @@ https://stv2.boliviaplay.com.bo/hls/stream.m3u8
 #EXTINF:    Iskhodnyy="✔️ПГд✅"                  tvg-logo="https://play-lh.googleusercontent.com/d6Y5Mar32Y-w3H-lEgxaMmn6OjyZOe_REMf0UgO0W7P0FejpBwvNqPVkTJb2Ky_K0Wts4pDz94RXPmmArHZUMA=s48-rw" group-title="🚜 Campo & Minería 💎",Agenda Minera 5.2 🇧🇴 (1280x720)
 https://stv2.boliviaplay.com.bo/hls/0/stream.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Агро✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_ki_TQfFg17uhk_cwaP9noSTtT-QBmXkvZLgJM-VPgHYUY=s72-c-k-c0x00ffffff-no-rj" group-title="🚜 Campo & Minería 💎",Agro 🇨🇴 (1920x1080)
+#EXTINF:    Iskhodnyy="❓Агро❔"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_ki_TQfFg17uhk_cwaP9noSTtT-QBmXkvZLgJM-VPgHYUY=s72-c-k-c0x00ffffff-no-rj" group-title="🚜 Campo & Minería 💎",Agro 🇨🇴 (1920x1080)
 http://181.78.211.244:8005/play/a06z/index.m3u8
 
-#EXTINF:    Iskhodnyy="✔️Кофе✅"                  tvg-logo="https://yt3.googleusercontent.com/wfaA50fbYpqFTmI_BjNLFmpbXKP_vZp4QP9g1C21-k-wALOLIq1SCzz6Dts9sWYZDu2t_sGT-w=s160-c-k-c0x00ffffff-no-rj" group-title="🚜 Campo & Minería 💎",Café 🇨🇴 (720x480)
+#EXTINF:    Iskhodnyy="❓Кофе❔"                  tvg-logo="https://yt3.googleusercontent.com/wfaA50fbYpqFTmI_BjNLFmpbXKP_vZp4QP9g1C21-k-wALOLIq1SCzz6Dts9sWYZDu2t_sGT-w=s160-c-k-c0x00ffffff-no-rj" group-title="🚜 Campo & Minería 💎",Café 🇨🇴 (720x480)
 http://138.121.15.230:9002/TELECAFE/index.m3u8
-#EXTINF:    Iskhodnyy="✔️Кофе✅"                  tvg-logo="https://telecafe.gov.co/wp-content/uploads/2022/12/logo-telecafe.png" group-title="🚜 Campo & Minería 💎",Café 🇨🇴 (720x480)
+#EXTINF:    Iskhodnyy="❓Кофе❔"                  tvg-logo="https://telecafe.gov.co/wp-content/uploads/2022/12/logo-telecafe.png" group-title="🚜 Campo & Minería 💎",Café 🇨🇴 (720x480)
 http://181.78.16.156:18000/play/a0dt
-#EXTINF:    Iskhodnyy="✔️Кофе✅"                  tvg-logo="https://yt3.googleusercontent.com/wfaA50fbYpqFTmI_BjNLFmpbXKP_vZp4QP9g1C21-k-wALOLIq1SCzz6Dts9sWYZDu2t_sGT-w=s160-c-k-c0x00ffffff-no-rj" group-title="🚜 Campo & Minería 💎",Café 🇨🇴 (720x480)
+#EXTINF:    Iskhodnyy="❓Кофе❔"                  tvg-logo="https://yt3.googleusercontent.com/wfaA50fbYpqFTmI_BjNLFmpbXKP_vZp4QP9g1C21-k-wALOLIq1SCzz6Dts9sWYZDu2t_sGT-w=s160-c-k-c0x00ffffff-no-rj" group-title="🚜 Campo & Minería 💎",Café 🇨🇴 (720x480)
 http://181.78.82.130:8000/play/a0rv/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️ОМПП✅"                  tvg-logo="https://elmundodelcampo.tv/wp-content/uploads/2026/03/Sobrero-Blanco.png" group-title="🚜 Campo & Minería 💎",El Mundo Del Campo 🇨🇴 (1280x720)
 https://movil.ejeserver.com/live/elmundodelcampo.m3u8
-#EXTINF:    Iskhodnyy="✔️ОМПП✅"                  tvg-logo="https://ycard.co/uploads/profile/thumb/0b456c9289b50e34b4b2089faa8afae7.png" group-title="🚜 Campo & Minería 💎",El Mundo Del Campo 🇨🇴 (1280x720)
+#EXTINF:    Iskhodnyy="❓ОМПП❔"                  tvg-logo="https://ycard.co/uploads/profile/thumb/0b456c9289b50e34b4b2089faa8afae7.png" group-title="🚜 Campo & Minería 💎",El Mundo Del Campo 🇨🇴 (1280x720)
 http://181.78.21.38:8000/play/a040/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️АСКП✅"                  tvg-logo="https://unamiradaalcampo.com/wp-content/uploads/2021/10/cropped-LOGO-CANAL-UMC-BLANCO-6-226x122.png" group-title="🚜 Campo & Minería 💎",Una Mirada al Campo 🇨🇴 (1280x720)
@@ -1361,9 +1352,9 @@ https://v2.tustreaming.cl/catvlive/index.m3u8
 https://5f700d5b2c46f.streamlock.net/chacratv/chacratv/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Продуктивный✅"                  tvg-logo="https://productiva.tv/wp-content/uploads/2022/02/ptv.png" group-title="🚜 Campo & Minería 💎",Productiva 🇵🇾 (1280x720)
-https://tigocloudgen.desdeparaguay.net/productivatv/productivatv_alta/playlist.m3u8?admin=nacion
+https://tigocloudgen.desdeparaguay.net/productivatv/productivatv_alta/playlist.m3u8
 #EXTINF:    Iskhodnyy="✔️Продуктивный✅"                  tvg-logo="https://yt3.googleusercontent.com/F-Jg00o135I8WgDtp45fs0Mkv_ysMpx4_pm8fWUkk2ZnZ78u4hV4vOgnEN-XyllnZTnIaatQHQ=s160-c-k-c0x00ffffff-no-rj" group-title="🚜 Campo & Minería 💎",Productiva 🇵🇾 (1280x720)
-https://copacoradios.desdeparaguay.net/productivatv/productivatv_alta/playlist.m3u8?admin=nacion
+https://copacoradios.desdeparaguay.net/productivatv/productivatv_alta/playlist.m3u8
 
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
@@ -1972,7 +1963,7 @@ https://cdnback5.win.cdn.moderntv.eu:7909/win/stream/USA/40-hls/live-media.m3u8?
 #EXTINF:    Iskhodnyy="✔️ЛК✅"                  tvg-logo="https://assets.rudo.video/assets/latina/live/logoApi_41f7da8c23667b5df6d91c67782924e81757541245.png" group-title="📹📷 MultiVersos Seriales 🎥📽️",Latina Clasicos 🇵🇪 (1920x1080)
 https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
 #EXTINF:    Iskhodnyy="✔️ЛК✅"                  tvg-logo="https://assets.rudo.video/assets/latina/live/logoApi_41f7da8c23667b5df6d91c67782924e81757541245.png" group-title="📹📷 MultiVersos Seriales 🎥📽️",Latina Clasicos 🇵🇪 (1920x1080)
-https://jireh-6-hls-video-us-isp.dps.live/hls-video/plus226/latina2/latina2.smil/latina2/livestream0/chunks.m3u8
+https://jireh-6-hls-video-us-isp.dps.live/hls-video/plus226/latina2/latina2.smil/latina2/livestream0/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FDISTRITOCOMEDIA.png&auto=format&auto=compress&fit=max" group-title="📹📷 MultiVersos Seriales 🎥📽️",Distrito Comedia 🇲🇽 (1024x576)
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/DISTRITOCOMEDIA/20-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DDISTRITOCOMEDIA_stream_0o&_cdn_session=4151871029&_cdn_token=4e213e7b75a4e33331bb2db9dd8eb95189681f0c
