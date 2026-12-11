@@ -1360,7 +1360,7 @@ https://live-evg11.tv360.bitel.com.pe/bitel/vigiltv/playlist.m3u8
 #EXTINF:    Iskhodnyy="✔️Один✅"                  tvg-logo="https://tvone.pe/tvone.png" group-title="🌊 Para Variar... de la Costa 🏖️",Uno (576x324) Av. Reducto 1310 - Oficina 202 - Miraflores
 https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8
 #EXTINF:    Iskhodnyy="✔️Один✅"                  tvg-logo="https://tvone.pe/tvone.png" group-title="🌊 Para Variar... de la Costa 🏖️",Uno (576x324) Av. Reducto 1310 - Oficina 202 - Miraflores
-https://streamtv.onliv3.online:1936/karibtv/karibtv/tracks-v1a1/mono.m3u8
+https://streamtv.onliv3.online:1936/karibtv/karibtv/index.m3u8
 
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FTeleLima.png&auto=format&auto=compress&fit=max" group-title="🌊 Para Variar... de la Costa 🏖️",TeleLima (1280x720) Maytacapac 113 - Independencia
 https://cdnback6.win.cdn.moderntv.eu:7909/win/stream/Telelima_nic/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dprueba_stream_e7&_cdn_session=6853353526&_cdn_token=25f585576e17e8b9b7931b1760df5ba3ee37bb4b
@@ -1373,7 +1373,7 @@ https://cdn4.eco.cdn.moderntv.eu/econocable/stream/SUMACTV/40-hls/live-media.m3u
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FSolTV.png&auto=format&auto=compress&fit=max" group-title="🌊 Para Variar... de la Costa 🏖️",Sol (720x576) Avenida Jesus de Nazareth 1323 - Urbanizacion Covicorti
 https://cdnmain6.win.cdn.moderntv.eu:7909/win/stream/sol/20-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dsol_stream_r6&_cdn_session=7197078245&_cdn_token=76755f8e5d12dee7c643cceb273362c4259195d9
 #EXTINF:    Iskhodnyy="✔️Солнце✅"                  tvg-logo="https://yt3.googleusercontent.com/5O-KogWhIfRp1mTKQUH1f6vRCSGvqf5ZLyeDqAMhKrFdNqr9hypm9p82MELgRdBQQYm36pca=s160-c-k-c0x00ffffff-no-rj" group-title="🌊 Para Variar... de la Costa 🏖️",Sol (720x576) Avenida España 345 - Trujillo
-https://live20.bozztv.com/giatv/giatv-soltvenvivo/soltvenvivo/chunks.m3u8
+https://live20.bozztv.com/giatv/giatv-soltvenvivo/soltvenvivo/playlist.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767647241133/922bc3f51820_480_270.png" group-title="🌊 Para Variar... de la Costa 🏖️",Sol (720x576) Avenida Paseo de la Republica 5753 - Miraflores
 https://live-evg7.tv360.bitel.com.pe/bitel/soltv/playlist.m3u8 
 
@@ -1394,12 +1394,12 @@ https://live-evg7.tv360.bitel.com.pe/bitel/regiontvSRT/playlist.m3u8
 https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Пьюра✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lGcQqTfnuovlmCMOWW9Xv_YrC-B_CrkU5kmzWEstxfZ9s=s160-c-k-c0x00ffffff-no-rj" group-title="🌊 Para Variar... de la Costa 🏖️",Piura (1280x720) Calle Huallaga - centro de Piura
-https://live.obslivestream.com/piuratv/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/piuratv/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/03/03/1767387083768/e074ea93db6a_480_270.png" group-title="🌊 Para Variar... de la Costa 🏖️",Piura (1280x720) Calle Huallaga - centro de Piura
 https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Пальмы✅"                  tvg-logo="https://palmerastv.com/wp-content/uploads/2026/05/ptv-azul.png" group-title="🌊 Para Variar... de la Costa 🏖️",Palmeras (1280x720) La Union - Piura
-https://play.agenciastreaming.com:8081/palmerastv/tracks-v1a1/mono.m3u8
+https://play.agenciastreaming.com:8081/palmerastv/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Озон✅"                  tvg-logo="https://ozonotv.com/wp-content/uploads/2025/04/Recurso-1@10x-scaled.png" group-title="🌊 Para Variar... de la Costa 🏖️",Ozono (1280x720) Calle Jorge Bizet 418 - Urb. Primavera
 http://vps.chasquirouter.com/salida/ozono.m3u8
@@ -1413,7 +1413,7 @@ https://live-evg5.tv360.bitel.com.pe/bitel/onda/playlist.m3u8
 https://live-evg5.tv360.bitel.com.pe/bitel/tvnorte/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Наска✅"                  tvg-logo="https://yt3.googleusercontent.com/9-CLft0AqzMK_FQJfVi1zMIYvoqUyDSykEkkabJdbRCk6g87scpafcLtgV5lY-CNDCs9adMtgg=s160-c-k-c0x00ffffff-no-rj" group-title="🌊 Para Variar... de la Costa 🏖️",NaZKa (1280x720) Calle Bolognesi Nº 770 - Nasca
-https://eu1.servers10.com:8081/8258/tracks-v1a1/mono.m3u8
+https://eu1.servers10.com:8081/8258/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/03/03/1767386997814/c65f6ebc5be3_480_270.png" group-title="🌊 Para Variar... de la Costa 🏖️",NaZKa (1280x720) Calle Bolognesi Nº 770 - Nasca
 https://live-evg10.tv360.bitel.com.pe/bitel/nasca/playlist.m3u8
 
@@ -1440,7 +1440,7 @@ https://tv.huachotv.com/stream.m3u8
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/GTVPisco/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DGTVPisco_stream_i0&_cdn_session=4157054155&_cdn_token=79fe2ef1392f28ab9e4266ce594efc2db591ae46
 
 #EXTINF:    Iskhodnyy="✔️Эко✅"                  tvg-logo="https://ecoperu.tv/wp-content/uploads/2024/02/Eco.png" group-title="🌊 Para Variar... de la Costa 🏖️",Eco (1280x720) Calle Bolívar 473 - Cercado de Ica - 11001
-https://stream.ecoperu.tv/ECOTV/tracks-v1a1/mono.m3u8
+https://stream.ecoperu.tv/ECOTV/index.m3u8
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FECOTV.png&auto=format&auto=compress&fit=max" group-title="🌊 Para Variar... de la Costa 🏖️",Eco (1280x720) Calle Bolívar 473 - Cercado de Ica - 11001
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/ECOTV/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DECOTV_stream_5g&_cdn_session=4156898323&_cdn_token=6fd30a503e562da8fab2955e77725027e3bffb10
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767647583280/b0a1fe2a450f_480_270.png" group-title="🌊 Para Variar... de la Costa 🏖️",Eco (1280x720) Calle Bolívar 473 - Cercado de Ica - 11001
@@ -1521,7 +1521,7 @@ https://cdnback7.win.cdn.moderntv.eu:7909/win/stream/Vision_sur/40-hls/live-medi
 https://live-evg8.tv360.bitel.com.pe/bitel/visionsur/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Городской✅"                  tvg-logo="https://radiourbana.com.pe/wp-content/uploads/2024/01/logo.png" group-title="🏔️ Corazon de los Andes 🦊",Urbana (1920x1080) Carretera Central Nº 685 - Caraz
-https://tv.sistemasandinos.org/urbanatv/tracks-v1a1/index.m3u8
+https://tv.sistemasandinos.org/urbanatv/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/06/11/03/1781123350780/08429527171b_480_270.png" group-title="🏔️ Corazon de los Andes 🦊",Urbana (1920x1080) Carretera Central Nº 685 - Caraz
 https://live-evg13.tv360.bitel.com.pe/bitel/UrbanaTv/playlist.m3u8
 
@@ -1540,7 +1540,7 @@ https://live-evg11.tv360.bitel.com.pe/bitel/solartvSRT/playlist.m3u8
 https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Румба✅"                  tvg-logo="https://radiorumbaperu.com/wp-content/uploads/2024/07/logo-2048x1327.png" group-title="🏔️ Corazon de los Andes 🦊",Rumba (1280x720) Malecón Daniel Alomia Robles N° 405 - 10001
-https://tv.sistemasandinos.org/rumbatv/tracks-v1a1/mono.m3u8
+https://tv.sistemasandinos.org/rumbatv/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/03/02/1767382427341/2a5d72421753_480_270.png" group-title="🏔️ Corazon de los Andes 🦊",Rumba (1280x720) Malecón Daniel Alomia Robles N° 405 - 10001
 https://live-evg7.tv360.bitel.com.pe/bitel/rumba/playlist.m3u8
 
@@ -1580,21 +1580,21 @@ https://live-evg5.tv360.bitel.com.pe/bitel/megatv/playlist.m3u8
 https://live-evg5.tv360.bitel.com.pe/bitel/mediatv/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Максима✅"                  tvg-logo="https://radioimperialtv.com/wp-content/themes/radio-imperial-tv/assets/logo-imperial-tv-actual.png" group-title="🏔️ Corazon de los Andes 🦊",Maxima (1920x1080) Huancavelica
-https://rtmp.eliniktech.com/RadioImperial/tracks-v1a1/index.m3u8
+https://rtmp.eliniktech.com/RadioImperial/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/05/28/04/1779918924336/f2517197645e_480_270.png" group-title="🏔️ Corazon de los Andes 🦊",Maxima (1920x1080) Huancavelica
 https://live-evg8.tv360.bitel.com.pe/bitel/maximatv/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️MAC✅"                  tvg-logo="https://yt3.googleusercontent.com/UiGCe0oGo8y2UZM8Ana78chEbAzhiFRn0yC4krbA3qtaF2nOMukqWGkSgEvnCcEO4RdsnISBhf4=s160-c-k-c0x00ffffff-no-rj" group-title="🏔️ Corazon de los Andes 🦊",MAC (1920x1080) Cajamarca
 https://fsplaystreams.ddns.net/canales/1090_.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/12/08/01/179666900795/a2e15f37756c_480_270.png" group-title="🏔️ Corazon de los Andes 🦊",MAC (1920x1080) Cajamarca
-https://live-evg8.tv360.bitel.com.pe/bitel/mactv/chunks.m3u8
+https://live-evg8.tv360.bitel.com.pe/bitel/mactv/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Лидер✅"                  tvg-logo="https://play-lh.googleusercontent.com/_xAAs9ls8pfsDPH9a9cm2YOamsXb1J3WmnXSg750y1fNV7qaMEGiXHmJdsSWlLmwj4xaOM9jESejZ7BB-hVPOg=w240-h480-rw" group-title="🏔️ Corazon de los Andes 🦊",Lider (1280x720)
 https://chankillo.agenciastreaming.com/lidertv/index.m3u8
 #EXTINF:    Iskhodnyy="✔️Лидер✅"                  tvg-logo="https://yt3.googleusercontent.com/2I4dc743hHn-GwLSEY8f1Ai8W_NwPDDiqK13C1YRdfAx07KrquWUssJrWkhVrailuX_PHoF_Cg=s160-c-k-c0x00ffffff-no-rj" group-title="🏔️ Corazon de los Andes 🦊",Lider (1280x720)
 https://customer-vav34v5eiudm59so.cloudflarestream.com/4d6711b67399d8aad5b61d0d679d7afc/manifest/stream_t4e515fc4d5f896dedd1c24de94497708_r1863207539.m3u8
 #EXTINF:    Iskhodnyy="✔️Лидер✅"                  tvg-logo="https://play-lh.googleusercontent.com/_xAAs9ls8pfsDPH9a9cm2YOamsXb1J3WmnXSg750y1fNV7qaMEGiXHmJdsSWlLmwj4xaOM9jESejZ7BB-hVPOg=w240-h480-rw" group-title="🏔️ Corazon de los Andes 🦊",Lider (1280x720)
-https://chankillo.agenciastreaming.com/lidertv/tracks-v1a1/mono.m3u8
+https://chankillo.agenciastreaming.com/lidertv/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Кальенте✅"                  tvg-logo="https://yt3.googleusercontent.com/fV3CraZszFvOpdBzYwAQTQCYnxumgapXj9jiFSQZqZ4uFtCEgFV0kkMYuJWb_Fb6QIniDpOlAsI=s160-c-k-c0x00ffffff-no-rj" group-title="🏔️ Corazon de los Andes 🦊",Kaliente (1280x720) Calle Jorge Chavez - Quiquijana - Quispicanchi
 https://lbgo.bozztv.com/ssh101/ssh101/kalientecusco/playlist.m3u8
@@ -1608,7 +1608,7 @@ https://cdnback7.win.cdn.moderntv.eu:7909/win/stream/Inka_vision/40-hls/live-med
 https://live-evg5.tv360.bitel.com.pe/bitel/inkavision/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Имперский✅"                  tvg-logo="https://radioimperialtv.com/wp-content/themes/radio-imperial-tv/assets/logo-imperial-tv-actual.png" group-title="🏔️ Corazon de los Andes 🦊",Imperial (1920x1080) Huancavelica
-https://sc3.wasidata.com/Imperial14_2014/tracks-v1a1/mono.m3u8
+https://sc3.wasidata.com/Imperial14_2014/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/03/02/1767382481928/9660e3d9a2fd_480_270.png" group-title="🏔️ Corazon de los Andes 🦊",Imperial (1920x1080) Huancavelica
 https://live-evg5.tv360.bitel.com.pe/bitel/imperialSRT/playlist.m3u8
 
@@ -1625,7 +1625,7 @@ https://cdn5.eco.cdn.moderntv.eu/econocable/stream/FOLKLORETV/20-hls/live-media.
 https://cdnmain7.win.cdn.moderntv.eu:7909/win/stream/folklore/10-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3Dfolklore_stream_as&_cdn_session=6853363494&_cdn_token=59ae30c73c92e9dc6e44154a9615ccbf1f53a8d3
 
 #EXTINF:    Iskhodnyy="✔️CC✅"                  tvg-logo="https://doblec.com.pe/wp-content/uploads/2025/10/DOBLE-C-TV.png" group-title="🏔️ Corazon de los Andes 🦊",Doble C (1920x1080) Jr. Bruno Terreros Nº 216 – Oficina 202 - Chupaca
-https://183.bozztv.com/giatv/giatv-doblec1/doblec1/chunks.m3u8
+https://183.bozztv.com/giatv/giatv-doblec1/doblec1/playlist.m3u8
 #EXTINF:    Iskhodnyy="✔️CC✅"                  tvg-logo="https://doblec.com.pe/wp-content/uploads/2025/10/DOBLE-C-TV.png" group-title="🏔️ Corazon de los Andes 🦊",Doble C (1920x1080) Jr. Bruno Terreros Nº 216 – Oficina 202 - Chupaca
 https://live20.bozztv.com/giatv/giatv-doblec1/doblec1/playlist.m3u8
 
@@ -1642,13 +1642,13 @@ https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Атлантида✅"                  tvg-logo="https://atlantisradiotv.com/api/default.png" group-title="🏔️ Corazon de los Andes 🦊",Atlantis (1280x720) Jr. Manco Capac 157 - 05001
-https://play.agenciastreaming.com:8081/atlantistv/tracks-v1a1/mono.m3u8
+https://play.agenciastreaming.com:8081/atlantistv/index.m3u8
 
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FARUSSATV.png&auto=format&auto=compress&fit=max" group-title="🏔️ Corazon de los Andes 🦊",Arussa (1024x576) Juliaca 
 https://cdn4.eco.cdn.moderntv.eu/econocable/stream/ARUSSATV/20-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DARUSSATV_stream_lx&_cdn_session=4157160867&_cdn_token=5559c125966ad278bce38138d787ee0d94dfb7a2
 
 #EXTINF:    Iskhodnyy="✔️A1✅"                  tvg-logo="https://canala1.com/wp-content/uploads/2023/10/logo-1-e1779759112111.png" group-title="🏔️ Corazon de los Andes 🦊",A Uno (1280x720) Av. Los Andes 313
-https://tv.canala1.com:8081/web/tracks-v1a1/mono.m3u8
+https://tv.canala1.com:8081/web/index.m3u8
 #EXTINF:    Iskhodnyy="🔱WT📺"                  tvg-logo="https://imageserver.srv.win.i.mtvreg.com/png?image=https%3A%2F%2Fwin.moderntv.eu%2Fcache%2Flogos512%2FAntenaUno.png&auto=format&auto=compress&fit=max" group-title="🏔️ Corazon de los Andes 🦊",Antena Uno (1920x1080) Av. Los Andes 313
 https://cdnmain5.win.cdn.moderntv.eu:7909/win/stream/AntenaUno/40-hls/live-media.m3u8?_cdn_attrs=account%3Dwin%2Cresource%3DAntenaUno_stream_kf&_cdn_session=7180774883&_cdn_token=a4884b7f0607c299ed8ae1367d806a2242a65620
 #EXTINF:    Iskhodnyy="💵EC💸"                  tvg-logo="https://imageserver.srv.econocable.i.mtvreg.com/png?image=https%3A%2F%2Fcablego.com.pe%2Fcache%2Flogos512%2FANTENA1.png&auto=format&auto=compress&fit=max" group-title="🏔️ Corazon de los Andes 🦊",Antena Uno (1280x720) Av. Los Andes 313
@@ -1684,25 +1684,25 @@ https://live-evg10.tv360.bitel.com.pe/bitel/megavision/playlist.m3u8
 #EXTINF=======================================================================================================================================================================================================================================================================================================================================================================================================
 
 #EXTINF:    Iskhodnyy="✔️ЮриВижн✅"                  tvg-logo="https://yurivision.com/assets/brand/logo-yurivision.png" group-title="🌳 De la Selva su Encanto 🐒",YuriVision (1280x720) Yurimaguas - Alto Amazonas
-https://live.obslivestream.com/yurivision/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/yurivision/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/30/03/1769719385912/a368548cfbb4_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",YuriVision (1920x1080) Yurimaguas - Alto Amazonas
 https://live-evg5.tv360.bitel.com.pe/bitel/yurivisionSRT/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Юримагуас✅"                  tvg-logo="https://yurimaguastv.com/wp-content/uploads/2024/11/favicon-1.png" group-title="🌳 De la Selva su Encanto 🐒",YuriMaguas (1280x720) YuriMaguas
-https://live.obslivestream.com/yurimaguastelevision/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/yurimaguastelevision/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/03/03/1767386961428/4fb566803f19_480_270.jpg" group-title="🌳 De la Selva su Encanto 🐒",YuriMaguas (1280x720) YuriMaguas
 https://live-evg7.tv360.bitel.com.pe/bitel/yurimaguastvSRT/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Вива✅"                  tvg-logo="https://yt3.googleusercontent.com/w4vd2ACfrYABzhr4TSUt3UYv9DzI5i4GQg_L1Ki3qy-v7Lg_wpRypQoDSyK0hexhvUFHW6HV6w=s160-c-k-c0x00ffffff-no-rj" group-title="🌳 De la Selva su Encanto 🐒",Viva (1280x720) Calle los Nogales 120 - Villa Universitaria
-https://live.obslivestream.com/vivatv/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/vivatv/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️САМ✅"                  tvg-logo="https://www.viaaltomayotv.com/imagenes/logodefault.png" group-title="🌳 De la Selva su Encanto 🐒",Via AltoMayo (1280x720) Jiron Bolívar 487 - Quinapata - Rioja
-https://live.obslivestream.com/viaaltomayomux/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/viaaltomayomux/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Уран✅"                  tvg-logo="https://uraniotv.pe/wp-content/uploads/2021/11/logo.png" group-title="🌳 De la Selva su Encanto 🐒",Uranio (1280x720) Los Nogales 211 - Yurimaguas
 https://live.obslivestream.com/uraniotv/index.m3u8
 #EXTINF:    Iskhodnyy="✔️Уран✅"                  tvg-logo="https://yt3.googleusercontent.com/IFCQtRCCf-bzJYTlRbZ-LqtnYhUGWD1nj01Yqh5blbgxTpQYHi3MHDJtyMTz5gn8QRdyH_OkBLM=s160-c-k-c0x00ffffff-no-rj" group-title="🌳 De la Selva su Encanto 🐒",Uranio (1280x720) Los Nogales 211 - Yurimaguas
-https://live.obslivestream.com/uraniotv/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/uraniotv/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/03/31/06/1774913387125/0ae034768578_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Uranio (1280x720) Los Nogales 211 - Yurimaguas
 https://live-evg8.tv360.bitel.com.pe/bitel/uranioyurimaguasSRT/playlist.m3u8
 
@@ -1716,7 +1716,7 @@ https://live-evg11.tv360.bitel.com.pe/bitel/utv/playlist.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/ucayalitvSRT/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Общий✅"                  tvg-logo="https://rtvtotal.com.pe/wp-content/uploads/2024/11/logo2-1.png" group-title="🌳 De la Selva su Encanto 🐒",Total (1280x720) Calle Ucayali 630
-https://live.obslivestream.com/rtvtotal/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/rtvtotal/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/03/31/06/1774914040862/d123fa364824_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Total (1280x720) Calle Ucayali 630
 https://live-evg8.tv360.bitel.com.pe/bitel/totaltv/playlist.m3u8
 
@@ -1726,7 +1726,7 @@ https://7.innovatestream.pe:19360/tvnoticiassatipo/tvnoticiassatipo.m3u8
 https://live-evg7.tv360.bitel.com.pe/bitel/teleselva/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️МЦ✅"                  tvg-logo="https://telecolortv.pe/wp-content/uploads/2021/09/tlc-2024-web-2.png" group-title="🌳 De la Selva su Encanto 🐒",TeleColor (1920x1080) Las Américas 503 - Yurimaguas - Alto Amazonas
-https://live.obslivestream.com/telecolormux/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/telecolormux/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Тарапото✅"                  tvg-logo="https://www.televisiontarapoto.pe/wp-content/uploads/2019/05/logo_tv_tarapoto.png" group-title="🌳 De la Selva su Encanto 🐒",TaraPoto (1920x1080) Prol. Mandarinas Cdra. 4 - Sec. CoperHolta
 https://ott1.hdlatam.tv/live_abr/webtvTarapotoPe/playlist.m3u8
@@ -1736,7 +1736,7 @@ https://cdn4.eco.cdn.moderntv.eu/econocable/stream/TARAPOTOTV/40-hls/live-media.
 https://live-evg11.tv360.bitel.com.pe/bitel/tvtarapotoSRT/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️СК✅"                  tvg-logo="https://supercanal.com.pe/wp-content/uploads/2025/09/cropped-cropped-logo-toxica-white.ai_.png" group-title="🌳 De la Selva su Encanto 🐒",Super Canal (1280x720) Jr. Julio C. Arana 423 - Yurimaguas
-https://live.obslivestream.com/supercanal/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/supercanal/index.m3u8
 #EXTINF:    Iskhodnyy="✔️СК✅"                  tvg-logo="https://supercanal.com.pe/wp-content/uploads/2025/09/LOGO-SUPER_000003.png" group-title="🌳 De la Selva su Encanto 🐒",Super Canal (1280x720) Jr. Julio C. Arana 423 - Yurimaguas
 https://live.obslivestream.com/supercanal/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/04/1767648031339/324534dee0ff_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Super Canal (1280x720) Jr. Julio C. Arana 423 - Yurimaguas
@@ -1751,7 +1751,7 @@ https://videoserver.tmcreativos.com:2020/hls/selvatv/selvatv.m3u8
 https://live-evg7.tv360.bitel.com.pe/bitel/selvatv/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️СанХуанера✅"                  tvg-logo="https://www.sanjuaneratv.com/Recursos/img/banner.png" group-title="🌳 De la Selva su Encanto 🐒",SanJuanera (1280x720) Jiron 25 De Mayo - Moyobamba 22001
-https://live.obslivestream.com/sanjuanera/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/sanjuanera/index.m3u8
 
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767646050913/6a2a4615d884_480_270.jpg" group-title="🌳 De la Selva su Encanto 🐒",RioS (1920x1080) Julio C. Tello Vargas Puerta 251 Piso 1 Interior 109 - San Francisco de Borja
 https://live-evg7.tv360.bitel.com.pe/bitel/riotvSRT/playlist.m3u8
@@ -1762,7 +1762,7 @@ https://videoserver.tmcreativos.com:2020/hls/raditropical/raditropical.m3u8
 https://live-evg11.tv360.bitel.com.pe/bitel/tropical/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️РДТ✅"                  tvg-logo="https://radioselvatv.pe/wp-content/uploads/2023/12/logo.png" group-title="🌳 De la Selva su Encanto 🐒",Radio Selva Television (1280x720) Av. Ignacia Velazques 161 - Moyobamba
-https://live.obslivestream.com/selvatv/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/selvatv/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️РНЮ✅"                  tvg-logo="https://play-lh.googleusercontent.com/MxgZ8eAjmF9dRLkR5iVOsK6RZ1jLCuIz4dVsDmEtFUrFVs6NdfBE_W7JFGSarww8v-pBhw_QrrpHmAC8LjgLzw=w480-h960-rw" group-title="🌳 De la Selva su Encanto 🐒",Radio Noticias Yurimaguas (854x480) Jr. Francisco Bardales 624 - Yurimaguas - Alto Amazonas
 https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8
@@ -1771,13 +1771,13 @@ https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8
 https://live-evg13.tv360.bitel.com.pe/bitel/pucallpatv/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Восток✅"                  tvg-logo="https://roriente.org/wp-content/uploads/2023/12/logo-oficia2l.png" group-title="🌳 De la Selva su Encanto 🐒",Oriente (1280x720) Calle Progreso 112 - Yurimaguas
-https://live.obslivestream.com/tvoriente/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/tvoriente/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️НорСельва✅"                  tvg-logo="https://yt3.googleusercontent.com/LDDyAGoceJrsRFGJYuYhyyVseEWCT0Mkk0dAgoItDyCl4L6FSQXurkKJBIl7vC87d27rbGOY=s160-c-k-c0x00ffffff-no-rj" group-title="🌳 De la Selva su Encanto 🐒",NorSelva (1280x720) Jr. Santo Toribio 1260 - Shauintopata - Rioja
-https://live.obslivestream.com/norselvatv/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/norselvatv/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Некс✅"                  tvg-logo="https://nexpcl.com/api/default.png" group-title="🌳 De la Selva su Encanto 🐒",Nex (1920x1080) Pucallpa
-https://play.agenciastreaming.com:8081/nextv/tracks-v1a1/mono.m3u8
+https://play.agenciastreaming.com:8081/nextv/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/03/04/05/1772578731585/af488e42bb5e_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Nex (1920x1080) Pucallpa
 https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8
 
@@ -1794,7 +1794,7 @@ https://live-evg5.tv360.bitel.com.pe/bitel/mieltvSRT/playlist.m3u8
 https://live-evg5.tv360.bitel.com.pe/bitel/mastertvMADSRT/playlist.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Владелец✅"                  tvg-logo="https://mastertvradio.com/wp-content/uploads/2024/11/logoweb1.png" group-title="🌳 De la Selva su Encanto 🐒",Maestro (854x480) Jr. Union 226 - Piso 3
-https://live.obslivestream.com/mastertv/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/mastertv/index.m3u8
 #EXTINF:    Iskhodnyy="✔️Владелец✅"                  tvg-logo="https://mastertvradio.com/wp-content/uploads/2024/11/logoweb3.png" group-title="🌳 De la Selva su Encanto 🐒",Maestro (854x480) Jr. Union 226 - Piso 3
 https://live.obslivestream.com/mastertv/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/01/06/03/1767643967198/6afe7cf2673f_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Maestro(1280x720) Jr. Union 226 - Piso 3
@@ -1810,7 +1810,7 @@ https://7.innovatestream.pe:19360/kbo/kbo.m3u8
 https://cloudvideo.servers10.com:8081/impactotv/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Гении✅"                  tvg-logo="https://geniostv.pe/uploads/branding/logo-genios.png" group-title="🌳 De la Selva su Encanto 🐒",Genios (1920x1080) Jr. Libertad 406 - Barrio de Huastilla
-https://sc3.wasidata.com/Genios2_1902/tracks-v1a1/mono.m3u8
+https://sc3.wasidata.com/Genios2_1902/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Ча✅"                  tvg-logo="https://yt3.googleusercontent.com/7o-vpq79rq8wUGR5EPBf-6H--X3GeSxp2Dc_q0jH95q5bPFnet6lgxO65u0f-eRauvGo9hWy=s72-c-k-c0x00ffffff-no-rj" group-title="🌳 De la Selva su Encanto 🐒",Frecuencia Amazónica (1280x720) Calle Huallaga 505 - Yurimaguas 16501
 https://vivatv.juanjuiserver.com:3112/live/frecuenciaamazonicalive.m3u8
@@ -1820,12 +1820,12 @@ https://live-evg10.tv360.bitel.com.pe/bitel/frecuenciaamazonicaSRT/playlist.m3u8
 #EXTINF:    Iskhodnyy="✔️Дельта✅"                  tvg-logo="https://www.deltatv50.com/wp-content/uploads/2022/11/cropped-DELTA-TV-2048x1916.png" group-title="🌳 De la Selva su Encanto 🐒",Delta (1920x1080) Jr. Iquitos 235 - Tabalosos - Lamas
 https://tv2.bitstreaming.net:3539/live/deltanetlive.m3u8
 #EXTINF:    Iskhodnyy="✔️Дельта✅"                  tvg-logo="https://www.deltatv50.com/wp-content/uploads/2022/11/cropped-DELTA-TV-2048x1916.png" group-title="🌳 De la Selva su Encanto 🐒",Delta (1280x720) Jr. Iquitos 235 - Tabalosos - Lamas
-https://cdnfox.hostlagarto.com/deltatv50/tracks-v1a1/mono.m3u8
+https://cdnfox.hostlagarto.com/deltatv50/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Споры✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_n57_uFx_RvpVMzo7bsFJN9Dee1txyUdUmkAkcZplZ3t9Uw=s160-c-k-c0x00ffffff-no-rj" group-title="🌳 De la Selva su Encanto 🐒",Controversia (1280x720) Jr. Del Mayo 1100 - MoyoBamba
 https://live.obslivestream.com/controversiatv/index.m3u8
 #EXTINF:    Iskhodnyy="✔️Споры✅"                  tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_n57_uFx_RvpVMzo7bsFJN9Dee1txyUdUmkAkcZplZ3t9Uw=s160-c-k-c0x00ffffff-no-rj" group-title="🌳 De la Selva su Encanto 🐒",Controversia (1280x720) Jr. Del Mayo 1100 - MoyoBamba
-https://live.obslivestream.com/controversiatv/tracks-v1a1/mono.m3u8
+https://live.obslivestream.com/controversiatv/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️КР✅"                  tvg-logo="https://crtv.pe/wp-content/uploads/2020/11/logo.png" group-title="🌳 De la Selva su Encanto 🐒",Coky Ruiz (512x288) Jr. Iquitos 360 - Zaragoza
 https://live.obslivestream.com/crtvmux/index.m3u8
@@ -1839,7 +1839,7 @@ https://live.obslivestream.com/autenticatvmux/index.m3u8
 #EXTINF:    Iskhodnyy="✔️Арпеджио✅"                  tvg-logo="https://arpegio.com.pe/wp-content/uploads/2024/03/Logo-arpegio-8.png" group-title="🌳 De la Selva su Encanto 🐒",Arpegio (1280x720) Jorge Chavez N° 1085 - Iquitos
 https://vdo.oyotunserver.com/arpegio/video.m3u8
 #EXTINF:    Iskhodnyy="✔️Арпеджио✅"                  tvg-logo="https://play-lh.googleusercontent.com/rZsTaiO7XLvikEkQa9kOMxo5a6z_1MnrDj2eSeHVRD8uNDHWhbniiX060NarbS3Ea_8fCDTkfXxrstJQH58OEq0=w240-h480-rw" group-title="🌳 De la Selva su Encanto 🐒",Arpegio (1280x720) Jorge Chavez N° 1085 - Iquitos
-https://vdo.oyotunserver.com/arpegio/tracks-v1a1/mono.m3u8
+https://vdo.oyotunserver.com/arpegio/index.m3u8
 #EXTINF:    Iskhodnyy="🎯T3B2⏲️"                  tvg-logo="https://img-evg3.tv360.bitel.com.pe/peru-image/2026/02/10/03/1770670525476/3149c613863d_480_270.png" group-title="🌳 De la Selva su Encanto 🐒",Arpegio  (1280x720) Jorge Chavez N° 1085 - Iquitos
 https://live-evg8.tv360.bitel.com.pe/bitel/arpegioSRT/playlist.m3u8
 
@@ -1857,7 +1857,7 @@ https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8
 https://servilive.com:3199/live/amazoniatvlive.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Альфа✅"                  tvg-logo="https://redalpha.pe/wp-content/uploads/2026/05/redalpha.png" group-title="🌳 De la Selva su Encanto 🐒",Alfa (1920x1080) Pucallpa
-https://play.agenciastreaming.com:8081/redalphatv/tracks-v1a1/mono.m3u8
+https://play.agenciastreaming.com:8081/redalphatv/index.m3u8
 
 #EXTINF:    Iskhodnyy="✔️Ежедневно✅"                  tvg-logo="https://aldiaradiotv.com/wp-content/uploads/2023/01/cropped-512-1-150x150.png" group-title="🌳 De la Selva su Encanto 🐒",Al Dia (1280x720) AAHH Independencia Mz. I Lote 2
 https://7.innovatestream.pe:19360/aldiatv/aldiatv.m3u8
